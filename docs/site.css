@@ -1,0 +1,361 @@
+/* Hallmark · v2.0.0 · scope: app · theme: custom · signature: filterable settlement ledger */
+/* critique: keep inspection in a dialog so the chart owns the full surface */
+main a:active {
+  color: var(--dk-pressed);
+}
+main h1,
+main h2 {
+  text-wrap: balance;
+}
+main a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+@media (max-width: 599px) {
+  .compact :is(td, th):nth-child(n + 4) {
+    display: none;
+  }
+  .compact table {
+    table-layout: auto;
+  }
+  .compact :is(td, th) {
+    padding-inline: 4px;
+  }
+}
+html,
+body {
+  margin: 0;
+  overflow-x: clip;
+  scroll-padding-top: 84px;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+svg:not(.chart) {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.7;
+  vertical-align: -0.22em;
+}
+.dk-nav {
+  border-bottom: 1px solid var(--dk-border);
+}
+.top,
+.shell {
+  max-width: var(--dk-width);
+  margin-inline: auto;
+  width: 100%;
+  padding-inline: var(--dk-space-8);
+}
+.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+}
+.logo,
+.links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--dk-text);
+}
+.logo {
+  font-size: var(--dk-size-20);
+  letter-spacing: var(--dk-tracking-title);
+  font-weight: 700;
+  min-height: 44px;
+}
+.logo svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 2.25;
+}
+.search {
+  margin-inline-start: auto;
+  min-width: 244px;
+  background: var(--dk-subtle);
+  border-color: transparent;
+  color: var(--dk-text-secondary);
+}
+kbd {
+  margin-inline-start: auto;
+  font: inherit;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 96px);
+}
+aside {
+  position: sticky;
+  top: 72px;
+  max-height: calc(100dvh - 72px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-inline-end: 1px solid var(--dk-border);
+  padding: 8px 24px 48px 4px;
+}
+.links h3 {
+  font-size: var(--dk-size-14);
+  color: var(--dk-text-secondary);
+  font-weight: 500;
+  margin: 32px 12px 12px;
+}
+.links a {
+  min-height: 46px;
+  padding-inline: 12px;
+  border-radius: var(--dk-radius);
+}
+.links [aria-current="page"] {
+  background: var(--dk-selected);
+  color: var(--dk-action);
+  font-weight: 700;
+}
+@media (hover: hover) {
+  .links a:hover {
+    background: var(--dk-subtle);
+  }
+}
+main {
+  padding-block: 36px 96px;
+  min-width: 0;
+}
+.title {
+  margin-bottom: 32px;
+}
+.title h1:focus {
+  outline: none;
+}
+.stack[hidden] {
+  display: none;
+}
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+.stack section:not(.market) {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.stack p {
+  margin: 0;
+}
+.market {
+  color: var(--dk-text-secondary);
+  font-size: var(--dk-size-14);
+}
+.market button {
+  font-size: var(--dk-size-16);
+  padding: 0;
+}
+.value {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 16px;
+  font-size: var(--dk-size-39);
+  letter-spacing: var(--dk-tracking-title);
+  color: var(--dk-text);
+  font-weight: 700;
+}
+.value small {
+  font-size: var(--dk-size-16);
+}
+.chart + .dk-row {
+  direction: ltr;
+  flex-wrap: nowrap;
+  font-size: min(var(--dk-size-14), 4vw);
+}
+.chart {
+  display: block;
+  width: 100%;
+  height: 164px;
+  color: var(--dk-action);
+  margin-block: 16px 4px;
+  cursor: crosshair;
+}
+.filters {
+  margin-bottom: 16px;
+  justify-content: flex-start;
+}
+.filters h2 {
+  margin-inline-end: auto;
+}
+.filters select {
+  width: auto;
+  font-size: var(--dk-size-14);
+  cursor: pointer;
+}
+.asset {
+  color: var(--dk-action);
+  font-weight: 700;
+  padding: 0;
+}
+.asset svg {
+  width: 14px;
+}
+.sell {
+  color: var(--dk-text-secondary);
+}
+.dk-table td {
+  padding-block: 4px;
+  height: 52px;
+}
+.dk-table td svg {
+  margin-inline-end: 4px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.stage {
+  border-block: 1px solid var(--dk-border);
+  padding-block: 32px;
+}
+.slide {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+  background: var(--dk-subtle);
+  font-size: var(--dk-size-25);
+}
+.code {
+  position: relative;
+  background: var(--dk-subtle);
+  border-radius: var(--dk-radius);
+  margin-block: 16px;
+}
+.code button {
+  position: absolute;
+  inset-inline-end: 4px;
+  top: 4px;
+}
+pre {
+  padding: 20px 52px 20px 20px;
+  font: var(--dk-size-14)/1.6 var(--dk-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.scale {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  font-size: var(--dk-size-14);
+  text-align: center;
+}
+.scale div div {
+  height: 80px;
+}
+.mobile {
+  display: none;
+}
+@media (max-width: 1023px) {
+  .mobile {
+    display: flex;
+  }
+  aside {
+    display: none;
+  }
+  .shell {
+    display: block;
+  }
+  .top,
+  .shell {
+    padding-inline: 24px;
+  }
+}
+@media (max-width: 599px) {
+  .top,
+  .shell {
+    padding-inline: 16px;
+  }
+  .search span,
+  kbd {
+    display: none;
+  }
+  .search {
+    min-width: 44px;
+    background: none;
+  }
+  .top {
+    min-height: 60px;
+    gap: 4px;
+  }
+  .dk h1 {
+    font-size: var(--dk-size-25);
+  }
+  main {
+    padding-top: 24px;
+  }
+  .title {
+    margin-bottom: 16px;
+  }
+  .value {
+    font-size: min(var(--dk-size-31), 14vw);
+  }
+  .filters h2 {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+  .filters select,
+  .filters button {
+    padding-inline: 8px;
+    flex: auto;
+  }
+  .chart {
+    height: 128px;
+  }
+  .scale {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .dk-calendar {
+    padding: 0;
+  }
+  .dk-days {
+    grid-template-columns: repeat(7, minmax(44px, 1fr));
+  }
+  .dk-dialog {
+    padding: 12px;
+  }
+  .logo {
+    font-size: min(var(--dk-size-20), 6vw);
+    gap: 8px;
+  }
+  .logo svg {
+    width: 20px;
+  }
+}
+
+.review-demo {
+  display: grid;
+  gap: var(--dk-space-6);
+  max-width: 44rem;
+  grid-template-columns: minmax(0, 1fr);
+  font-variant-numeric: tabular-nums;
+}
+.review-demo > p {
+  color: var(--dk-text-secondary);
+}
+.review-demo > section {
+  gap: 0 !important;
+}
+.review-demo h2 {
+  padding-block-end: var(--dk-space-2);
+}
+.review-demo > .dk-button {
+  justify-self: start;
+}
+.review-demo .dk-approval {
+  margin-block-start: var(--dk-space-2);
+}
+.review-demo .dk-approval > p {
+  color: var(--dk-text-secondary);
+}
+.review-demo .dk-dialog strong {
+  overflow-wrap: anywhere;
+}

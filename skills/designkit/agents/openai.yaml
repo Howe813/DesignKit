@@ -1,0 +1,6 @@
+interface:
+  display_name: "DesignKit"
+  short_description: "Design and verify responsive frontend interfaces"
+  default_prompt: "Use $designkit to build a responsive page and review screenshots at three widths."
+policy:
+  allow_implicit_invocation: true

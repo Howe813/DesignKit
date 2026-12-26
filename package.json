@@ -1,0 +1,50 @@
+{
+  "name": "@howeg/designkit",
+  "version": "1.1.0",
+  "type": "module",
+  "private": true,
+  "files": [
+    "dist",
+    "tokens",
+    "src/styles.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./tokens.css": "./tokens/tokens.css",
+    "./tokens.json": "./tokens/tokens.json"
+  },
+  "scripts": {
+    "predev": "node scripts/tokens.mjs && tsc",
+    "dev": "vite --host 127.0.0.1 --port 5186 --strictPort",
+    "prepack": "node scripts/tokens.mjs && tsc",
+    "build": "node scripts/tokens.mjs && tsc && tsc --noEmit --rootDir . --jsx react-jsx --module esnext --moduleResolution bundler --strict --skipLibCheck --target es2022 --resolveJsonModule docs/main.tsx && vite build --outDir site",
+    "preview": "vite preview --host 127.0.0.1 --outDir site --port 4186 --strictPort",
+    "test": "node scripts/consumer.mjs && node scripts/test-approval.mjs",
+    "verify": "node scripts/verify.mjs",
+    "verify:handbook": "npm run build && node skills/designkit/scripts/live/live.mjs --handbook site",
+    "pack:review": "npm pack ./skills/designkit/scripts/live",
+    "postbuild": "node release-prep/build-library.mjs"
+  },
+  "peerDependencies": {
+    "react": "^18.3 || ^19",
+    "react-dom": "^18.3 || ^19"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "lucide-react": "^1.96.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.20"
+  }
+}

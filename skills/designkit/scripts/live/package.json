@@ -1,0 +1,19 @@
+{
+  "name": "@howeg/designkit-review",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "bin": {
+    "designkit-review": "live.mjs"
+  },
+  "files": [
+    "*.mjs",
+    "README.md"
+  ],
+  "dependencies": {
+    "axe-core": "4.14.1"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
