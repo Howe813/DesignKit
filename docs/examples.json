@@ -1,0 +1,2018 @@
+{
+  "affect-logo-marquee-clean": {
+    "file": "logo-marquee-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/blocks/logo-marquee-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/blocks/logo-marquee-clean.tsx"
+  },
+  "affect-logo-marquee-classic": {
+    "file": "logo-marquee.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/blocks/logo-marquee.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/blocks/logo-marquee.tsx"
+  },
+  "affect-testimonial-wall-clean": {
+    "file": "testimonial-wall-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/blocks/testimonial-wall-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/blocks/testimonial-wall-clean.tsx"
+  },
+  "affect-testimonial-wall-classic": {
+    "file": "testimonial-wall.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/blocks/testimonial-wall.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/blocks/testimonial-wall.tsx"
+  },
+  "affect-avatar-clean": {
+    "file": "avatar-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/avatar-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/avatar-clean.tsx"
+  },
+  "affect-avatar-classic": {
+    "file": "avatar.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/avatar.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/avatar.tsx"
+  },
+  "affect-badge-clean": {
+    "file": "badge-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/badge-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/badge-clean.tsx"
+  },
+  "affect-badge-classic": {
+    "file": "badge.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/badge.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/badge.tsx"
+  },
+  "affect-breadcrumb-clean": {
+    "file": "breadcrumb-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/breadcrumb-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/breadcrumb-clean.tsx"
+  },
+  "affect-breadcrumb-classic": {
+    "file": "breadcrumb.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/breadcrumb.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/breadcrumb.tsx"
+  },
+  "affect-button-clean": {
+    "file": "button-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/button-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/button-clean.tsx"
+  },
+  "affect-button-classic": {
+    "file": "button.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/button.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/button.tsx"
+  },
+  "affect-card-clean": {
+    "file": "card-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/card-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/card-clean.tsx"
+  },
+  "affect-card-classic": {
+    "file": "card.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/card.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/card.tsx"
+  },
+  "affect-change-summary-clean": {
+    "file": "change-summary-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/change-summary-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/change-summary-clean.tsx"
+  },
+  "affect-change-summary-classic": {
+    "file": "change-summary.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/change-summary.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/change-summary.tsx"
+  },
+  "affect-checkbox-clean": {
+    "file": "checkbox-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/checkbox-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/checkbox-clean.tsx"
+  },
+  "affect-checkbox-classic": {
+    "file": "checkbox.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/checkbox.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/checkbox.tsx"
+  },
+  "affect-code-block-clean": {
+    "file": "code-block-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/code-block-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/code-block-clean.tsx"
+  },
+  "affect-code-block-classic": {
+    "file": "code-block.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/code-block.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/code-block.tsx"
+  },
+  "affect-color-picker-clean": {
+    "file": "color-picker-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/color-picker-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/color-picker-clean.tsx"
+  },
+  "affect-color-picker-classic": {
+    "file": "color-picker.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/color-picker.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/color-picker.tsx"
+  },
+  "affect-comment-thread-clean": {
+    "file": "comment-thread-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/comment-thread-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/comment-thread-clean.tsx"
+  },
+  "affect-comment-thread-classic": {
+    "file": "comment-thread.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/comment-thread.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/comment-thread.tsx"
+  },
+  "affect-context-menu-clean": {
+    "file": "context-menu-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/context-menu-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/context-menu-clean.tsx"
+  },
+  "affect-context-menu-classic": {
+    "file": "context-menu.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/context-menu.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/context-menu.tsx"
+  },
+  "affect-date-picker-clean": {
+    "file": "date-picker-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/date-picker-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/date-picker-clean.tsx"
+  },
+  "affect-date-picker-classic": {
+    "file": "date-picker.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/date-picker.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/date-picker.tsx"
+  },
+  "affect-decision-inbox-clean": {
+    "file": "decision-inbox-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/decision-inbox-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/decision-inbox-clean.tsx"
+  },
+  "affect-decision-inbox-classic": {
+    "file": "decision-inbox.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/decision-inbox.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/decision-inbox.tsx"
+  },
+  "affect-dialog-clean": {
+    "file": "dialog-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/dialog-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/dialog-clean.tsx"
+  },
+  "affect-dialog-classic": {
+    "file": "dialog.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/dialog.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/dialog.tsx"
+  },
+  "affect-dropdown-menu-clean": {
+    "file": "dropdown-menu-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/dropdown-menu-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/dropdown-menu-clean.tsx"
+  },
+  "affect-dropdown-menu-classic": {
+    "file": "dropdown-menu.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/dropdown-menu.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/dropdown-menu.tsx"
+  },
+  "affect-email-draft-clean": {
+    "file": "email-draft-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/email-draft-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/email-draft-clean.tsx"
+  },
+  "affect-email-draft-classic": {
+    "file": "email-draft.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/email-draft.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/email-draft.tsx"
+  },
+  "affect-empty-state-clean": {
+    "file": "empty-state-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/empty-state-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/empty-state-clean.tsx"
+  },
+  "affect-empty-state-classic": {
+    "file": "empty-state.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/empty-state.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/empty-state.tsx"
+  },
+  "affect-filter-menu-clean": {
+    "file": "filter-menu-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/filter-menu-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/filter-menu-clean.tsx"
+  },
+  "affect-filter-menu-classic": {
+    "file": "filter-menu.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/filter-menu.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/filter-menu.tsx"
+  },
+  "affect-form-field-clean": {
+    "file": "form-field-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/form-field-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/form-field-clean.tsx"
+  },
+  "affect-form-field-classic": {
+    "file": "form-field.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/form-field.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/form-field.tsx"
+  },
+  "affect-hover-card-clean": {
+    "file": "hover-card-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/hover-card-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/hover-card-clean.tsx"
+  },
+  "affect-hover-card-classic": {
+    "file": "hover-card.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/hover-card.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/hover-card.tsx"
+  },
+  "affect-icon-button-clean": {
+    "file": "icon-button-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/icon-button-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/icon-button-clean.tsx"
+  },
+  "affect-icon-button-classic": {
+    "file": "icon-button.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/icon-button.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@hugeicons/core-free-icons",
+        "version": "4.5.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/icon-button.tsx"
+  },
+  "affect-kbd-clean": {
+    "file": "kbd-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/kbd-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/kbd-clean.tsx"
+  },
+  "affect-kbd-classic": {
+    "file": "kbd.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/kbd.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/kbd.tsx"
+  },
+  "affect-message-actions-clean": {
+    "file": "message-actions-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/message-actions-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/message-actions-clean.tsx"
+  },
+  "affect-message-actions-classic": {
+    "file": "message-actions.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/message-actions.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/message-actions.tsx"
+  },
+  "affect-notification-stack-clean": {
+    "file": "notification-stack-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/notification-stack-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/notification-stack-clean.tsx"
+  },
+  "affect-notification-stack-classic": {
+    "file": "notification-stack.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/notification-stack.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/notification-stack.tsx"
+  },
+  "affect-number-input-clean": {
+    "file": "number-input-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/number-input-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/number-input-clean.tsx"
+  },
+  "affect-number-input-classic": {
+    "file": "number-input.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/number-input.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/number-input.tsx"
+  },
+  "affect-otp-input-clean": {
+    "file": "otp-input-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/otp-input-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/otp-input-clean.tsx"
+  },
+  "affect-otp-input-classic": {
+    "file": "otp-input.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/otp-input.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/otp-input.tsx"
+  },
+  "affect-pagination-clean": {
+    "file": "pagination-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/pagination-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/pagination-clean.tsx"
+  },
+  "affect-pagination-classic": {
+    "file": "pagination.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/pagination.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/pagination.tsx"
+  },
+  "affect-popover-clean": {
+    "file": "popover-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/popover-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/popover-clean.tsx"
+  },
+  "affect-popover-classic": {
+    "file": "popover.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/popover.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/popover.tsx"
+  },
+  "affect-profile-menu-clean": {
+    "file": "profile-menu-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/profile-menu-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/profile-menu-clean.tsx"
+  },
+  "affect-profile-menu-classic": {
+    "file": "profile-menu.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/profile-menu.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/profile-menu.tsx"
+  },
+  "affect-progress-tracker-clean": {
+    "file": "progress-tracker-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/progress-tracker-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/progress-tracker-clean.tsx"
+  },
+  "affect-progress-tracker-classic": {
+    "file": "progress-tracker.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/progress-tracker.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/progress-tracker.tsx"
+  },
+  "affect-rating-clean": {
+    "file": "rating-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/rating-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/rating-clean.tsx"
+  },
+  "affect-rating-classic": {
+    "file": "rating.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/rating.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/rating.tsx"
+  },
+  "affect-reaction-bar-clean": {
+    "file": "reaction-bar-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/reaction-bar-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/reaction-bar-clean.tsx"
+  },
+  "affect-reaction-bar-classic": {
+    "file": "reaction-bar.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/reaction-bar.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/reaction-bar.tsx"
+  },
+  "affect-resizable-clean": {
+    "file": "resizable-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/resizable-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/resizable-clean.tsx"
+  },
+  "affect-resizable-classic": {
+    "file": "resizable.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/resizable.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/resizable.tsx"
+  },
+  "affect-scroll-area-clean": {
+    "file": "scroll-area-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/scroll-area-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/scroll-area-clean.tsx"
+  },
+  "affect-scroll-area-classic": {
+    "file": "scroll-area.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/scroll-area.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/scroll-area.tsx"
+  },
+  "affect-segmented-control-clean": {
+    "file": "segmented-control-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/segmented-control-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/segmented-control-clean.tsx"
+  },
+  "affect-segmented-control-classic": {
+    "file": "segmented-control.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/segmented-control.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/segmented-control.tsx"
+  },
+  "affect-select-clean": {
+    "file": "select-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/select-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/select-clean.tsx"
+  },
+  "affect-select-classic": {
+    "file": "select.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/select.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/select.tsx"
+  },
+  "affect-separator-clean": {
+    "file": "separator-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/separator-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/separator-clean.tsx"
+  },
+  "affect-separator-classic": {
+    "file": "separator.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/separator.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/separator.tsx"
+  },
+  "affect-skeleton-clean": {
+    "file": "skeleton-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/skeleton-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/skeleton-clean.tsx"
+  },
+  "affect-skeleton-classic": {
+    "file": "skeleton.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/skeleton.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/skeleton.tsx"
+  },
+  "affect-smart-recommendation-clean": {
+    "file": "smart-recommendation-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/smart-recommendation-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/smart-recommendation-clean.tsx"
+  },
+  "affect-smart-recommendation-classic": {
+    "file": "smart-recommendation.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/smart-recommendation.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/smart-recommendation.tsx"
+  },
+  "affect-spinner-clean": {
+    "file": "spinner-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/spinner-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/spinner-clean.tsx"
+  },
+  "affect-spinner-classic": {
+    "file": "spinner.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/spinner.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/spinner.tsx"
+  },
+  "affect-switch-clean": {
+    "file": "switch-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/switch-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/switch-clean.tsx"
+  },
+  "affect-switch-classic": {
+    "file": "switch.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/switch.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/switch.tsx"
+  },
+  "affect-tag-input-clean": {
+    "file": "tag-input-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tag-input-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tag-input-clean.tsx"
+  },
+  "affect-tag-input-classic": {
+    "file": "tag-input.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tag-input.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tag-input.tsx"
+  },
+  "affect-text-area-clean": {
+    "file": "text-area-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/text-area-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/text-area-clean.tsx"
+  },
+  "affect-text-area-classic": {
+    "file": "text-area.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/text-area.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/text-area.tsx"
+  },
+  "affect-text-field-clean": {
+    "file": "text-field-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/text-field-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/text-field-clean.tsx"
+  },
+  "affect-text-field-classic": {
+    "file": "text-field.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/text-field.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/text-field.tsx"
+  },
+  "affect-thinking-loader-clean": {
+    "file": "thinking-loader-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/thinking-loader-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/thinking-loader-clean.tsx"
+  },
+  "affect-thinking-loader-classic": {
+    "file": "thinking-loader.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/thinking-loader.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/thinking-loader.tsx"
+  },
+  "affect-time-picker-clean": {
+    "file": "time-picker-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/time-picker-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/time-picker-clean.tsx"
+  },
+  "affect-time-picker-classic": {
+    "file": "time-picker.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/time-picker.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/time-picker.tsx"
+  },
+  "affect-tips-panel-clean": {
+    "file": "tips-panel-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tips-panel-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tips-panel-clean.tsx"
+  },
+  "affect-tips-panel-classic": {
+    "file": "tips-panel.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tips-panel.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tips-panel.tsx"
+  },
+  "affect-toggle-group-clean": {
+    "file": "toggle-group-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/toggle-group-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/toggle-group-clean.tsx"
+  },
+  "affect-toggle-group-classic": {
+    "file": "toggle-group.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/toggle-group.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/toggle-group.tsx"
+  },
+  "affect-tool-call-card-clean": {
+    "file": "tool-call-card-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tool-call-card-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tool-call-card-clean.tsx"
+  },
+  "affect-tool-call-card-classic": {
+    "file": "tool-call-card.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tool-call-card.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tool-call-card.tsx"
+  },
+  "affect-tooltip-clean": {
+    "file": "tooltip-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tooltip-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tooltip-clean.tsx"
+  },
+  "affect-tooltip-classic": {
+    "file": "tooltip.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tooltip.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tooltip.tsx"
+  },
+  "affect-tree-view-clean": {
+    "file": "tree-view-clean.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tree-view-clean.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tree-view-clean.tsx"
+  },
+  "affect-tree-view-classic": {
+    "file": "tree-view.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/components/tree-view.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/components/tree-view.tsx"
+  },
+  "affect-agent-team-classic": {
+    "file": "agent-team.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/agent-team.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/agent-team.tsx"
+  },
+  "affect-cover-flow-classic": {
+    "file": "cover-flow.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/cover-flow.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/cover-flow.tsx"
+  },
+  "affect-empty-calendar-classic": {
+    "file": "empty-calendar.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/empty-calendar.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/empty-calendar.tsx"
+  },
+  "affect-enrichment-orbit-classic": {
+    "file": "enrichment-orbit.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/enrichment-orbit.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/enrichment-orbit.tsx"
+  },
+  "affect-frost-cloud-classic": {
+    "file": "frost-cloud.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/frost-cloud.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/frost-cloud.tsx"
+  },
+  "affect-ghosted-chat-classic": {
+    "file": "ghosted-chat.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/ghosted-chat.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/ghosted-chat.tsx"
+  },
+  "affect-glow-cloud-classic": {
+    "file": "glow-cloud.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/glow-cloud.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/glow-cloud.tsx"
+  },
+  "affect-integration-beam-classic": {
+    "file": "integration-beam.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/integration-beam.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/integration-beam.tsx"
+  },
+  "affect-integration-grid-classic": {
+    "file": "integration-grid.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/integration-grid.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/integration-grid.tsx"
+  },
+  "affect-layer-stack-classic": {
+    "file": "layer-stack.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/layer-stack.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/layer-stack.tsx"
+  },
+  "affect-lead-sourcing-classic": {
+    "file": "lead-sourcing.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/lead-sourcing.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/lead-sourcing.tsx"
+  },
+  "affect-logo-cluster-classic": {
+    "file": "logo-cluster.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/logo-cluster.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/logo-cluster.tsx"
+  },
+  "affect-model-orbit-classic": {
+    "file": "model-orbit.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/model-orbit.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/model-orbit.tsx"
+  },
+  "affect-model-wheel-classic": {
+    "file": "model-wheel.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/model-wheel.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/model-wheel.tsx"
+  },
+  "affect-region-dach-classic": {
+    "file": "region-dach.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/region-dach.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/region-dach.tsx"
+  },
+  "affect-side-folder-classic": {
+    "file": "side-folder.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/side-folder.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/side-folder.tsx"
+  },
+  "affect-tab-overload-classic": {
+    "file": "tab-overload.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/tab-overload.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/tab-overload.tsx"
+  },
+  "affect-team-invite-classic": {
+    "file": "team-invite.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/illustrations/team-invite.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/illustrations/team-invite.tsx"
+  },
+  "affect-grid-background-classic": {
+    "file": "grid-background.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/motion/grid-background.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/motion/grid-background.tsx"
+  },
+  "affect-number-ticker-classic": {
+    "file": "number-ticker.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/motion/number-ticker.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/motion/number-ticker.tsx"
+  },
+  "affect-shimmer-loader-classic": {
+    "file": "shimmer-loader.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/motion/shimmer-loader.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/motion/shimmer-loader.tsx"
+  },
+  "affect-text-reveal-classic": {
+    "file": "text-reveal.tsx",
+    "href": "https://github.com/flohoeller/affectui/blob/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/motion/text-reveal.tsx",
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "original/motion/text-reveal.tsx"
+  },
+  "lab-command": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "cmdk",
+        "version": "1.1.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-command-more": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "cmdk",
+        "version": "1.1.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "more.jsx"
+  },
+  "lab-toast": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "sonner",
+        "version": "2.0.8",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-toast-more": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "sonner",
+        "version": "2.0.8",
+        "license": "MIT"
+      }
+    ],
+    "origin": "more.jsx"
+  },
+  "lab-tooltip": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@floating-ui/react",
+        "version": "0.27.20",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-tooltip-more": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@floating-ui/react",
+        "version": "0.27.20",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-number": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@number-flow/react",
+        "version": "0.6.2",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-carousel": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "embla-carousel-react",
+        "version": "8.6.0",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-table": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@tanstack/react-table",
+        "version": "8.21.3",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-table-more": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@tanstack/react-table",
+        "version": "8.21.3",
+        "license": "MIT"
+      }
+    ],
+    "origin": "more.jsx"
+  },
+  "lab-sortable": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@dnd-kit/core",
+        "version": "6.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@dnd-kit/sortable",
+        "version": "10.0.0",
+        "license": "MIT"
+      },
+      {
+        "name": "@dnd-kit/utilities",
+        "version": "3.2.2",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-sortable-more": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@dnd-kit/core",
+        "version": "6.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@dnd-kit/sortable",
+        "version": "10.0.0",
+        "license": "MIT"
+      },
+      {
+        "name": "@dnd-kit/utilities",
+        "version": "3.2.2",
+        "license": "MIT"
+      }
+    ],
+    "origin": "more.jsx"
+  },
+  "lab-upload": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "react-dropzone",
+        "version": "20.2.3",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-calendar": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "react-day-picker",
+        "version": "9.14.0",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-calendar-more": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "react-day-picker",
+        "version": "9.14.0",
+        "license": "MIT"
+      }
+    ],
+    "origin": "more.jsx"
+  },
+  "lab-otp": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "input-otp",
+        "version": "1.5.0",
+        "license": "MIT"
+      }
+    ],
+    "origin": "demo.jsx"
+  },
+  "lab-thumbhash": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "thumbhash",
+        "version": "0.1.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-save": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "react-hot-toast",
+        "version": "2.6.1",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-query": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@tanstack/react-query",
+        "version": "5.108.10",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-uppy": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "@uppy/core",
+        "version": "6.5.0",
+        "license": "MIT"
+      },
+      {
+        "name": "@uppy/tus",
+        "version": "6.0.3",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-boundary": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "react-error-boundary",
+        "version": "6.1.7",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-fuse": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "fuse.js",
+        "version": "7.5.0",
+        "license": "Apache-2.0"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-zod": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "zod",
+        "version": "4.6.7",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-zundo": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "zustand",
+        "version": "5.1.1",
+        "license": "MIT"
+      },
+      {
+        "name": "zundo",
+        "version": "2.3.0",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-idle": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "react-idle-timer",
+        "version": "5.7.3",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  },
+  "lab-avatars": {
+    "packages": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT"
+      },
+      {
+        "name": "boring-avatars",
+        "version": "2.0.4",
+        "license": "MIT"
+      }
+    ],
+    "origin": "feedback.jsx"
+  }
+}

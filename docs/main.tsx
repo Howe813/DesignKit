@@ -1,574 +1,668 @@
-/// <reference types='vite/client' />
-import React, { useState, useEffect } from "react";
+/// <reference types="vite/client"/>
+import React, { useState, useEffect, useRef, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 import {
   Search,
-  Moon,
-  Sun,
-  Layers,
-  ChartSpline,
-  ListChecks,
-  FolderPlus,
-  TextCursorInput,
-  CalendarDays,
-  GripVertical,
-  PanelsTopLeft,
-  Braces,
   Menu,
-  Plus,
-  Download,
-  Copy,
-  ArrowDownRight,
-  ArrowUpRight,
-  BookOpen,
+  Sun,
+  Moon,
   ChevronRight,
-  Palette,
+  MousePointer2,
+  Sparkles,
+  Image,
+  TextCursorInput,
+  PanelLeft,
+  WandSparkles,
+  Brain,
+  RotateCw,
+  FormInput,
+  LayoutGrid,
+  ArrowLeft,
+  ArrowRight,
+  Command,
+  RotateCcw,
+  Orbit,
+  Boxes,
+  PanelsTopLeft,
+  BookOpen,
+  SwatchBook,
+  Layers,
 } from "lucide-react";
+import { Navigation, Dialog, CommandPalette } from "@howeg/designkit";
 import {
-  Button,
-  Field,
-  Dialog,
-  Navigation,
-  CommandPalette,
-  TaskProgress,
-  ToolCall,
-  ActionApproval,
-  reviewAction,
-  type ActionApprovalState,
-  type ActionApprovalEvent,
-  RollingNumber,
-  DataTable,
-  OTP,
-  Calendar,
-  Dropzone,
-  Toast,
-  Tooltip,
-  Carousel,
-  Sortable,
-  Layout,
-  Accordion,
-} from "../src";
-
+  Collection,
+  Source,
+  keywords,
+  category,
+  motion,
+  refs,
+  textures,
+  oldDemos,
+} from "./Collection";
+import { Code } from "./Code";
+import { Start, Tokens } from "./guide";
+import local from "./local.json";
+import { catalog } from "./interactions";
+import Wave from "./scenes/wave";
+import Patterns from "./scenes/patterns";
+import Order from "./scenes/order";
+import Slides from "./scenes/slides";
 import tokens from "../tokens/tokens.json";
-import designUrl from "../DESIGN.md?url";
-import adapterUrl from "../adapters/README.md?url";
-import { examples } from "./examples";
 import api from "../dist/index.d.ts?raw";
-import {storage, param, type Note, Context, Code, assets, trades, money, Ledger, Projects, ReviewDemo, Archive} from "./workflows"
-const routes = [
-  ["ledger", "交易记录", ChartSpline, "DataTable RollingNumber Tooltip"],
-  ["projects", "创建项目", FolderPlus, "Dialog Field Toast"],
-  [
-    "ai",
-    "AI 任务审批",
-    ListChecks,
-    "TaskProgress ToolCall ActionApproval reviewAction",
-  ],
-  ["archive","归档与撤销",BookOpen,"Toast"],
-  ["forms", "输入与反馈", TextCursorInput, "Button OTP Field Toast Tooltip"],
-  ["date", "日期与文件", CalendarDays, "Calendar Dropzone"],
-  ["sort", "排序与轮播", GripVertical, "Sortable Carousel"],
-  ["nav", "导航与搜索", Search, "Navigation CommandPalette Dialog"],
-  ["patterns", "布局模式", PanelsTopLeft, "Layout Accordion"],
-  ["tokens", "设计变量", Palette, ""],
-  ["start", "接入指南", BookOpen, ""],
-] as const;
-function App() {
-  const [page, setPage] = useState(param("page")),
-    [dark, theme] = useState(
-      storage.read("dark", matchMedia("(prefers-color-scheme: dark)").matches),
-    ),
-    [open, show] = useState(false),
-    [menu, toggle] = useState(false),
-    [note, notify] = useState<Note>(),
-    [source, view] = useState(false);
-  const [id, title, , components] =
-    routes.find((x) => x[0] === page) || routes[0];
-  function go(next: string, push = true) {
-    if (push) history.pushState(null, "", "?page=" + next);
-    setPage(next);
-    toggle(false);
-    view(false);
-    notify(undefined);
-    window.scrollTo(0, 0);
-    requestAnimationFrame(() =>
-      document.querySelector("h1")?.focus({ preventScroll: true }),
+import "./studio.css";
+import { ReferencePage, referenceRows } from "./ReferencePage";
+const practiceGroups = [...new Set(referenceRows.map((r) => r.group))];
+import { MotionPage, motionRows, motionGroups, byKind } from "./MotionPage";
+for (const r of referenceRows) byKind.set(r.id, r.motion);
+const extraTags = new Map([
+  ...referenceRows.map((x) => [x.id, x.motion] as const),
+  ...motionRows.map(
+    (x) => [x.id, "anime.js " + (byKind.get(x.id) ?? "")] as const,
+  ),
+]);
+const files = import.meta.glob<{ default: React.ComponentType }>(
+  "./demos/*.tsx",
+);
+const raw = import.meta.glob<string>("./{demos,scenes}/*.tsx", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+});
+const scenes = import.meta.glob<React.ComponentType>("./scenes/*.tsx", {
+  import: "default",
+  eager: true,
+});
+const views: Record<string, React.ComponentType> = {
+  ...scenes,
+  ...Object.fromEntries(
+    Object.entries(files).map(([key, load]) => [key, React.lazy(load)]),
+  ),
+};
+type Entry = {
+  id: string;
+  title: string;
+  group: string;
+  lib: string;
+  help?: string;
+  url: string;
+  ref?: string;
+  scenes?: string[];
+};
+function scene(
+  id: string,
+  title: string,
+  group: string,
+  lib: string,
+  scenes = [id],
+): Entry {
+  return { id, title, group, lib, scenes, url: "?page=" + id };
+}
+const flows = ["工作流", "基础组件", "接入"];
+const formal: Entry[] = catalog.map((c, i) => ({
+  ...c,
+  id: "demo-" + c.id,
+  group: category(c.id),
+  url: "?page=interactions&demo=" + c.id,
+}));
+const original = [
+  scene("ledger", "交易记录", flows[0], "DataTable"),
+  scene("projects", "创建项目", flows[0], "Dialog"),
+  scene("ai", "AI 任务审批", flows[0], "ActionApproval"),
+  scene("patterns", "布局模式", flows[0], "Layout"),
+  scene("forms", "输入与反馈", flows[1], "OTP · Field", ["otp", "mail"]),
+  scene("date", "日期与文件", flows[1], "Calendar", ["day", "file"]),
+  scene("sort", "排序与轮播", flows[1], "Sortable", ["order", "slides"]),
+  scene("nav", "导航与搜索", flows[1], "Navigation"),
+  scene("tokens", "设计变量", flows[2], "Tokens", []),
+  scene("start", "接入指南", flows[2], "Setup", []),
+  scene("api", "组件类型", flows[2], "API", []),
+];
+const entries: Entry[] = [
+  scene("wave", "流动轨迹", "动效与区块", "Orbit"),
+  ...formal,
+  ...original,
+  ...refs,
+  ...textures,
+  ...oldDemos,
+  ...motionRows,
+  ...referenceRows,
+];
+const groups = [
+  "动效与区块",
+  "内容展示",
+  "导航与布局",
+  "操作与反馈",
+  "输入与验证",
+  "人工智能",
+  "插画",
+  "交互纹理",
+  "加载与恢复",
+  "基础组件",
+  "工作流",
+  "接入",
+  ...motionGroups,
+  ...practiceGroups,
+];
+const icons = [
+  WandSparkles,
+  LayoutGrid,
+  PanelLeft,
+  MousePointer2,
+  TextCursorInput,
+  Brain,
+  Image,
+  Orbit,
+  RotateCw,
+  Boxes,
+  PanelsTopLeft,
+  BookOpen,
+  ...motionGroups.map(() => Orbit),
+  ...practiceGroups.map(() => Layers),
+];
+const offline = location.protocol === "file:";
+const hrefFor = (x: Entry) => (offline ? "#" + x.id : x.url);
+function current() {
+  const q = new URLSearchParams(location.search),
+    page = q.get("page"),
+    id =
+      location.hash.slice(1) ||
+      q.get("ref") ||
+      (page === "interactions" ? "demo-" + (q.get("demo") || "command") : page);
+  const route = id?.split("~")[0];
+  const archive = local.find((x) => x.id === id && !x.interaction);
+  return (
+    entries.find((x) => x.id === route) ??
+    (archive
+      ? {
+          id: archive.id,
+          title: archive.title,
+          group: "研究存档",
+          url: "?ref=" + id,
+          lib: "Archive",
+        }
+      : entries[0])
+  );
+}
+function Page({ item }: { item: Entry }) {
+  const [paused, pause] = useState(false),
+    [n, set] = useState(0),
+    [kind, choose] = useState("grail"),
+    [order, reorder] = useState(["检查数据", "汇总成交额", "发送报告"]);
+  if (item.id.startsWith("refx-")) return <ReferencePage id={item.id} />;
+  if (item.id.startsWith("anime-")) return <MotionPage id={item.id} />;
+  if (item.ref) return <Collection id={item.id} />;
+  if (item.group === "研究存档")
+    return (
+      <p>
+        此来源仅供研究，未提供可运行实现。存档编号 <code>{item.id}</code>
+      </p>
     );
-  }
-  useEffect(() => {
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
-    storage.save("dark", dark);
-  }, [dark]);
-  useEffect(() => {
-    document.title = title + " | DesignKit";
-  }, [title]);
-  useEffect(() => {
-    const key = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        if (!document.querySelector("dialog[open]")) show(true);
-      }
-    };
-    const back = () => go(param("page"), false);
-    window.addEventListener("popstate", back);
-    window.addEventListener("keydown", key);
-    return () => {
-      window.removeEventListener("keydown", key);
-      window.removeEventListener("popstate", back);
-    };
-  }, []);
-  const links = (
+  if (item.id === "start") return <Start />;
+  if (item.id === "tokens")
+    return (
+      <>
+        <Tokens />
+        <Code text={JSON.stringify(tokens, null, 2)} file="tokens.json" />
+      </>
+    );
+  if (item.id === "api") return <Code text={api} file="index.d.ts" />;
+  return (
     <>
-      {routes.map(([key, label, Icon], i) => (
-        <React.Fragment key={key}>
-          {[0, 4, 8].includes(i) && (
-            <h3>{i === 0 ? "工作流" : i === 4 ? "组件" : "设计与开发"}</h3>
-          )}
-          <a
-            href={"?page=" + key}
-            aria-current={id === key ? "page" : undefined}
-            onClick={(e) => {
-              if (!e.ctrlKey && !e.metaKey) {
-                e.preventDefault();
-                go(key);
+      {(item.scenes ?? [item.id.slice(5)]).map((id) => {
+        const path =
+            "./" + (item.scenes ? "scenes" : "demos") + "/" + id + ".tsx",
+          View = views[path];
+        let text = raw[path];
+        if (item.scenes) {
+          if (id === "wave")
+            text = text
+              .replace(/initial\s*=\s*0/, "initial = " + n)
+              .replace(/startPaused\s*=\s*false/, "startPaused = " + paused);
+          if (id === "patterns")
+            text = text.replace(
+              /initial\s*=\s*"grail"/,
+              'initial = "' + kind + '"',
+            );
+          if (
+            (id === "slides" || id === "order") &&
+            order[0] + order[1] !== "检查数据汇总成交额"
+          )
+            text = text.replace(
+              /(items|initial)\s*=\s*\[[^\]]+\]/,
+              "$1 = " + JSON.stringify(order),
+            );
+        }
+        return (
+          <article key={path} data-example={path}>
+            <div
+              className={
+                !item.scenes
+                  ? "demo-stage"
+                  : id === "wave"
+                    ? "wave"
+                    : "work stack"
               }
-            }}
-          >
-            <Icon />
-            {label}
-          </a>
-        </React.Fragment>
-      ))}
-      {import.meta.env.PROD && <a href="./library/"><Search/>设计参考库</a>}
+            >
+              <Suspense fallback={<p role="status">载入组件…</p>}>
+                {!item.scenes ? (
+                  <div className="dk-tools">
+                    <View />
+                  </div>
+                ) : id === "wave" ? (
+                  <Wave onMode={set} onPause={pause} />
+                ) : id === "patterns" ? (
+                  <Patterns onKind={choose} />
+                ) : id === "order" ? (
+                  <Order onOrder={reorder} />
+                ) : id === "slides" ? (
+                  <Slides items={order} />
+                ) : (
+                  <View />
+                )}
+              </Suspense>
+            </div>
+            <Code file={id + ".tsx"} text={text} />
+            {item.scenes ? (
+              id !== "wave" && <Source path={"./parts/" + id + "-parts.tsx"} />
+            ) : (
+              <Source path={"../src/interactions/" + id + ".tsx"} />
+            )}
+          </article>
+        );
+      })}
     </>
   );
+}
+function Directory({ item, go }: { item: Entry; go: (e: Entry) => void }) {
+  const [byMotion, change] = useState(false);
+  const groupOf = (x: Entry) =>
+    byMotion ? (byKind.get(x.id) ?? motion(x.id, x.group)) : x.group;
+  const sections = byMotion ? [...new Set(entries.map(groupOf))] : groups;
+  const [filter, set] = useState(""),
+    [expanded, expand] = useState<string[]>([
+      ...groups.slice(0, 2),
+      item.group,
+    ]);
+  const root = useRef<HTMLDivElement>(null);
+  // Keep disclosure, filter and scroll state independent of the route.
+  React.useLayoutEffect(() => {
+    const a = root.current?.querySelector<HTMLElement>("[aria-current]");
+    const box = a?.closest("aside");
+    if (a && box && box.clientHeight && a.offsetTop > box.clientHeight - 52)
+      box.scrollTop = a.offsetTop - 160;
+  }, []);
+  const matches = entries.filter((x) =>
+    filter
+      .trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .every((k) =>
+        (keywords(x) + " " + (extraTags.get(x.id) ?? "")).includes(k),
+      ),
+  );
   return (
-    <Context.Provider value={notify}>
+    <div className="directory" ref={root}>
+      <div className="directory-tools">
+        <label>
+          <Search />
+          <input
+            type="search"
+            aria-label="筛选目录"
+            placeholder="试试 弹簧、交错、路径…"
+            value={filter}
+            onChange={(e) => set(e.target.value)}
+          />
+        </label>
+        <div className="classify">
+          {["按功能", "按动效"].map((title, i) => (
+            <button
+              key={title}
+              aria-pressed={byMotion === !!i}
+              onClick={() => {
+                change(!!i);
+                const g = i
+                  ? (byKind.get(item.id) ?? motion(item.id, item.group))
+                  : item.group;
+                expand((a) => [...new Set([...a, g])]);
+                const parent = root.current?.closest("dialog,aside");
+                if (parent) parent.scrollTop = 0;
+              }}
+            >
+              {i ? <Sparkles /> : <LayoutGrid />}
+              {title}
+            </button>
+          ))}
+        </div>
+      </div>
+      <nav aria-label="组件目录">
+        {!filter && (
+          <button
+            className="group anime-jump"
+            onClick={() => {
+              set("anime-");
+              const box = root.current?.closest("aside,dialog");
+              if (box) box.scrollTop = 0;
+            }}
+          >
+            <Orbit />
+            Anime.js 动效 <small>{motionRows.length} 项</small>
+          </button>
+        )}
+        {offline && filter === "anime-" && (
+          <a href="./coverage.html">查看全部文档与变体索引</a>
+        )}
+        {sections.map((g, i) => {
+          const rows = matches.filter((x) => groupOf(x) === g),
+            open = !!filter || expanded.includes(g),
+            Icon = byMotion
+              ? [Orbit, Sparkles, MousePointer2, RotateCw, Layers, SwatchBook][
+                  i % 6
+                ]
+              : icons[i];
+          return rows.length ? (
+            <div key={g}>
+              <button
+                className="group"
+                aria-expanded={open}
+                onClick={() => {
+                  if (filter) {
+                    set("");
+                    expand([g]);
+                    return;
+                  }
+                  expand(
+                    open ? expanded.filter((x) => x !== g) : [...expanded, g],
+                  );
+                }}
+              >
+                <Icon />
+                {g}
+                <ChevronRight />
+              </button>
+              {open &&
+                rows.map((x) => (
+                  <a
+                    key={x.id}
+                    href={hrefFor(x)}
+                    aria-current={x.id === item.id ? "page" : undefined}
+                    onClick={(e) => {
+                      if (!e.ctrlKey && !e.metaKey) {
+                        e.preventDefault();
+                        go(x);
+                      }
+                    }}
+                  >
+                    <span>
+                      {x.title.split(" · ")[0]}
+                      {[
+                        "projects",
+                        "ledger",
+                        "ai",
+                        "patterns",
+                        "forms",
+                        "date",
+                        "sort",
+                        "nav",
+                      ].includes(x.id) && (
+                        <small className="exports">
+                          {
+                            (
+                              {
+                                projects: "Button · Dialog",
+                                ledger: "DataTable · Tooltip · RollingNumber",
+                                ai: "Accordion · ToolCall · TaskProgress · ActionApproval",
+                                patterns: "Layout",
+                                forms: "OTP · Field · Toast",
+                                date: "Calendar · Dropzone",
+                                sort: "Sortable · Carousel",
+                                nav: "CommandPalette · Navigation",
+                              } as Record<string, string>
+                            )[x.id]
+                          }
+                        </small>
+                      )}
+                    </span>
+                    {x.title.includes(" · ") && (
+                      <small>{x.title.split(" · ")[1]}</small>
+                    )}
+                  </a>
+                ))}
+            </div>
+          ) : null;
+        })}
+        {!matches.length && <p>没有匹配项</p>}
+      </nav>
+    </div>
+  );
+}
+function App() {
+  const [item, select] = useState<Entry>(current),
+    [menu, toggle] = useState(false),
+    [open, show] = useState(false),
+    [version, reset] = useState(0);
+  const [dark, theme] = useState(() => {
+    try {
+      return localStorage.getItem("dk:studio") !== "light";
+    } catch {
+      return true;
+    }
+  });
+  const i = entries.indexOf(item);
+  function go(next: Entry, push = true) {
+    if (push) history.pushState(null, "", hrefFor(next));
+    if (next.id === item.id) reset((n) => n + 1);
+    select(next);
+    show(false);
+    toggle(false);
+    window.scrollTo(0, 0);
+    if (!document.activeElement?.closest("aside"))
+      requestAnimationFrame(() =>
+        document.querySelector("h1")?.focus({ preventScroll: true }),
+      );
+  }
+  useEffect(() => {
+    document.title = item.title + " · DesignKit";
+  }, [item]);
+  useEffect(() => {
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    try {
+      localStorage.setItem("dk:studio", dark ? "dark" : "light");
+    } catch {}
+  }, [dark]);
+  useEffect(() => {
+    const back = () => go(current(), false),
+      shortcut = (e: KeyboardEvent) => {
+        if (
+          !e.defaultPrevented &&
+          !document.querySelector('[data-example="lab-command-more"]') &&
+          !e.isComposing &&
+          (e.ctrlKey || e.metaKey) &&
+          e.key.toLowerCase() === "k"
+        ) {
+          e.preventDefault();
+          if (!document.querySelector("dialog[open]")) show(true);
+        }
+      };
+    history.scrollRestoration = "manual";
+    window.addEventListener("popstate", back);
+    window.addEventListener("keydown", shortcut);
+    return () => {
+      window.removeEventListener("popstate", back);
+      window.removeEventListener("keydown", shortcut);
+    };
+  }, []);
+  const drawer = useRef<HTMLDialogElement>(null);
+  const saved = useRef<{ top: number; focus: HTMLElement | null }>({
+    top: 0,
+    focus: null,
+  });
+  React.useLayoutEffect(() => {
+    const el = drawer.current!;
+    if (!menu) return;
+    el.showModal();
+    (saved.current.focus || el.querySelector("input"))?.focus({
+      preventScroll: true,
+    });
+    el.scrollTop = saved.current.top;
+    const wide = matchMedia("(min-width: 768px)");
+    const close = () => {
+      if (wide.matches) toggle(false);
+    };
+    wide.addEventListener("change", close);
+    return () => {
+      saved.current = {
+        top: el.scrollTop,
+        focus: el.contains(document.activeElement)
+          ? (document.activeElement as HTMLElement)
+          : null,
+      };
+      el.close();
+      wide.removeEventListener("change", close);
+    };
+  }, [menu]);
+  const dir = <Directory item={item} go={go} />;
+  return (
+    <>
       <Navigation label="主导航">
-        <div className="top">
-          <Button
-            variant="quiet"
-            className="mobile"
-            onClick={() => toggle(true)}
+        <div className="bar">
+          <button
+            className="phone mobile"
             aria-label="目录"
+            onClick={() => toggle(true)}
           >
             <Menu />
-          </Button>
-          <a className="logo" href="./">
-            <Layers />
+          </button>
+          <a
+            className="brand"
+            href={offline ? "#wave" : "./"}
+            onClick={(e) => {
+              e.preventDefault();
+              go(entries[0]);
+            }}
+          >
+            <i aria-hidden="true" />
             DesignKit
           </a>
-          <Button
-            className="search"
+          <span className="release">1.4.0</span>
+          <button
+            className="finder"
             aria-label="搜索手册"
             onClick={() => show(true)}
           >
             <Search />
             <span>搜索手册</span>
             <kbd>Ctrl K</kbd>
-          </Button>
-          <Button
-            variant="quiet"
+          </button>
+          <button
             aria-label={dark ? "浅色模式" : "深色模式"}
             onClick={() => theme(!dark)}
           >
             {dark ? <Sun /> : <Moon />}
-          </Button>
+          </button>
         </div>
       </Navigation>
-      <div className="shell">
-        <aside className="links">{links}</aside>
+      <div className="studio">
+        <aside>{dir}</aside>
         <main>
-          <div className="dk-row title">
-            <h1 tabIndex={-1}>{title}</h1>
-            {components && (
-              <Button variant="quiet" onClick={() => view(!source)}>
-                <Braces />
-                {source ? "返回示例" : "查看 API"}
-              </Button>
-            )}
+          <div className="crumb">
+            <span>{item.group}</span>
+            <ChevronRight />
+            {item.id.startsWith("anime-") ? "v5.1.0" : item.lib}
+            <div />
+            <button
+              aria-label="上一项"
+              disabled={i <= 0}
+              onClick={() => go(entries[i - 1])}
+            >
+              <ArrowLeft />
+            </button>
+            <button
+              aria-label="下一项"
+              disabled={i === entries.length - 1}
+              onClick={() => go(entries[i + 1])}
+            >
+              <ArrowRight />
+            </button>
           </div>
-          {source && (
-            <>
-              <Code
-                text={
-                  "import { " +
-                  components.split(" ").join(", ") +
-                  ' } from "@howeg/designkit"\nimport "@howeg/designkit/styles.css"'
-                }
-              />
-              {components.split(" ").map((name) => (
-                <section key={name}>
-                  <h2>{name}</h2>
-                  <Code text={examples[name]} />
-                  <Code
-                    text={api
-                      .split(/(?=^export )/m)
-                      .filter((x) =>
-                        x
-                          .split("\n")[0]
-                          .includes(
-                            " " +
-                              (name === "DataTable" &&
-                              x.startsWith("export type Column")
-                                ? "Column"
-                                : name),
-                          ),
-                      )
-                      .join("")
-                      .trim()}
-                  />
-                </section>
-              ))}
-            </>
+          <div className="heading">
+            <h1 tabIndex={-1}>{item.title}</h1>
+            {item.ref || item.scenes?.length || item.help ? (
+              <button
+                aria-label="重置示例"
+                title="重置示例"
+                onClick={() => reset(version + 1)}
+              >
+                <RotateCcw />
+              </button>
+            ) : null}
+          </div>
+          {item.help && <p className="hint">{item.help}</p>}
+          {item.ref && (
+            <p className="hint">
+              {item.id.startsWith("texture-")
+                ? "移动指针、轻触或用方向键定位。空格与回车切换位置，Esc 复位。"
+                : item.id.includes("context-menu")
+                  ? "右键打开菜单。"
+                  : item.id.includes("hover") || item.id.includes("tooltip")
+                    ? "悬停或聚焦触发。"
+                    : item.id.startsWith("lab-")
+                      ? "独立示例 · 使用模拟数据"
+                      : "直接体验下方组件，复制示例或完整实现。"}
+            </p>
           )}
-          <div key={id} className="stack" hidden={source}>
-            {id === "ledger" ? (
-              <Ledger />
-            ) : id === "projects" ? (
-              <Projects />
-            ) : id === "ai" ? (
-              <ReviewDemo />
-            ) : id === "archive" ? <Archive /> : id === "patterns" ? (
-              <Patterns />
-            ) : id === "tokens" ? (
-              <Tokens />
-            ) : id === "start" ? (
-              <Start />
-            ) : (
-              <Lab id={id} search={() => show(true)} />
-            )}
+          <div className="stack entered" key={item.id + version}>
+            <Page item={item} />
           </div>
         </main>
       </div>
-      <Dialog title="目录" open={menu} onClose={() => toggle(false)}>
-        <div className="links">{links}</div>
-      </Dialog>
-      <CommandPalette
-        open={open}
-        onClose={() => show(false)}
-        commands={routes.map(([key, label, , kw]) => ({
-          label,
-          keywords: key + " " + kw,
-          run: () => go(key),
-        }))}
-      />
-      {note && (
-        <Toast
-          key={note.text}
-          undo={note.undo}
-          dismiss={() => notify(undefined)}
-        >
-          {note.text}
-        </Toast>
-      )}
-    </Context.Provider>
-  );
-}
-function Lab({ id, search }: { id: string; search: () => void }) {
-  const [code, change] = useState(""),
-    [day, date] = useState(""),
-    [file, choose] = useState<File>(),
-    [list, set] = useState(["检查数据", "汇总成交额", "发送报告"]),
-    [email, input] = useState(""),
-    [blur, touch] = useState(false);
-  const notify = React.useContext(Context);
-  if (id === "forms")
-    return (
-      <>
-        <section>
-          <h2>验证码</h2>
-          <OTP label="输入 6 位数字" value={code} onChange={change} />
-          <p role="status">
-            {code.length === 6 ? "已填满，仅演示输入" : "支持粘贴带空格的数字"}
-          </p>
-        </section>
-        <section>
-          <h2>邮件订阅</h2>
-          <Field
-            type="email"
-            label="接收地址"
-            value={email}
-            onBlur={() => touch(true)}
-            onChange={(e) => input(e.target.value)}
-            error={
-              blur && !/^\S+@\S+\.\S+$/.test(email) ? "请填写完整邮箱地址" : ""
-            }
-          />
-          <Button
-            variant="primary"
-            disabled={!/^\S+@\S+\.\S+$/.test(email)}
-            onClick={() => {
-              input("");
-              touch(false);
-              notify({
-                text: "示例已完成，不会发信",
-                undo: () => input(email),
-              });
-            }}
-          >
-            保存
-          </Button>
-          <Tooltip label="此示例不会发送邮件。">隐私说明</Tooltip>
-        </section>
-      </>
-    );
-  if (id === "date")
-    return (
-      <>
-        <section>
-          <h2>选择结算日</h2>
-          <Calendar value={day} onChange={date} />
-          <p role="status">{day || "尚未选择日期"}</p>
-        </section>
-        <section>
-          <h2>添加对账单</h2>
-          <Dropzone onFile={choose} />
-          {file && (
-            <p>
-              本地文件 {file.name}，{file.size} 字节，未上传
-            </p>
-          )}
-        </section>
-      </>
-    );
-  if (id === "sort")
-    return (
-      <>
-        <section>
-          <h2>报告步骤</h2>
-          <Sortable items={list} onChange={set} />
-        </section>
-        <section>
-          <h2>预览顺序</h2>
-          <Carousel
-            label="报告步骤"
-            slides={list.map((x, i) => (
-              <div className="slide" key={x}>
-                第 {i + 1} 步　{x}
-              </div>
-            ))}
-          />
-        </section>
-      </>
-    );
-  return (
-    <>
-      <p>按 Ctrl K 或 ⌘ K 搜索，方向键选择，回车跳转。按 Esc 回到原处。</p>
-      <div>
-        <Button variant="primary" onClick={search}>
-          打开命令面板
-        </Button>
-      </div>
-      <h2>顶部渐进模糊</h2>
-      <p>向下滚动查看导航边缘。六层遮罩从 0、2、4、8、16 过渡至 24px。</p>
-      {routes.map(([k, l]) => (
-        <p key={k}>
-          <a href={"?page=" + k}>{l}</a>
-        </p>
-      ))}
-    </>
-  );
-}
-const patterns = {
-  z: "Z 型",
-  f: "F 型",
-  grail: "圣杯",
-  single: "单栏",
-  accordion: "手风琴",
-  dashboard: "仪表盘",
-};
-function Patterns() {
-  const [kind, set] = useState<keyof typeof patterns>("grail"),
-    [asset, select] = useState(assets[0]);
-  const rows = trades.filter((x) => x.asset === asset),
-    total = money(rows.reduce((a, x) => a + x.total, 0));
-  const name = <h2>{asset} 月报</h2>,
-    summary = (
-      <p>
-        12 月共成交 {rows.length} 笔，合计 {total} USDT。
-      </p>
-    ),
-    action = (
-      <Button
-        variant="primary"
-        onClick={() => location.assign("?page=ledger&asset=" + asset)}
+      <dialog
+        className="dk-dialog"
+        ref={drawer}
+        aria-label="目录"
+        onCancel={(e) => {
+          e.preventDefault();
+          toggle(false);
+        }}
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            const r = e.currentTarget.getBoundingClientRect();
+            if (
+              e.clientX < r.left ||
+              e.clientX > r.right ||
+              e.clientY < r.top ||
+              e.clientY > r.bottom
+            )
+              toggle(false);
+          }
+        }}
       >
-        查看明细
-      </Button>
-    ),
-    options = (
-      <div>
-        {assets.map((a) => (
-          <Button
-            key={a}
-            variant="quiet"
-            aria-pressed={asset === a}
-            onClick={() => select(a)}
+        <div className="dk-row">
+          <strong>目录</strong>
+          <button
+            className="dk-button"
+            aria-label="关闭"
+            onClick={() => toggle(false)}
           >
-            {a}
-          </Button>
-        ))}
-      </div>
-    );
-  return (
-    <>
-      <div className="tabs">
-        {Object.entries(patterns).map(([k, v]) => (
-          <Button
-            key={k}
-            aria-pressed={k === kind}
-            onClick={() => set(k as typeof kind)}
-          >
-            {v}
-          </Button>
-        ))}
-      </div>
-      <div className="stage">
-        {kind === "accordion" ? (
-          <Accordion
-            items={assets.map((a) => ({
-              title: a,
-              body: (
-                <p>{trades.filter((x) => x.asset === a).length} 笔模拟交易</p>
-              ),
-            }))}
-          />
-        ) : (
-          <Layout kind={kind}>
-            {kind === "grail" ? (
-              <>
-                {name}
-                {options}
-                {summary}
-                {action}
-                <small>模拟交易记录</small>
-              </>
-            ) : kind === "z" ? (
-              <>
-                {name}
-                {options}
-                {summary}
-                {action}
-              </>
-            ) : kind === "dashboard" ? (
-              <>
-                {options}
-                <div>
-                  <h2>{total}</h2>成交额（USDT）
-                </div>
-                <div>
-                  <h2>{rows.length}</h2>笔成交
-                </div>
-                {action}
-              </>
-            ) : (
-              <>
-                {name}
-                {options}
-                {summary}
-                {action}
-              </>
-            )}
-          </Layout>
-        )}
-      </div>
-      <Code
-        text={
-          kind === "accordion"
-            ? '<Accordion items={[{ title: "时间范围", body: "最近一周" }]} />'
-            : '<Layout kind="' + kind + '">…</Layout>'
-        }
-      />
-    </>
-  );
-}
-function Tokens() {
-  return (
-    <>
-      <div className="scale">
-        {Object.entries(tokens.base)
-          .filter(([k]) => k.startsWith("brand-"))
-          .map(([k, v]) => (
-            <div key={k}>
-              <div style={{ background: v }} />
-              {k.slice(6)}
-            </div>
-          ))}
-      </div>
-      <DataTable
-        label="主题映射"
-        rowKey={(x) => x}
-        rows={Object.keys(tokens.light) as (keyof typeof tokens.light)[]}
-        columns={[
-          { label: "变量", get: (k) => "--dk-" + k },
-          { label: "浅色", get: (k) => tokens.light[k] },
-          { label: "深色", get: (k) => tokens.dark[k] },
-        ]}
-      />
-      <Accordion
-        items={[
-          {
-            title: "基础变量",
-            body: <Code text={JSON.stringify(tokens.base, null, 2)} />,
-          },
-        ]}
-      />
-    </>
-  );
-}
-function Start() {
-  return (
-    <>
-      <section>
-        <h2>页面模板</h2>
- <div className="dk-row">{routes.slice(0,4).map(([key,label])=><a key={key} href={"?page="+key}>{label}</a>)}</div>
- <Code text={'import { Workflow } from "./docs/workflows"\nimport "./src/styles.css"\nimport "./docs/site.css"\n\nexport default function Page(){ return <Workflow kind="projects" /> }'} />
- {import.meta.env.PROD && <a href="./library/#dk-archive">查看归档动效与操作示例</a>}
- </section><section><h2>安装本地包</h2>
-        <p>在组件库目录构建并打包，再从项目安装生成的文件。</p>
-        <Code text={"npm ci\nnpm run build\nnpm pack"} />
-        <Code
-          text={
-            "npm install ../DesignKit/howeg-designkit-1.1.0.tgz react react-dom"
-          }
+            ×
+          </button>
+        </div>
+        {dir}
+      </dialog>
+      {open && (
+        <CommandPalette
+          open={open}
+          onClose={() => show(false)}
+          commands={[
+            ...original,
+            ...entries.filter((x) => !original.includes(x)),
+          ].map((x) => ({
+            label: x.title + " · " + x.group,
+            keywords: keywords(x) + " " + (extraTags.get(x.id) ?? ""),
+            run: () => go(x),
+          }))}
         />
-      </section>
-      <section>
-        <h2>React</h2>
-        <Code
-          text={
-            'import { Button } from "@howeg/designkit"\nimport "@howeg/designkit/styles.css"\n\nexport default function Editor(){\n  return <div className="dk" data-theme="light">\n    <Button variant="primary" onClick={() => window.print()}>打印</Button>\n  </div>\n}'
-          }
-        />
-      </section>
-      <section>
-        <h2>原生 HTML</h2>
-        <p>将包内 src 和 tokens 目录放在同一层。</p>
-        <Code
-          text={
-            '<link rel="stylesheet" href="./src/styles.css">\n<body class="dk"><button class="dk-button dk-primary">保存</button></body>'
-          }
-        />
-        <a href="./native.html">打开原生表单</a>
-      </section>
-      <section>
-        <h2>项目设计规范</h2>
-        <p>
-          从 DesignKit
-          根目录运行下方命令，预览目标项目将写入的技能文件。核对路径后添加
-          --apply。
-        </p>
-        <Code text={'node adapters/install.mjs "../my-project" all'} />
-        <a download="DESIGN.md" href={designUrl}>
-          下载 DESIGN.md
-        </a>
-        <a download="adapters.md" href={adapterUrl}>
-          下载四种工具的安装说明
-        </a>
-      </section>
+      )}
     </>
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);
-

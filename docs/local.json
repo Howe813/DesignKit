@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "affect-tool-call-card-classic",
+    "title": "工具调用 · Classic",
+    "interaction": "live/affect.html?tool-call-card&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "texture-warp",
+    "title": "Textures · Warp",
+    "interaction": "live/texture.html?warp",
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-pinch",
+    "title": "Textures · Pinch",
+    "interaction": "live/texture.html?pinch",
+    "scene": "交互纹理"
+  },
+  {
+    "id": "affect-decision-inbox-clean",
+    "title": "决策收件箱 · Clean",
+    "interaction": "live/affect.html?decision-inbox&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-logo-marquee-clean",
+    "title": "标志走马灯 · Clean",
+    "interaction": "live/affect.html?logo-marquee&clean",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-logo-marquee-classic",
+    "title": "标志走马灯 · Classic",
+    "interaction": "live/affect.html?logo-marquee&classic",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-testimonial-wall-clean",
+    "title": "评价墙 · Clean",
+    "interaction": "live/affect.html?testimonial-wall&clean",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-testimonial-wall-classic",
+    "title": "评价墙 · Classic",
+    "interaction": "live/affect.html?testimonial-wall&classic",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-avatar-clean",
+    "title": "头像 · Clean",
+    "interaction": "live/affect.html?avatar&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-avatar-classic",
+    "title": "头像 · Classic",
+    "interaction": "live/affect.html?avatar&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-badge-clean",
+    "title": "徽标 · Clean",
+    "interaction": "live/affect.html?badge&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-badge-classic",
+    "title": "徽标 · Classic",
+    "interaction": "live/affect.html?badge&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-breadcrumb-clean",
+    "title": "面包屑 · Clean",
+    "interaction": "live/affect.html?breadcrumb&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-breadcrumb-classic",
+    "title": "面包屑 · Classic",
+    "interaction": "live/affect.html?breadcrumb&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-button-clean",
+    "title": "按钮 · Clean",
+    "interaction": "live/affect.html?button&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-button-classic",
+    "title": "按钮 · Classic",
+    "interaction": "live/affect.html?button&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-card-clean",
+    "title": "内容卡 · Clean",
+    "interaction": "live/affect.html?card&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-card-classic",
+    "title": "内容卡 · Classic",
+    "interaction": "live/affect.html?card&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-change-summary-clean",
+    "title": "变更摘要 · Clean",
+    "interaction": "live/affect.html?change-summary&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-change-summary-classic",
+    "title": "变更摘要 · Classic",
+    "interaction": "live/affect.html?change-summary&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-checkbox-clean",
+    "title": "复选框 · Clean",
+    "interaction": "live/affect.html?checkbox&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-checkbox-classic",
+    "title": "复选框 · Classic",
+    "interaction": "live/affect.html?checkbox&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-code-block-clean",
+    "title": "代码块 · Clean",
+    "interaction": "live/affect.html?code-block&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-code-block-classic",
+    "title": "代码块 · Classic",
+    "interaction": "live/affect.html?code-block&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-color-picker-clean",
+    "title": "拾色器 · Clean",
+    "interaction": "live/affect.html?color-picker&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-color-picker-classic",
+    "title": "拾色器 · Classic",
+    "interaction": "live/affect.html?color-picker&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-comment-thread-clean",
+    "title": "评论串 · Clean",
+    "interaction": "live/affect.html?comment-thread&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-comment-thread-classic",
+    "title": "评论串 · Classic",
+    "interaction": "live/affect.html?comment-thread&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-context-menu-clean",
+    "title": "右键菜单 · Clean",
+    "interaction": "live/affect.html?context-menu&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-context-menu-classic",
+    "title": "右键菜单 · Classic",
+    "interaction": "live/affect.html?context-menu&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-date-picker-clean",
+    "title": "日期选择 · Clean",
+    "interaction": "live/affect.html?date-picker&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-date-picker-classic",
+    "title": "日期选择 · Classic",
+    "interaction": "live/affect.html?date-picker&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-decision-inbox-classic",
+    "title": "决策收件箱 · Classic",
+    "interaction": "live/affect.html?decision-inbox&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-dialog-clean",
+    "title": "对话框 · Clean",
+    "interaction": "live/affect.html?dialog&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-dialog-classic",
+    "title": "对话框 · Classic",
+    "interaction": "live/affect.html?dialog&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-dropdown-menu-clean",
+    "title": "下拉菜单 · Clean",
+    "interaction": "live/affect.html?dropdown-menu&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-dropdown-menu-classic",
+    "title": "下拉菜单 · Classic",
+    "interaction": "live/affect.html?dropdown-menu&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-email-draft-clean",
+    "title": "邮件草稿 · Clean",
+    "interaction": "live/affect.html?email-draft&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-email-draft-classic",
+    "title": "邮件草稿 · Classic",
+    "interaction": "live/affect.html?email-draft&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-empty-state-clean",
+    "title": "空状态 · Clean",
+    "interaction": "live/affect.html?empty-state&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-empty-state-classic",
+    "title": "空状态 · Classic",
+    "interaction": "live/affect.html?empty-state&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-filter-menu-clean",
+    "title": "筛选菜单 · Clean",
+    "interaction": "live/affect.html?filter-menu&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-filter-menu-classic",
+    "title": "筛选菜单 · Classic",
+    "interaction": "live/affect.html?filter-menu&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-form-field-clean",
+    "title": "表单字段 · Clean",
+    "interaction": "live/affect.html?form-field&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-form-field-classic",
+    "title": "表单字段 · Classic",
+    "interaction": "live/affect.html?form-field&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-hover-card-clean",
+    "title": "悬停卡片 · Clean",
+    "interaction": "live/affect.html?hover-card&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-hover-card-classic",
+    "title": "悬停卡片 · Classic",
+    "interaction": "live/affect.html?hover-card&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-icon-button-clean",
+    "title": "图标按钮 · Clean",
+    "interaction": "live/affect.html?icon-button&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-icon-button-classic",
+    "title": "图标按钮 · Classic",
+    "interaction": "live/affect.html?icon-button&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-kbd-clean",
+    "title": "快捷键 · Clean",
+    "interaction": "live/affect.html?kbd&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-kbd-classic",
+    "title": "快捷键 · Classic",
+    "interaction": "live/affect.html?kbd&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-message-actions-clean",
+    "title": "消息操作 · Clean",
+    "interaction": "live/affect.html?message-actions&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-message-actions-classic",
+    "title": "消息操作 · Classic",
+    "interaction": "live/affect.html?message-actions&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-notification-stack-clean",
+    "title": "通知堆叠 · Clean",
+    "interaction": "live/affect.html?notification-stack&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-notification-stack-classic",
+    "title": "通知堆叠 · Classic",
+    "interaction": "live/affect.html?notification-stack&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-number-input-clean",
+    "title": "数字输入 · Clean",
+    "interaction": "live/affect.html?number-input&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-number-input-classic",
+    "title": "数字输入 · Classic",
+    "interaction": "live/affect.html?number-input&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-otp-input-clean",
+    "title": "验证码 · Clean",
+    "interaction": "live/affect.html?otp-input&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-otp-input-classic",
+    "title": "验证码 · Classic",
+    "interaction": "live/affect.html?otp-input&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-pagination-clean",
+    "title": "分页 · Clean",
+    "interaction": "live/affect.html?pagination&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-pagination-classic",
+    "title": "分页 · Classic",
+    "interaction": "live/affect.html?pagination&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-popover-clean",
+    "title": "弹出面板 · Clean",
+    "interaction": "live/affect.html?popover&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-popover-classic",
+    "title": "弹出面板 · Classic",
+    "interaction": "live/affect.html?popover&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-profile-menu-clean",
+    "title": "个人菜单 · Clean",
+    "interaction": "live/affect.html?profile-menu&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-profile-menu-classic",
+    "title": "个人菜单 · Classic",
+    "interaction": "live/affect.html?profile-menu&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-progress-tracker-clean",
+    "title": "进度跟踪 · Clean",
+    "interaction": "live/affect.html?progress-tracker&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-progress-tracker-classic",
+    "title": "进度跟踪 · Classic",
+    "interaction": "live/affect.html?progress-tracker&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-rating-clean",
+    "title": "评分 · Clean",
+    "interaction": "live/affect.html?rating&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-rating-classic",
+    "title": "评分 · Classic",
+    "interaction": "live/affect.html?rating&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-reaction-bar-clean",
+    "title": "回应栏 · Clean",
+    "interaction": "live/affect.html?reaction-bar&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-reaction-bar-classic",
+    "title": "回应栏 · Classic",
+    "interaction": "live/affect.html?reaction-bar&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-resizable-clean",
+    "title": "分栏调整 · Clean",
+    "interaction": "live/affect.html?resizable&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-resizable-classic",
+    "title": "分栏调整 · Classic",
+    "interaction": "live/affect.html?resizable&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-scroll-area-clean",
+    "title": "滚动区域 · Clean",
+    "interaction": "live/affect.html?scroll-area&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-scroll-area-classic",
+    "title": "滚动区域 · Classic",
+    "interaction": "live/affect.html?scroll-area&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-segmented-control-clean",
+    "title": "分段选择 · Clean",
+    "interaction": "live/affect.html?segmented-control&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-segmented-control-classic",
+    "title": "分段选择 · Classic",
+    "interaction": "live/affect.html?segmented-control&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-select-clean",
+    "title": "下拉选择 · Clean",
+    "interaction": "live/affect.html?select&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-select-classic",
+    "title": "下拉选择 · Classic",
+    "interaction": "live/affect.html?select&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-separator-clean",
+    "title": "分隔线 · Clean",
+    "interaction": "live/affect.html?separator&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-separator-classic",
+    "title": "分隔线 · Classic",
+    "interaction": "live/affect.html?separator&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-skeleton-clean",
+    "title": "骨架屏 · Clean",
+    "interaction": "live/affect.html?skeleton&clean",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-skeleton-classic",
+    "title": "骨架屏 · Classic",
+    "interaction": "live/affect.html?skeleton&classic",
+    "scene": "内容展示"
+  },
+  {
+    "id": "affect-smart-recommendation-clean",
+    "title": "智能推荐 · Clean",
+    "interaction": "live/affect.html?smart-recommendation&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-smart-recommendation-classic",
+    "title": "智能推荐 · Classic",
+    "interaction": "live/affect.html?smart-recommendation&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-spinner-clean",
+    "title": "加载指示 · Clean",
+    "interaction": "live/affect.html?spinner&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-spinner-classic",
+    "title": "加载指示 · Classic",
+    "interaction": "live/affect.html?spinner&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-switch-clean",
+    "title": "开关 · Clean",
+    "interaction": "live/affect.html?switch&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-switch-classic",
+    "title": "开关 · Classic",
+    "interaction": "live/affect.html?switch&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-tag-input-clean",
+    "title": "标签输入 · Clean",
+    "interaction": "live/affect.html?tag-input&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-tag-input-classic",
+    "title": "标签输入 · Classic",
+    "interaction": "live/affect.html?tag-input&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-text-area-clean",
+    "title": "多行输入 · Clean",
+    "interaction": "live/affect.html?text-area&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-text-area-classic",
+    "title": "多行输入 · Classic",
+    "interaction": "live/affect.html?text-area&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-text-field-clean",
+    "title": "文本输入 · Clean",
+    "interaction": "live/affect.html?text-field&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-text-field-classic",
+    "title": "文本输入 · Classic",
+    "interaction": "live/affect.html?text-field&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-thinking-loader-clean",
+    "title": "思考提示 · Clean",
+    "interaction": "live/affect.html?thinking-loader&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-thinking-loader-classic",
+    "title": "思考提示 · Classic",
+    "interaction": "live/affect.html?thinking-loader&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-time-picker-clean",
+    "title": "时间选择 · Clean",
+    "interaction": "live/affect.html?time-picker&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-time-picker-classic",
+    "title": "时间选择 · Classic",
+    "interaction": "live/affect.html?time-picker&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-tips-panel-clean",
+    "title": "提示面板 · Clean",
+    "interaction": "live/affect.html?tips-panel&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-tips-panel-classic",
+    "title": "提示面板 · Classic",
+    "interaction": "live/affect.html?tips-panel&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-toggle-group-clean",
+    "title": "切换组 · Clean",
+    "interaction": "live/affect.html?toggle-group&clean",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-toggle-group-classic",
+    "title": "切换组 · Classic",
+    "interaction": "live/affect.html?toggle-group&classic",
+    "scene": "输入与验证"
+  },
+  {
+    "id": "affect-tool-call-card-clean",
+    "title": "工具调用 · Clean",
+    "interaction": "live/affect.html?tool-call-card&clean",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-tooltip-clean",
+    "title": "气泡提示 · Clean",
+    "interaction": "live/affect.html?tooltip&clean",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-tooltip-classic",
+    "title": "气泡提示 · Classic",
+    "interaction": "live/affect.html?tooltip&classic",
+    "scene": "操作与反馈"
+  },
+  {
+    "id": "affect-tree-view-clean",
+    "title": "树形导航 · Clean",
+    "interaction": "live/affect.html?tree-view&clean",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-tree-view-classic",
+    "title": "树形导航 · Classic",
+    "interaction": "live/affect.html?tree-view&classic",
+    "scene": "导航与布局"
+  },
+  {
+    "id": "affect-agent-team-classic",
+    "title": "智能体团队 · AffectUI",
+    "interaction": "live/affect.html?agent-team&classic",
+    "scene": "人工智能"
+  },
+  {
+    "id": "affect-cover-flow-classic",
+    "title": "封面轮播 · AffectUI",
+    "interaction": "live/affect.html?cover-flow&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-empty-calendar-classic",
+    "title": "空日历 · AffectUI",
+    "interaction": "live/affect.html?empty-calendar&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-enrichment-orbit-classic",
+    "title": "数据补全轨道 · AffectUI",
+    "interaction": "live/affect.html?enrichment-orbit&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-frost-cloud-classic",
+    "title": "冰霜云 · AffectUI",
+    "interaction": "live/affect.html?frost-cloud&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-ghosted-chat-classic",
+    "title": "对话占位 · AffectUI",
+    "interaction": "live/affect.html?ghosted-chat&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-glow-cloud-classic",
+    "title": "发光云 · AffectUI",
+    "interaction": "live/affect.html?glow-cloud&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-integration-beam-classic",
+    "title": "集成连线 · AffectUI",
+    "interaction": "live/affect.html?integration-beam&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-integration-grid-classic",
+    "title": "集成矩阵 · AffectUI",
+    "interaction": "live/affect.html?integration-grid&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-layer-stack-classic",
+    "title": "图层堆栈 · AffectUI",
+    "interaction": "live/affect.html?layer-stack&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-lead-sourcing-classic",
+    "title": "线索获取 · AffectUI",
+    "interaction": "live/affect.html?lead-sourcing&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-logo-cluster-classic",
+    "title": "标志组合 · AffectUI",
+    "interaction": "live/affect.html?logo-cluster&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-model-orbit-classic",
+    "title": "模型轨道 · AffectUI",
+    "interaction": "live/affect.html?model-orbit&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-model-wheel-classic",
+    "title": "模型转轮 · AffectUI",
+    "interaction": "live/affect.html?model-wheel&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-region-dach-classic",
+    "title": "区域地图 · AffectUI",
+    "interaction": "live/affect.html?region-dach&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-side-folder-classic",
+    "title": "侧向文件夹 · AffectUI",
+    "interaction": "live/affect.html?side-folder&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-tab-overload-classic",
+    "title": "多标签页 · AffectUI",
+    "interaction": "live/affect.html?tab-overload&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-team-invite-classic",
+    "title": "团队邀请 · AffectUI",
+    "interaction": "live/affect.html?team-invite&classic",
+    "scene": "插画"
+  },
+  {
+    "id": "affect-grid-background-classic",
+    "title": "网格背景 · AffectUI",
+    "interaction": "live/affect.html?grid-background&classic",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-number-ticker-classic",
+    "title": "数字滚动 · AffectUI",
+    "interaction": "live/affect.html?number-ticker&classic",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-shimmer-loader-classic",
+    "title": "流光加载 · AffectUI",
+    "interaction": "live/affect.html?shimmer-loader&classic",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "affect-text-reveal-classic",
+    "title": "文字显现 · AffectUI",
+    "interaction": "live/affect.html?text-reveal&classic",
+    "scene": "动效与区块"
+  },
+  {
+    "id": "source-u0",
+    "title": "AffectUI 仓库",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u1",
+    "title": "Apple HIG",
+    "interaction": null,
+    "scene": "设计体系"
+  },
+  {
+    "id": "source-u2",
+    "title": "Material Design 3",
+    "interaction": null,
+    "scene": "设计体系"
+  },
+  {
+    "id": "source-u3",
+    "title": "Fluent 2",
+    "interaction": null,
+    "scene": "设计体系"
+  },
+  {
+    "id": "source-u4",
+    "title": "Carbon",
+    "interaction": null,
+    "scene": "设计体系"
+  },
+  {
+    "id": "source-u5",
+    "title": "Mose",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u6",
+    "title": "Sonner",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u7",
+    "title": "cmdk",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u8",
+    "title": "input-otp",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u9",
+    "title": "NumberFlow",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u10",
+    "title": "Embla Carousel",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u11",
+    "title": "dnd kit",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u12",
+    "title": "React DayPicker",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u13",
+    "title": "react-dropzone",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u14",
+    "title": "TanStack Table",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u15",
+    "title": "Floating UI",
+    "interaction": null,
+    "scene": "组件仓库"
+  },
+  {
+    "id": "source-u16",
+    "title": "AffectUI 官网",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u17",
+    "title": "BoardUI",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u18",
+    "title": "阿零主页（署名）",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u19",
+    "title": "阿零主页（重复）",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u20",
+    "title": "阿零六布局帖",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u21",
+    "title": "The Design System Guide",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u22",
+    "title": "Componly",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u23",
+    "title": "Design System Checklist",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u24",
+    "title": "Design Systems Surf",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u25",
+    "title": "Design Systems Repo",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u26",
+    "title": "Component Gallery",
+    "interaction": null,
+    "scene": "布局与灵感"
+  },
+  {
+    "id": "source-u27",
+    "title": "Hallmark",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u28",
+    "title": "UI/UX Pro Max",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u29",
+    "title": "Taste Skill",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u30",
+    "title": "Scroll World",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u31",
+    "title": "Jakub’s Skills",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u32",
+    "title": "Frontend Slides",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u33",
+    "title": "Diagram Design",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u34",
+    "title": "Archify",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u35",
+    "title": "AI Website Cloner",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "source-u36",
+    "title": "Google Stitch Skills",
+    "interaction": null,
+    "scene": "设计技能"
+  },
+  {
+    "id": "texture-watch",
+    "title": "Textures · Watch",
+    "interaction": "live/texture.html?watch",
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-pillars",
+    "title": "Textures · Pillars",
+    "interaction": "live/texture.html?pillars",
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-twist",
+    "title": "Textures · Twist",
+    "interaction": "live/texture.html?twist",
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-settle",
+    "title": "Textures · Settle",
+    "interaction": "live/texture.html?settle",
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-gaze",
+    "title": "Textures · Gaze",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-gears",
+    "title": "Textures · Gears",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-shear",
+    "title": "Textures · Shear",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-curtain",
+    "title": "Textures · Curtain",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-cells",
+    "title": "Textures · Cells",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-rise",
+    "title": "Textures · Rise",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-mountain",
+    "title": "Textures · Mountain",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-shutter",
+    "title": "Textures · Shutter",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-bloom",
+    "title": "Textures · Bloom",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-iris",
+    "title": "Textures · Iris",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-quatrefoil",
+    "title": "Textures · Quatrefoil",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-fork",
+    "title": "Textures · Fork",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-lift",
+    "title": "Textures · Lift",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-fill",
+    "title": "Textures · Fill",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-beam",
+    "title": "Textures · Beam",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-sphere",
+    "title": "Textures · Sphere",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-swell",
+    "title": "Textures · Swell",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-flip",
+    "title": "Textures · Flip",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-glow",
+    "title": "Textures · Glow",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-pop",
+    "title": "Textures · Pop",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-blinds",
+    "title": "Textures · Blinds",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-current",
+    "title": "Textures · Current",
+    "interaction": null,
+    "scene": "交互纹理"
+  },
+  {
+    "id": "texture-magnet",
+    "title": "Textures · Magnet",
+    "interaction": null,
+    "scene": "交互纹理"
+  }
+]

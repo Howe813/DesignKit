@@ -1,12 +1,25 @@
 {
   "name": "@howeg/designkit",
-  "version": "1.1.0",
+  "version": "1.4.0",
   "type": "module",
   "private": true,
   "files": [
-    "dist",
-    "tokens",
-    "src/styles.css"
+    "dist/index.js",
+    "dist/index.d.ts",
+    "dist/interactions/*.js",
+    "dist/interactions/*.d.ts",
+    "tokens/tokens.json",
+    "tokens/tokens.css",
+    "src/styles.css",
+    "THIRD_PARTY.md",
+    "dist/visuals/*.js",
+    "dist/visuals/*.d.ts",
+    "dist/texture-effects/*.js",
+    "dist/texture-effects/*.d.ts",
+    "dist/motion/*.js",
+    "dist/motion/*.d.ts",
+    "dist/reference-effects/*.js",
+    "dist/reference-effects/*.d.ts"
   ],
   "exports": {
     ".": {
@@ -15,19 +28,46 @@
     },
     "./styles.css": "./src/styles.css",
     "./tokens.css": "./tokens/tokens.css",
-    "./tokens.json": "./tokens/tokens.json"
+    "./tokens.json": "./tokens/tokens.json",
+    "./interactions/*": {
+      "types": "./dist/interactions/*.d.ts",
+      "import": "./dist/interactions/*.js"
+    },
+    "./visuals/*": {
+      "types": "./dist/visuals/*.d.ts",
+      "import": "./dist/visuals/*.js"
+    },
+    "./texture-effects": {
+      "types": "./dist/texture-effects/index.d.ts",
+      "import": "./dist/texture-effects/index.js"
+    },
+    "./motion": {
+      "types": "./dist/motion/index.d.ts",
+      "import": "./dist/motion/index.js"
+    },
+    "./motion/*": {
+      "types": "./dist/motion/*.d.ts",
+      "import": "./dist/motion/*.js"
+    },
+    "./reference-effects": {
+      "types": "./dist/reference-effects/index.d.ts",
+      "import": "./dist/reference-effects/index.js"
+    },
+    "./reference-effects/*": {
+      "types": "./dist/reference-effects/*.d.ts",
+      "import": "./dist/reference-effects/*.js"
+    }
   },
   "scripts": {
-    "predev": "node scripts/tokens.mjs && tsc",
+    "compile": "node scripts/tokens.mjs && tsc",
+    "generate": "npm run compile && node scripts/texture-source.mjs && node scripts/scene-source.mjs",
+    "predev": "npm run generate",
     "dev": "vite --host 127.0.0.1 --port 5186 --strictPort",
-    "prepack": "node scripts/tokens.mjs && tsc",
-    "build": "node scripts/tokens.mjs && tsc && tsc --noEmit --rootDir . --jsx react-jsx --module esnext --moduleResolution bundler --strict --skipLibCheck --target es2022 --resolveJsonModule docs/main.tsx && vite build --outDir site",
+    "build": "npm run generate && tsc -p docs/tsconfig.json && vite build --outDir site",
     "preview": "vite preview --host 127.0.0.1 --outDir site --port 4186 --strictPort",
-    "test": "node scripts/consumer.mjs && node scripts/test-approval.mjs",
-    "verify": "node scripts/verify.mjs",
-    "verify:handbook": "npm run build && node skills/designkit/scripts/live/live.mjs --handbook site",
-    "pack:review": "npm pack ./skills/designkit/scripts/live",
-    "postbuild": "node release-prep/build-library.mjs"
+    "test": "npm run compile && node scripts/test-approval.mjs && node scripts/check.mjs && node adapters/test.mjs",
+    "prepack": "npm run compile",
+    "build:offline": "npm run generate && node scripts/offline.mjs && node scripts/catalog.mjs"
   },
   "peerDependencies": {
     "react": "^18.3 || ^19",
@@ -36,7 +76,9 @@
   "devDependencies": {
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "0.188.0",
     "axe-core": "^4.14.1",
+    "highlight.js": "^11.13.0",
     "lucide-react": "^1.96.0",
     "prettier": "^3.10.3",
     "react": "^19.3.1",
@@ -45,6 +87,35 @@
     "vite": "^7.3.8"
   },
   "dependencies": {
-    "@floating-ui/react": "^0.27.20"
+    "@dnd-kit/core": "6.3.1",
+    "@dnd-kit/sortable": "10.0.0",
+    "@dnd-kit/utilities": "3.2.2",
+    "@floating-ui/react": "0.27.20",
+    "@hugeicons/core-free-icons": "4.5.1",
+    "@number-flow/react": "0.6.2",
+    "@tanstack/react-query": "5.108.10",
+    "@tanstack/react-table": "8.21.3",
+    "@uppy/core": "6.5.0",
+    "@uppy/tus": "6.0.3",
+    "animejs": "5.1.0",
+    "boring-avatars": "2.0.4",
+    "cmdk": "1.1.1",
+    "embla-carousel-react": "8.6.0",
+    "fuse.js": "7.5.0",
+    "input-otp": "1.5.0",
+    "react-day-picker": "9.14.0",
+    "react-dropzone": "20.2.3",
+    "react-error-boundary": "6.1.7",
+    "react-hot-toast": "2.6.1",
+    "react-idle-timer": "5.7.3",
+    "sonner": "2.0.8",
+    "three": "0.188.0",
+    "thumbhash": "0.1.1",
+    "zod": "4.6.7",
+    "zundo": "2.3.0",
+    "zustand": "5.1.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }

@@ -1,8 +1,9 @@
 # 权利与来源
 
-自有源码按私有项目管理。没有为外部再分发授予许可。维护者核验作者、雇佣或委托权属与衍生关系，在有明确授权前保持私有。新增外部代码、字体、图标、文案、视频和数据需逐项登记作者、原始 URL、版本或提交、许可原文、修改内容、再分发范围及署名位置。未知、仅可在线查看、受登录或付费约束的材料不得收录。
+Mose 与 BoardUI 的历史入口仅用于索引，详见[来源范围](SOURCES.md)。
 
-- Apple HIG、Material、Fluent、Carbon 等引用见 DESIGN.md。保留设计问题与独立实现的判断。原站文档、网页副本、浏览会话、AffectUI 等下载源码与截图均留在本地研究区。
-- 发布包只包含源码和依赖声明。React、React DOM、Scheduler、Floating UI 各子包与 tabbable 按锁文件 MIT 处理。Lucide 的 ISC 及其中 Cole Bemis 图标的 MIT 声明都须保留。构建从本机安装包复制完整许可证到 site/THIRD-PARTY-NOTICES.txt，升级时对照实际打包模块复核覆盖范围。
-- axe-core 为 MPL-2.0，Playwright Core 与 TypeScript 为 Apache-2.0。开发依赖还涉及 MIT、ISC、BSD-3-Clause。工具依赖由安装者按锁文件获取，禁止直接纳入源码存档。若需分发工具或编译站点须另审所有依赖、源码提供义务和声明文件。
-- 系统字体只声明名称。自制截图与帧在消费端重新生成，可能含第三方图标。不得把本地生成目录、原始访谈、客户标识、内部域名、密钥、真实交易、会话状态或个人路径合入代码。私有仓库同样执行此规则。
+公开查阅不授予自有源码的开源许可或额外再分发权。第三方内容适用各自的许可。维护者须核验作者、雇佣或委托权属与衍生关系。新增外部代码、字体、图标、文案、视频和数据需逐项登记作者、原始 URL、版本或提交、许可原文、修改内容、再分发范围及署名位置。未知、仅可在线查看、受登录或付费约束的材料不得收录。
+
+- 运行时依赖和 AffectUI 的版权与许可原文见 [THIRD_PARTY.md](../THIRD_PARTY.md)。src/visuals 中的上游组件保留原许可与来源链接。示例使用本地数据。设计规范与官方文档链接用于说明来源，未收录研究截图或第三方站点归档。
+- 离线包内的 NOTICES.txt 汇总实际打包模块的许可证，包括 React、React DOM、Scheduler 与 Lucide 的 ISC 和 MIT 声明。分发时须随包保留。自行部署构建站点前也请执行 npm run build:offline，随站提供该文件。
+- 开发与可选平台依赖的版本、完整性及许可标识见 [package-lock.json](../package-lock.json)。TypeScript 适用 Apache-2.0，axe-core 适用 MPL-2.0，Vite 适用 MIT。combine-errors 3.0.4 的锁文件缺少许可字段，安装包内 License.md 标明 MIT，版权归 Matthew Mueller (2016)。其他依赖还包括 ISC、BSD-3-Clause、0BSD、BlueOak-1.0.0 与 MIT 或 CC0-1.0。工具依赖由安装者单独获取。重新分发工具或变更版本时须复核声明与源码提供义务。

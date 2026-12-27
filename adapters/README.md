@@ -1,17 +1,16 @@
 # 项目安装
 
-从 DesignKit 根目录运行。建议使用 Node 22.12+。目标为已存在的专用项目目录。省略 --apply 只预览。只需一个工具时把 all 换为对应名称。
+从 DesignKit 根目录运行。先执行 npm ci 和 npm run compile 生成令牌样式。建议使用 Node 22.12+。目标为已存在的专用项目目录。省略 --apply 只预览。只需一个工具时把 all 换为对应名称。
 
 ~~~sh
 node adapters/install.mjs "../my-project" all
 node adapters/install.mjs "../my-project" all --apply
 node adapters/test.mjs
-node adapters/test-library.mjs
 ~~~
 
-技能安装不携带研究素材。按 [离线检索与验收](../release-prep/README.md) 生成自制示例后，运行 node adapters/test-library.mjs site/library/manifest.json Dialog。
+技能安装不携带研究素材。可选的检索功能需提供自己的授权资料库。
 
-2026-12-26 在 Ego 查阅以下官方页面并比对项目路径。表中的实际入口位于目标项目根目录。安装只写本地项目，不修改用户配置、信任状态、权限、全局目录或云端。
+表中的实际入口位于目标项目根目录。安装只写本地项目，不修改用户配置、信任状态、权限、全局目录或云端。
 
 | 参数和官方文档 | SKILL.md 所在目录 | 检查方式 |
 |---|---|---|

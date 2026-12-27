@@ -1,0 +1,21 @@
+﻿序号	场景	仓库	依赖	许可	入口	单项导入
+1	全局命令面板	https://github.com/dip/cmdk	cmdk@1.1.1	MIT	index.html#demo-command	@howeg/designkit/interactions/command
+2	消息通知	https://github.com/emilkowalski/sonner	sonner@2.0.8	MIT	index.html#demo-toast	@howeg/designkit/interactions/toast
+3	浮层定位	https://github.com/floating-ui/floating-ui	@floating-ui/react@0.27.20	MIT	index.html#demo-tooltip	@howeg/designkit/interactions/tooltip
+4	数字过渡	https://github.com/barvian/number-flow	@number-flow/react@0.6.2	MIT	index.html#demo-number	@howeg/designkit/interactions/number
+5	轮播	https://github.com/davidjerleke/embla-carousel	embla-carousel-react@8.6.0	MIT	index.html#demo-carousel	@howeg/designkit/interactions/carousel
+6	数据表格	https://github.com/TanStack/table	@tanstack/react-table@8.21.3	MIT	index.html#demo-table	@howeg/designkit/interactions/table
+7	拖拽	https://github.com/clauderic/dnd-kit	@dnd-kit/core@6.3.1 @dnd-kit/sortable@10.0.0 @dnd-kit/utilities@3.2.2	MIT	index.html#demo-sortable	@howeg/designkit/interactions/sortable
+8	文件选择	https://github.com/react-dropzone/react-dropzone	react-dropzone@20.2.3	MIT	index.html#demo-upload	@howeg/designkit/interactions/upload
+9	日期选择	https://github.com/gpbl/react-day-picker	react-day-picker@9.14.0	MIT	index.html#demo-calendar	@howeg/designkit/interactions/calendar
+10	验证码	https://github.com/guilhermerodz/input-otp	input-otp@1.5.0	MIT	index.html#demo-otp	@howeg/designkit/interactions/otp
+11	图片加载	https://github.com/evanw/thumbhash	thumbhash@0.1.1	MIT	index.html#demo-thumbhash	@howeg/designkit/interactions/thumbhash
+12	保存提示	https://github.com/timolins/react-hot-toast	react-hot-toast@2.6.1	MIT	index.html#demo-save	@howeg/designkit/interactions/save
+13	断网重试	https://github.com/TanStack/query	@tanstack/react-query@5.108.10	MIT	index.html#demo-query	@howeg/designkit/interactions/query
+14	断点续传	https://github.com/transloadit/uppy	@uppy/core@6.5.0 @uppy/tus@6.0.3	MIT	index.html#demo-uppy	@howeg/designkit/interactions/uppy
+15	报错兜底	https://github.com/bvaughn/react-error-boundary	react-error-boundary@6.1.7	MIT	index.html#demo-boundary	@howeg/designkit/interactions/boundary
+16	模糊搜索	https://github.com/krisk/Fuse	fuse.js@7.5.0	Apache-2.0	index.html#demo-fuse	@howeg/designkit/interactions/fuse
+17	表单校验	https://github.com/colinhacks/zod	zod@4.6.7	MIT	index.html#demo-zod	@howeg/designkit/interactions/zod
+18	撤销	https://github.com/charkour/zundo	zustand@5.1.1 zundo@2.3.0	MIT	index.html#demo-zundo	@howeg/designkit/interactions/zundo
+19	超时退出	https://github.com/SupremeTechnopriest/react-idle-timer	react-idle-timer@5.7.3	MIT	index.html#demo-idle	@howeg/designkit/interactions/idle
+20	默认头像	https://github.com/boringdesigners/boring-avatars	boring-avatars@2.0.4	MIT	index.html#demo-avatars	@howeg/designkit/interactions/avatars

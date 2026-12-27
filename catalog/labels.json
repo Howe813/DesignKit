@@ -1,0 +1,1874 @@
+{
+  "docs": [
+    "",
+    "安装示例"
+  ],
+  "getting-started": [
+    "getting-started",
+    "安装示例"
+  ],
+  "getting-started-installation": [
+    "getting-started",
+    "安装示例"
+  ],
+  "getting-started-module-imports": [
+    "getting-started",
+    "模块导入"
+  ],
+  "getting-started-using-with-vanilla-js": [
+    "getting-started",
+    "原生脚本接入"
+  ],
+  "getting-started-using-with-react": [
+    "getting-started",
+    "React接入"
+  ],
+  "timer": [
+    "timer",
+    "计时进度"
+  ],
+  "timer-timer-playback-settings": [
+    "timer",
+    "延迟"
+  ],
+  "timer-timer-playback-settings-delay": [
+    "timer",
+    "延迟"
+  ],
+  "timer-timer-playback-settings-duration": [
+    "timer",
+    "时长"
+  ],
+  "timer-timer-playback-settings-loop": [
+    "timer",
+    "循环"
+  ],
+  "timer-timer-playback-settings-playback-loopdelay": [
+    "timer",
+    "循环间隔"
+  ],
+  "timer-timer-playback-settings-alternate": [
+    "timer",
+    "交替往返"
+  ],
+  "timer-timer-playback-settings-reversed": [
+    "timer",
+    "反向播放"
+  ],
+  "timer-timer-playback-settings-autoplay": [
+    "timer",
+    "自动播放"
+  ],
+  "timer-timer-playback-settings-framerate": [
+    "timer",
+    "帧率"
+  ],
+  "timer-timer-playback-settings-playbackrate": [
+    "timer",
+    "播放速度"
+  ],
+  "timer-timer-playback-settings-muted": [
+    "timer",
+    "静音对照"
+  ],
+  "timer-timer-callbacks": [
+    "timer",
+    "开始回调"
+  ],
+  "timer-timer-callbacks-onbegin": [
+    "timer",
+    "开始回调"
+  ],
+  "timer-timer-callbacks-oncomplete": [
+    "timer",
+    "完成回调"
+  ],
+  "timer-timer-callbacks-onupdate": [
+    "timer",
+    "更新回调"
+  ],
+  "timer-timer-callbacks-onloop": [
+    "timer",
+    "循环回调"
+  ],
+  "timer-timer-callbacks-onpause": [
+    "timer",
+    "暂停回调"
+  ],
+  "timer-timer-callbacks-then": [
+    "timer",
+    "完成承诺"
+  ],
+  "timer-timer-methods": [
+    "timer",
+    "播放"
+  ],
+  "timer-timer-methods-play": [
+    "timer",
+    "播放"
+  ],
+  "timer-timer-methods-reverse": [
+    "timer",
+    "反播"
+  ],
+  "timer-timer-methods-pause": [
+    "timer",
+    "暂停"
+  ],
+  "timer-timer-methods-restart": [
+    "timer",
+    "重播"
+  ],
+  "timer-timer-methods-alternate": [
+    "timer",
+    "交替往返"
+  ],
+  "timer-timer-methods-resume": [
+    "timer",
+    "继续"
+  ],
+  "timer-timer-methods-complete": [
+    "timer",
+    "完成"
+  ],
+  "timer-timer-methods-reset": [
+    "timer",
+    "复位"
+  ],
+  "timer-timer-methods-cancel": [
+    "timer",
+    "取消"
+  ],
+  "timer-timer-methods-revert": [
+    "timer",
+    "还原"
+  ],
+  "timer-timer-methods-seek": [
+    "timer",
+    "定位"
+  ],
+  "timer-timer-methods-stretch": [
+    "timer",
+    "拉伸"
+  ],
+  "timer-timer-properties": [
+    "timer",
+    "计时进度"
+  ],
+  "animation": [
+    "animation",
+    "旋转入场"
+  ],
+  "animation-targets": [
+    "animation",
+    "选择器"
+  ],
+  "animation-targets-css-selector": [
+    "animation",
+    "选择器"
+  ],
+  "animation-targets-dom-elements": [
+    "animation",
+    "元素"
+  ],
+  "animation-targets-javascript-objects": [
+    "animation",
+    "对象坐标"
+  ],
+  "animation-targets-array-of-targets": [
+    "animation",
+    "混合目标"
+  ],
+  "animation-animatable-properties": [
+    "animation",
+    "样式属性"
+  ],
+  "animation-animatable-properties-css-properties": [
+    "animation",
+    "样式属性"
+  ],
+  "animation-animatable-properties-css-transforms": [
+    "animation",
+    "变换"
+  ],
+  "animation-animatable-properties-css-variables": [
+    "animation",
+    "样式变量"
+  ],
+  "animation-animatable-properties-javascript-object-properties": [
+    "animation",
+    "对象属性"
+  ],
+  "animation-animatable-properties-html-attributes": [
+    "animation",
+    "HTML属性"
+  ],
+  "animation-animatable-properties-svg-attributes": [
+    "animation",
+    "SVG属性"
+  ],
+  "animation-tween-value-types": [
+    "animation",
+    "数值"
+  ],
+  "animation-tween-value-types-numerical-value": [
+    "animation",
+    "数值"
+  ],
+  "animation-tween-value-types-unit-conversion-value": [
+    "animation",
+    "单位转换"
+  ],
+  "animation-tween-value-types-relative-value": [
+    "animation",
+    "相对值"
+  ],
+  "animation-tween-value-types-color-value": [
+    "animation",
+    "颜色"
+  ],
+  "animation-tween-value-types-color-function-value": [
+    "animation",
+    "颜色函数"
+  ],
+  "animation-tween-value-types-css-variable": [
+    "animation",
+    "变量取值"
+  ],
+  "animation-tween-value-types-function-based": [
+    "animation",
+    "函数赋值"
+  ],
+  "animation-tween-parameters": [
+    "animation",
+    "终点"
+  ],
+  "animation-tween-parameters-to": [
+    "animation",
+    "终点"
+  ],
+  "animation-tween-parameters-from": [
+    "animation",
+    "起点"
+  ],
+  "animation-tween-parameters-delay": [
+    "animation",
+    "延迟"
+  ],
+  "animation-tween-parameters-duration": [
+    "animation",
+    "时长"
+  ],
+  "animation-tween-parameters-ease": [
+    "animation",
+    "缓动"
+  ],
+  "animation-tween-parameters-composition": [
+    "animation",
+    "合成"
+  ],
+  "animation-tween-parameters-modifier": [
+    "animation",
+    "修饰器"
+  ],
+  "animation-keyframes": [
+    "animation",
+    "数值关键帧"
+  ],
+  "animation-keyframes-tween-values-keyframes": [
+    "animation",
+    "数值关键帧"
+  ],
+  "animation-keyframes-tween-parameters-keyframes": [
+    "animation",
+    "参数关键帧"
+  ],
+  "animation-keyframes-duration-based-keyframes": [
+    "animation",
+    "时长关键帧"
+  ],
+  "animation-keyframes-percentage-based-keyframes": [
+    "animation",
+    "百分比关键帧"
+  ],
+  "animation-animation-playback-settings": [
+    "animation",
+    "延迟"
+  ],
+  "animation-animation-playback-settings-delay": [
+    "animation",
+    "延迟"
+  ],
+  "animation-animation-playback-settings-duration": [
+    "animation",
+    "时长"
+  ],
+  "animation-animation-playback-settings-loop": [
+    "animation",
+    "循环"
+  ],
+  "animation-animation-playback-settings-playback-loopdelay": [
+    "animation",
+    "循环间隔"
+  ],
+  "animation-animation-playback-settings-alternate": [
+    "animation",
+    "交替往返"
+  ],
+  "animation-animation-playback-settings-reversed": [
+    "animation",
+    "反向播放"
+  ],
+  "animation-animation-playback-settings-autoplay": [
+    "animation",
+    "自动播放"
+  ],
+  "animation-animation-playback-settings-framerate": [
+    "animation",
+    "帧率"
+  ],
+  "animation-animation-playback-settings-playbackrate": [
+    "animation",
+    "播放速度"
+  ],
+  "animation-animation-playback-settings-playbackease": [
+    "animation",
+    "播放缓动"
+  ],
+  "animation-animation-playback-settings-persist": [
+    "animation",
+    "保留终态"
+  ],
+  "animation-animation-playback-settings-muted": [
+    "animation",
+    "静音对照"
+  ],
+  "animation-animation-callbacks": [
+    "animation",
+    "开始回调"
+  ],
+  "animation-animation-callbacks-onbegin": [
+    "animation",
+    "开始回调"
+  ],
+  "animation-animation-callbacks-oncomplete": [
+    "animation",
+    "完成回调"
+  ],
+  "animation-animation-callbacks-onbeforeupdate": [
+    "animation",
+    "更新前回调"
+  ],
+  "animation-animation-callbacks-onupdate": [
+    "animation",
+    "更新回调"
+  ],
+  "animation-animation-callbacks-onrender": [
+    "animation",
+    "渲染回调"
+  ],
+  "animation-animation-callbacks-onloop": [
+    "animation",
+    "循环回调"
+  ],
+  "animation-animation-callbacks-onpause": [
+    "animation",
+    "暂停回调"
+  ],
+  "animation-animation-callbacks-then": [
+    "animation",
+    "完成承诺"
+  ],
+  "animation-animation-methods": [
+    "animation",
+    "播放"
+  ],
+  "animation-animation-methods-play": [
+    "animation",
+    "播放"
+  ],
+  "animation-animation-methods-reverse": [
+    "animation",
+    "反播"
+  ],
+  "animation-animation-methods-pause": [
+    "animation",
+    "暂停"
+  ],
+  "animation-animation-methods-restart": [
+    "animation",
+    "重播"
+  ],
+  "animation-animation-methods-alternate": [
+    "animation",
+    "交替往返"
+  ],
+  "animation-animation-methods-resume": [
+    "animation",
+    "继续"
+  ],
+  "animation-animation-methods-complete": [
+    "animation",
+    "完成"
+  ],
+  "animation-animation-methods-cancel": [
+    "animation",
+    "取消"
+  ],
+  "animation-animation-methods-revert": [
+    "animation",
+    "还原"
+  ],
+  "animation-animation-methods-reset": [
+    "animation",
+    "复位"
+  ],
+  "animation-animation-methods-seek": [
+    "animation",
+    "定位"
+  ],
+  "animation-animation-methods-stretch": [
+    "animation",
+    "拉伸"
+  ],
+  "animation-animation-methods-refresh": [
+    "animation",
+    "刷新"
+  ],
+  "animation-animation-properties": [
+    "animation",
+    "旋转入场"
+  ],
+  "timeline": [
+    "timeline",
+    "串联播放"
+  ],
+  "timeline-add-timers": [
+    "timeline",
+    "添加计时器"
+  ],
+  "timeline-add-animations": [
+    "timeline",
+    "添加动画"
+  ],
+  "timeline-sync-waapi-animations": [
+    "timeline",
+    "同步原生动画"
+  ],
+  "timeline-sync-timelines": [
+    "timeline",
+    "同步时间线"
+  ],
+  "timeline-call-functions": [
+    "timeline",
+    "函数节点"
+  ],
+  "timeline-time-position": [
+    "timeline",
+    "时间位置"
+  ],
+  "timeline-timeline-playback-settings": [
+    "timeline",
+    "默认值"
+  ],
+  "timeline-timeline-playback-settings-defaults": [
+    "timeline",
+    "默认值"
+  ],
+  "timeline-timeline-playback-settings-delay": [
+    "timeline",
+    "延迟"
+  ],
+  "timeline-timeline-playback-settings-loop": [
+    "timeline",
+    "循环"
+  ],
+  "timeline-timeline-playback-settings-playback-loopdelay": [
+    "timeline",
+    "循环间隔"
+  ],
+  "timeline-timeline-playback-settings-alternate": [
+    "timeline",
+    "交替往返"
+  ],
+  "timeline-timeline-playback-settings-reversed": [
+    "timeline",
+    "反向播放"
+  ],
+  "timeline-timeline-playback-settings-autoplay": [
+    "timeline",
+    "自动播放"
+  ],
+  "timeline-timeline-playback-settings-framerate": [
+    "timeline",
+    "帧率"
+  ],
+  "timeline-timeline-playback-settings-playbackrate": [
+    "timeline",
+    "播放速度"
+  ],
+  "timeline-timeline-playback-settings-playbackease": [
+    "timeline",
+    "播放缓动"
+  ],
+  "timeline-timeline-playback-settings-muted": [
+    "timeline",
+    "静音对照"
+  ],
+  "timeline-timeline-callbacks": [
+    "timeline",
+    "开始回调"
+  ],
+  "timeline-timeline-callbacks-onbegin": [
+    "timeline",
+    "开始回调"
+  ],
+  "timeline-timeline-callbacks-oncomplete": [
+    "timeline",
+    "完成回调"
+  ],
+  "timeline-timeline-callbacks-onbeforeupdate": [
+    "timeline",
+    "更新前回调"
+  ],
+  "timeline-timeline-callbacks-onupdate": [
+    "timeline",
+    "更新回调"
+  ],
+  "timeline-timeline-callbacks-onrender": [
+    "timeline",
+    "渲染回调"
+  ],
+  "timeline-timeline-callbacks-onloop": [
+    "timeline",
+    "循环回调"
+  ],
+  "timeline-timeline-callbacks-onpause": [
+    "timeline",
+    "暂停回调"
+  ],
+  "timeline-timeline-callbacks-then": [
+    "timeline",
+    "完成承诺"
+  ],
+  "timeline-timeline-methods": [
+    "timeline",
+    "添加"
+  ],
+  "timeline-timeline-methods-add": [
+    "timeline",
+    "添加"
+  ],
+  "timeline-timeline-methods-set": [
+    "timeline",
+    "设置"
+  ],
+  "timeline-timeline-methods-sync": [
+    "timeline",
+    "同步"
+  ],
+  "timeline-timeline-methods-label": [
+    "timeline",
+    "标签"
+  ],
+  "timeline-timeline-methods-remove": [
+    "timeline",
+    "移除"
+  ],
+  "timeline-timeline-methods-call": [
+    "timeline",
+    "调用"
+  ],
+  "timeline-timeline-methods-init": [
+    "timeline",
+    "初始化"
+  ],
+  "timeline-timeline-methods-play": [
+    "timeline",
+    "播放"
+  ],
+  "timeline-timeline-methods-reset": [
+    "timeline",
+    "复位"
+  ],
+  "timeline-timeline-methods-reverse": [
+    "timeline",
+    "反播"
+  ],
+  "timeline-timeline-methods-pause": [
+    "timeline",
+    "暂停"
+  ],
+  "timeline-timeline-methods-restart": [
+    "timeline",
+    "重播"
+  ],
+  "timeline-timeline-methods-alternate": [
+    "timeline",
+    "交替往返"
+  ],
+  "timeline-timeline-methods-resume": [
+    "timeline",
+    "继续"
+  ],
+  "timeline-timeline-methods-complete": [
+    "timeline",
+    "完成"
+  ],
+  "timeline-timeline-methods-cancel": [
+    "timeline",
+    "取消"
+  ],
+  "timeline-timeline-methods-revert": [
+    "timeline",
+    "还原"
+  ],
+  "timeline-timeline-methods-seek": [
+    "timeline",
+    "定位"
+  ],
+  "timeline-timeline-methods-stretch": [
+    "timeline",
+    "拉伸"
+  ],
+  "timeline-timeline-methods-refresh": [
+    "timeline",
+    "刷新"
+  ],
+  "timeline-timeline-properties": [
+    "timeline",
+    "串联播放"
+  ],
+  "animatable": [
+    "animatable",
+    "指针跟随"
+  ],
+  "animatable-animatable-settings": [
+    "animatable",
+    "单位"
+  ],
+  "animatable-animatable-settings-unit": [
+    "animatable",
+    "单位"
+  ],
+  "animatable-animatable-settings-duration": [
+    "animatable",
+    "时长"
+  ],
+  "animatable-animatable-settings-ease": [
+    "animatable",
+    "缓动"
+  ],
+  "animatable-animatable-settings-modifier": [
+    "animatable",
+    "修饰器"
+  ],
+  "animatable-animatable-methods": [
+    "animatable",
+    "读取值"
+  ],
+  "animatable-animatable-methods-getters": [
+    "animatable",
+    "读取值"
+  ],
+  "animatable-animatable-methods-setters": [
+    "animatable",
+    "写入值"
+  ],
+  "animatable-animatable-methods-revert": [
+    "animatable",
+    "还原"
+  ],
+  "animatable-animatable-properties": [
+    "animatable",
+    "指针跟随"
+  ],
+  "draggable": [
+    "draggable",
+    "拖动"
+  ],
+  "draggable-draggable-axes-parameters": [
+    "draggable",
+    "水平轴"
+  ],
+  "draggable-draggable-axes-parameters-x": [
+    "draggable",
+    "水平轴"
+  ],
+  "draggable-draggable-axes-parameters-y": [
+    "draggable",
+    "垂直轴"
+  ],
+  "draggable-draggable-axes-parameters-snap": [
+    "draggable",
+    "吸附"
+  ],
+  "draggable-draggable-axes-parameters-modifier": [
+    "draggable",
+    "修饰器"
+  ],
+  "draggable-draggable-axes-parameters-mapto": [
+    "draggable",
+    "属性映射"
+  ],
+  "draggable-draggable-settings": [
+    "draggable",
+    "拖动手柄"
+  ],
+  "draggable-draggable-settings-trigger": [
+    "draggable",
+    "拖动手柄"
+  ],
+  "draggable-draggable-settings-container": [
+    "draggable",
+    "容器边界"
+  ],
+  "draggable-draggable-settings-containerpadding": [
+    "draggable",
+    "内边距"
+  ],
+  "draggable-draggable-settings-containerfriction": [
+    "draggable",
+    "边界摩擦"
+  ],
+  "draggable-draggable-settings-releasecontainerfriction": [
+    "draggable",
+    "释放摩擦"
+  ],
+  "draggable-draggable-settings-releasemass": [
+    "draggable",
+    "质量"
+  ],
+  "draggable-draggable-settings-releasestiffness": [
+    "draggable",
+    "刚度"
+  ],
+  "draggable-draggable-settings-releasedamping": [
+    "draggable",
+    "阻尼"
+  ],
+  "draggable-draggable-settings-velocitymultiplier": [
+    "draggable",
+    "速度倍率"
+  ],
+  "draggable-draggable-settings-minvelocity": [
+    "draggable",
+    "最低速度"
+  ],
+  "draggable-draggable-settings-maxvelocity": [
+    "draggable",
+    "最高速度"
+  ],
+  "draggable-draggable-settings-releaseease": [
+    "draggable",
+    "释放缓动"
+  ],
+  "draggable-draggable-settings-dragspeed": [
+    "draggable",
+    "拖动速度"
+  ],
+  "draggable-draggable-settings-dragthreshold": [
+    "draggable",
+    "拖动阈值"
+  ],
+  "draggable-draggable-settings-scrollthreshold": [
+    "draggable",
+    "滚动阈值"
+  ],
+  "draggable-draggable-settings-scrollspeed": [
+    "draggable",
+    "滚动速度"
+  ],
+  "draggable-draggable-settings-cursor": [
+    "draggable",
+    "光标"
+  ],
+  "draggable-draggable-callbacks": [
+    "draggable",
+    "抓取回调"
+  ],
+  "draggable-draggable-callbacks-ongrab": [
+    "draggable",
+    "抓取回调"
+  ],
+  "draggable-draggable-callbacks-ondrag": [
+    "draggable",
+    "拖动回调"
+  ],
+  "draggable-draggable-callbacks-onupdate": [
+    "draggable",
+    "更新回调"
+  ],
+  "draggable-draggable-callbacks-onrelease": [
+    "draggable",
+    "释放回调"
+  ],
+  "draggable-draggable-callbacks-onsnap": [
+    "draggable",
+    "吸附回调"
+  ],
+  "draggable-draggable-callbacks-onsettle": [
+    "draggable",
+    "静止回调"
+  ],
+  "draggable-draggable-callbacks-onresize": [
+    "draggable",
+    "尺寸回调"
+  ],
+  "draggable-draggable-callbacks-onafterresize": [
+    "draggable",
+    "调整后回调"
+  ],
+  "draggable-draggable-methods": [
+    "draggable",
+    "禁用"
+  ],
+  "draggable-draggable-methods-disable": [
+    "draggable",
+    "禁用"
+  ],
+  "draggable-draggable-methods-enable": [
+    "draggable",
+    "启用"
+  ],
+  "draggable-draggable-methods-setx": [
+    "draggable",
+    "水平定位"
+  ],
+  "draggable-draggable-methods-sety": [
+    "draggable",
+    "垂直定位"
+  ],
+  "draggable-draggable-methods-animateinview": [
+    "draggable",
+    "移回视区"
+  ],
+  "draggable-draggable-methods-scrollinview": [
+    "draggable",
+    "滚入视区"
+  ],
+  "draggable-draggable-methods-stop": [
+    "draggable",
+    "停止"
+  ],
+  "draggable-draggable-methods-reset": [
+    "draggable",
+    "复位"
+  ],
+  "draggable-draggable-methods-revert": [
+    "draggable",
+    "还原"
+  ],
+  "draggable-draggable-methods-refresh": [
+    "draggable",
+    "刷新"
+  ],
+  "draggable-draggable-properties": [
+    "draggable",
+    "拖动"
+  ],
+  "layout": [
+    "layout",
+    "布局转换"
+  ],
+  "layout-usage": [
+    "layout",
+    "指定根节点"
+  ],
+  "layout-usage-specifying-a-root": [
+    "layout",
+    "指定根节点"
+  ],
+  "layout-usage-css-display-property-animation": [
+    "layout",
+    "显隐切换"
+  ],
+  "layout-usage-staggered-layout-animation": [
+    "layout",
+    "交错布局"
+  ],
+  "layout-usage-dom-order-change-animation": [
+    "layout",
+    "顺序变换"
+  ],
+  "layout-usage-enter-layout-animation": [
+    "layout",
+    "新增入场"
+  ],
+  "layout-usage-exit-layout-animation": [
+    "layout",
+    "删除退场"
+  ],
+  "layout-usage-swap-parent-animation": [
+    "layout",
+    "跨容器移动"
+  ],
+  "layout-usage-animate-modal-dialog": [
+    "layout",
+    "模态对话框"
+  ],
+  "layout-layout-settings": [
+    "layout",
+    "子元素"
+  ],
+  "layout-layout-settings-children": [
+    "layout",
+    "子元素"
+  ],
+  "layout-layout-settings-delay": [
+    "layout",
+    "延迟"
+  ],
+  "layout-layout-settings-duration": [
+    "layout",
+    "时长"
+  ],
+  "layout-layout-settings-ease": [
+    "layout",
+    "缓动"
+  ],
+  "layout-layout-settings-properties": [
+    "layout",
+    "属性"
+  ],
+  "layout-states-parameters": [
+    "layout",
+    "入场起点"
+  ],
+  "layout-states-parameters-enterFrom": [
+    "layout",
+    "入场起点"
+  ],
+  "layout-states-parameters-leaveTo": [
+    "layout",
+    "退场终点"
+  ],
+  "layout-states-parameters-swapAt": [
+    "layout",
+    "交换状态"
+  ],
+  "layout-layout-methods": [
+    "layout",
+    "记录位置"
+  ],
+  "layout-layout-methods-record": [
+    "layout",
+    "记录位置"
+  ],
+  "layout-layout-methods-animate": [
+    "layout",
+    "播放变换"
+  ],
+  "layout-layout-methods-update": [
+    "layout",
+    "更新布局"
+  ],
+  "layout-layout-methods-revert": [
+    "layout",
+    "还原"
+  ],
+  "layout-layout-id-attribute": [
+    "layout",
+    "共享标识"
+  ],
+  "layout-layout-callbacks": [
+    "layout",
+    "布局回调"
+  ],
+  "layout-layout-properties": [
+    "layout",
+    "布局转换"
+  ],
+  "layout-common-auto-layout-gotchas": [
+    "layout",
+    "布局转换"
+  ],
+  "scope": [
+    "scope",
+    "构造函数"
+  ],
+  "scope-add-constructor-function": [
+    "scope",
+    "构造函数"
+  ],
+  "scope-register-method-function": [
+    "scope",
+    "注册方法"
+  ],
+  "scope-scope-parameters": [
+    "scope",
+    "根节点"
+  ],
+  "scope-scope-parameters-root": [
+    "scope",
+    "根节点"
+  ],
+  "scope-scope-parameters-defaults": [
+    "scope",
+    "默认值"
+  ],
+  "scope-scope-parameters-mediaqueries": [
+    "scope",
+    "媒体查询"
+  ],
+  "scope-scope-methods": [
+    "scope",
+    "添加"
+  ],
+  "scope-scope-methods-add": [
+    "scope",
+    "添加"
+  ],
+  "scope-scope-methods-addonce": [
+    "scope",
+    "单次构造"
+  ],
+  "scope-scope-methods-keeptime": [
+    "scope",
+    "保留进度"
+  ],
+  "scope-scope-methods-revert": [
+    "scope",
+    "还原"
+  ],
+  "scope-scope-methods-refresh": [
+    "scope",
+    "刷新"
+  ],
+  "scope-scope-properties": [
+    "scope",
+    "构造函数"
+  ],
+  "events": [
+    "events",
+    "滚动监听"
+  ],
+  "events-onscroll": [
+    "events",
+    "滚动监听"
+  ],
+  "events-onscroll-scrollobserver-settings": [
+    "events",
+    "容器边界"
+  ],
+  "events-onscroll-scrollobserver-settings-container": [
+    "events",
+    "容器边界"
+  ],
+  "events-onscroll-scrollobserver-settings-target": [
+    "events",
+    "目标元素"
+  ],
+  "events-onscroll-scrollobserver-settings-debug": [
+    "events",
+    "调试标记"
+  ],
+  "events-onscroll-scrollobserver-settings-axis": [
+    "events",
+    "轴向"
+  ],
+  "events-onscroll-scrollobserver-settings-repeat": [
+    "events",
+    "重复触发"
+  ],
+  "events-onscroll-scrollobserver-thresholds": [
+    "events",
+    "数字阈值"
+  ],
+  "events-onscroll-scrollobserver-thresholds-numeric-values": [
+    "events",
+    "数字阈值"
+  ],
+  "events-onscroll-scrollobserver-thresholds-positions-shorthands": [
+    "events",
+    "位置缩写"
+  ],
+  "events-onscroll-scrollobserver-thresholds-relative-position-values": [
+    "events",
+    "相对位置"
+  ],
+  "events-onscroll-scrollobserver-thresholds-min-max": [
+    "events",
+    "极值边界"
+  ],
+  "events-onscroll-scrollobserver-synchronisation-modes": [
+    "events",
+    "方法同步"
+  ],
+  "events-onscroll-scrollobserver-synchronisation-modes-method-names": [
+    "events",
+    "方法同步"
+  ],
+  "events-onscroll-scrollobserver-synchronisation-modes-playback-progress": [
+    "events",
+    "进度同步"
+  ],
+  "events-onscroll-scrollobserver-synchronisation-modes-smooth-scroll": [
+    "events",
+    "平滑滚动"
+  ],
+  "events-onscroll-scrollobserver-synchronisation-modes-eased-scroll": [
+    "events",
+    "缓动滚动"
+  ],
+  "events-onscroll-scrollobserver-callbacks": [
+    "events",
+    "进入回调"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onenter": [
+    "events",
+    "进入回调"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onenterforward": [
+    "events",
+    "正向进入"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onenterbackward": [
+    "events",
+    "反向进入"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onleave": [
+    "events",
+    "离开回调"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onleaveforward": [
+    "events",
+    "正向离开"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onleavebackward": [
+    "events",
+    "反向离开"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onupdate": [
+    "events",
+    "更新回调"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onsynccomplete": [
+    "events",
+    "同步完成"
+  ],
+  "events-onscroll-scrollobserver-callbacks-onresize": [
+    "events",
+    "尺寸回调"
+  ],
+  "events-onscroll-scrollobserver-methods": [
+    "events",
+    "关联动画"
+  ],
+  "events-onscroll-scrollobserver-methods-link": [
+    "events",
+    "关联动画"
+  ],
+  "events-onscroll-scrollobserver-methods-refresh": [
+    "events",
+    "刷新"
+  ],
+  "events-onscroll-scrollobserver-methods-revert": [
+    "events",
+    "还原"
+  ],
+  "events-onscroll-scrollobserver-properties": [
+    "events",
+    "滚动监听"
+  ],
+  "svg": [
+    "svg",
+    "形状变形"
+  ],
+  "svg-morphto": [
+    "svg",
+    "形状变形"
+  ],
+  "svg-createdrawable": [
+    "svg",
+    "描边绘制"
+  ],
+  "svg-createmotionpath": [
+    "svg",
+    "沿路径运动"
+  ],
+  "text": [
+    "text",
+    "文字拆分"
+  ],
+  "text-splittext": [
+    "text",
+    "文字拆分"
+  ],
+  "text-splittext-textsplitter-settings": [
+    "text",
+    "分行"
+  ],
+  "text-splittext-textsplitter-settings-lines": [
+    "text",
+    "分行"
+  ],
+  "text-splittext-textsplitter-settings-words": [
+    "text",
+    "分词"
+  ],
+  "text-splittext-textsplitter-settings-chars": [
+    "text",
+    "字符"
+  ],
+  "text-splittext-textsplitter-settings-debug": [
+    "text",
+    "调试标记"
+  ],
+  "text-splittext-textsplitter-settings-includespaces": [
+    "text",
+    "包含空格"
+  ],
+  "text-splittext-textsplitter-settings-accessible": [
+    "text",
+    "无障碍文本"
+  ],
+  "text-splittext-split-parameters": [
+    "text",
+    "类名"
+  ],
+  "text-splittext-split-parameters-class": [
+    "text",
+    "类名"
+  ],
+  "text-splittext-split-parameters-wrap": [
+    "text",
+    "包裹裁切"
+  ],
+  "text-splittext-split-parameters-clone": [
+    "text",
+    "克隆翻转"
+  ],
+  "text-splittext-html-template": [
+    "text",
+    "标签模板"
+  ],
+  "text-splittext-textsplitter-methods": [
+    "text",
+    "追加效果"
+  ],
+  "text-splittext-textsplitter-methods-addeffect": [
+    "text",
+    "追加效果"
+  ],
+  "text-splittext-textsplitter-methods-revert": [
+    "text",
+    "还原"
+  ],
+  "text-splittext-textsplitter-methods-refresh": [
+    "text",
+    "刷新"
+  ],
+  "text-splittext-textsplitter-properties": [
+    "text",
+    "文字拆分"
+  ],
+  "text-scrambletext": [
+    "text",
+    "乱码揭示"
+  ],
+  "text-scrambletext-scrambletext-parameters": [
+    "text",
+    "目标文字"
+  ],
+  "text-scrambletext-scrambletext-parameters-text": [
+    "text",
+    "目标文字"
+  ],
+  "text-scrambletext-scrambletext-parameters-chars": [
+    "text",
+    "字符"
+  ],
+  "text-scrambletext-scrambletext-parameters-override": [
+    "text",
+    "初始覆盖"
+  ],
+  "text-scrambletext-scrambletext-parameters-ease": [
+    "text",
+    "缓动"
+  ],
+  "text-scrambletext-scrambletext-parameters-cursor": [
+    "text",
+    "光标"
+  ],
+  "text-scrambletext-scrambletext-parameters-revealrate": [
+    "text",
+    "揭示速率"
+  ],
+  "text-scrambletext-scrambletext-parameters-revealdelay": [
+    "text",
+    "揭示延迟"
+  ],
+  "text-scrambletext-scrambletext-parameters-settlerate": [
+    "text",
+    "变化频率"
+  ],
+  "text-scrambletext-scrambletext-parameters-settleduration": [
+    "text",
+    "收敛时长"
+  ],
+  "text-scrambletext-scrambletext-parameters-delay": [
+    "text",
+    "延迟"
+  ],
+  "text-scrambletext-scrambletext-parameters-duration": [
+    "text",
+    "时长"
+  ],
+  "text-scrambletext-scrambletext-parameters-perturbation": [
+    "text",
+    "扰动幅度"
+  ],
+  "text-scrambletext-scrambletext-parameters-from": [
+    "text",
+    "起点"
+  ],
+  "text-scrambletext-scrambletext-parameters-reversed": [
+    "text",
+    "反向播放"
+  ],
+  "text-scrambletext-scrambletext-parameters-seed": [
+    "text",
+    "种子"
+  ],
+  "text-scrambletext-scrambletext-callbacks": [
+    "text",
+    "变化回调"
+  ],
+  "text-scrambletext-scrambletext-callbacks-onchange": [
+    "text",
+    "变化回调"
+  ],
+  "utilities": [
+    "utilities",
+    "交错起伏"
+  ],
+  "utilities-stagger": [
+    "utilities",
+    "交错起伏"
+  ],
+  "utilities-stagger-time-staggering": [
+    "utilities",
+    "时间交错"
+  ],
+  "utilities-stagger-values-staggering": [
+    "utilities",
+    "数值交错"
+  ],
+  "utilities-stagger-timeline-positions-staggering": [
+    "utilities",
+    "时间线交错"
+  ],
+  "utilities-stagger-stagger-value-types": [
+    "utilities",
+    "数值"
+  ],
+  "utilities-stagger-stagger-value-types-numerical-value": [
+    "utilities",
+    "数值"
+  ],
+  "utilities-stagger-stagger-value-types-range-value": [
+    "utilities",
+    "范围"
+  ],
+  "utilities-stagger-stagger-parameters": [
+    "utilities",
+    "初始值"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-start": [
+    "utilities",
+    "初始值"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-from": [
+    "utilities",
+    "起点"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-reversed": [
+    "utilities",
+    "反向播放"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-ease": [
+    "utilities",
+    "缓动"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-grid": [
+    "utilities",
+    "网格"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-grid-axis": [
+    "utilities",
+    "轴向"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-modifier": [
+    "utilities",
+    "修饰器"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-use": [
+    "utilities",
+    "排序依据"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-total": [
+    "utilities",
+    "总量"
+  ],
+  "utilities-stagger-stagger-parameters-stagger-jitter": [
+    "utilities",
+    "抖动"
+  ],
+  "utilities-dollar-sign": [
+    "utilities",
+    "选择元素"
+  ],
+  "utilities-get": [
+    "utilities",
+    "读取属性"
+  ],
+  "utilities-set": [
+    "utilities",
+    "设置"
+  ],
+  "utilities-clean-inline-styles": [
+    "utilities",
+    "清除行内样式"
+  ],
+  "utilities-remove": [
+    "utilities",
+    "移除"
+  ],
+  "utilities-sync": [
+    "utilities",
+    "同步"
+  ],
+  "utilities-createtimekeeper": [
+    "utilities",
+    "保留进度"
+  ],
+  "utilities-random": [
+    "utilities",
+    "随机值"
+  ],
+  "utilities-createseededrandom": [
+    "utilities",
+    "固定种子"
+  ],
+  "utilities-random-pick": [
+    "utilities",
+    "随机选择"
+  ],
+  "utilities-shuffle": [
+    "utilities",
+    "洗牌"
+  ],
+  "utilities-round": [
+    "utilities",
+    "四舍五入"
+  ],
+  "utilities-clamp": [
+    "utilities",
+    "限幅"
+  ],
+  "utilities-snap": [
+    "utilities",
+    "吸附"
+  ],
+  "utilities-wrap": [
+    "utilities",
+    "包裹裁切"
+  ],
+  "utilities-map-range": [
+    "utilities",
+    "范围映射"
+  ],
+  "utilities-lerp": [
+    "utilities",
+    "线性插值"
+  ],
+  "utilities-damp": [
+    "utilities",
+    "阻尼"
+  ],
+  "utilities-round-pad": [
+    "utilities",
+    "平滑补位"
+  ],
+  "utilities-pad-start": [
+    "utilities",
+    "前置补位"
+  ],
+  "utilities-pad-end": [
+    "utilities",
+    "后置补位"
+  ],
+  "utilities-deg-to-rad": [
+    "utilities",
+    "角度转弧度"
+  ],
+  "utilities-rad-to-deg": [
+    "utilities",
+    "弧度转角度"
+  ],
+  "utilities-chain-able-utility-functions": [
+    "utilities",
+    "链式计算"
+  ],
+  "utilities-parsecolor": [
+    "utilities",
+    "颜色解析"
+  ],
+  "easings": [
+    "easings",
+    "缓动比较"
+  ],
+  "easings-built-in-eases": [
+    "easings",
+    "内置缓动"
+  ],
+  "easings-cubic-bezier-easing": [
+    "easings",
+    "三次贝塞尔"
+  ],
+  "easings-linear-easing": [
+    "easings",
+    "折线"
+  ],
+  "easings-steps-easing": [
+    "easings",
+    "阶梯"
+  ],
+  "easings-irregular-easing": [
+    "easings",
+    "不规则"
+  ],
+  "easings-spring": [
+    "easings",
+    "弹簧"
+  ],
+  "web-animation-api": [
+    "web-animation-api",
+    "浏览器动画"
+  ],
+  "web-animation-api-when-to-use-waapi": [
+    "web-animation-api",
+    "原生对照"
+  ],
+  "web-animation-api-hardware-accelerated-animations": [
+    "web-animation-api",
+    "硬件加速"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api": [
+    "web-animation-api",
+    "默认参数"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-sensible-defaults": [
+    "web-animation-api",
+    "默认参数"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-multi-targets-animation": [
+    "web-animation-api",
+    "多目标"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-default-units": [
+    "web-animation-api",
+    "默认单位"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-function-based-values": [
+    "web-animation-api",
+    "函数值"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-individual-css-transforms": [
+    "web-animation-api",
+    "独立变换"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-individual-property-parameters": [
+    "web-animation-api",
+    "分属性参数"
+  ],
+  "web-animation-api-improvements-to-the-web-animation-api-spring-and-custom-easings": [
+    "web-animation-api",
+    "自定义弹簧"
+  ],
+  "web-animation-api-api-differences-with-native-waapi": [
+    "web-animation-api",
+    "迭代次数"
+  ],
+  "web-animation-api-api-differences-with-native-waapi-iterations": [
+    "web-animation-api",
+    "迭代次数"
+  ],
+  "web-animation-api-api-differences-with-native-waapi-direction": [
+    "web-animation-api",
+    "播放方向"
+  ],
+  "web-animation-api-api-differences-with-native-waapi-easing": [
+    "web-animation-api",
+    "缓动曲线"
+  ],
+  "web-animation-api-api-differences-with-native-waapi-finished": [
+    "web-animation-api",
+    "完成通知"
+  ],
+  "web-animation-api-waapi-convertease": [
+    "web-animation-api",
+    "缓动转换"
+  ],
+  "engine": [
+    "engine",
+    "引擎速度"
+  ],
+  "engine-engine-parameters": [
+    "engine",
+    "引擎速度"
+  ],
+  "engine-engine-parameters-timeunit-seconds-milliseconds": [
+    "engine",
+    "引擎速度"
+  ],
+  "engine-engine-parameters-speed": [
+    "engine",
+    "引擎速度"
+  ],
+  "engine-engine-parameters-fps": [
+    "engine",
+    "帧率"
+  ],
+  "engine-engine-parameters-precision": [
+    "engine",
+    "精度"
+  ],
+  "engine-engine-parameters-pauseondocumenthidden": [
+    "engine",
+    "后台暂停"
+  ],
+  "engine-engine-methods": [
+    "engine",
+    "更新布局"
+  ],
+  "engine-engine-methods-update": [
+    "engine",
+    "更新布局"
+  ],
+  "engine-engine-methods-pause": [
+    "engine",
+    "暂停"
+  ],
+  "engine-engine-methods-resume": [
+    "engine",
+    "继续"
+  ],
+  "engine-engine-properties": [
+    "engine",
+    "引擎速度"
+  ],
+  "engine-engine-defaults": [
+    "engine",
+    "引擎速度"
+  ],
+  "adapters": [
+    "adapters",
+    "三维方阵"
+  ],
+  "adapters-threejs-adapter": [
+    "adapters",
+    "三维方阵"
+  ],
+  "adapters-threejs-adapter-threejs-object-property-adapter": [
+    "adapters",
+    "对象属性"
+  ],
+  "adapters-threejs-adapter-threejs-transforms-adapter": [
+    "adapters",
+    "扩展变换"
+  ],
+  "adapters-threejs-adapter-materials-and-uniforms": [
+    "adapters",
+    "材质与着色参数"
+  ],
+  "adapters-threejs-adapter-threejs-instanced-and-batched-meshes": [
+    "adapters",
+    "实例网格"
+  ],
+  "adapters-threejs-adapter-threejs-adapter-common-gotchas": [
+    "adapters",
+    "三维方阵"
+  ],
+  "editor-getting-started": [
+    "editor",
+    "—"
+  ],
+  "editor-interface": [
+    "editor",
+    "—"
+  ],
+  "editor-editing-values": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-timeline-editing": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-saving": [
+    "editor",
+    "—"
+  ],
+  "editor-coding-agents": [
+    "editor",
+    "—"
+  ],
+  "editor": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-getting-started-installation": [
+    "editor",
+    "—"
+  ],
+  "editor-getting-started-workflow": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-getting-started-your-first-edit": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-getting-started-what-you-can-edit": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-getting-started-threejs-scenes": [
+    "editor",
+    "三维方阵"
+  ],
+  "editor-getting-started-going-to-production": [
+    "editor",
+    "—"
+  ],
+  "editor-interface-menu-strip": [
+    "editor",
+    "—"
+  ],
+  "editor-interface-editor-window": [
+    "editor",
+    "—"
+  ],
+  "editor-interface-timeline": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-interface-transform-gizmo": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-interface-docked-mode": [
+    "editor",
+    "—"
+  ],
+  "editor-interface-keyboard-shortcuts": [
+    "editor",
+    "—"
+  ],
+  "editor-editing-values-numbers-and-units": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-colors": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-strings": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-function-values": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-easings": [
+    "editor",
+    "内置缓动"
+  ],
+  "editor-editing-values-spring": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-onscroll": [
+    "editor",
+    "滚动监听"
+  ],
+  "editor-editing-values-stagger": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-random": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-properties": [
+    "editor",
+    "样式属性"
+  ],
+  "editor-editing-values-default-values": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-editing-values-inherited-values": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-timeline-editing-time-positions": [
+    "editor",
+    "时间位置"
+  ],
+  "editor-timeline-editing-moving-and-resizing": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-timeline-editing-keyframes": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-timeline-editing-timeline-children": [
+    "editor",
+    "添加动画"
+  ],
+  "editor-timeline-editing-playback": [
+    "editor",
+    "时间轴编辑与预览"
+  ],
+  "editor-saving-save-and-the-save-server": [
+    "editor",
+    "—"
+  ],
+  "editor-saving-save-errors": [
+    "editor",
+    "—"
+  ],
+  "editor-saving-versions-and-undo": [
+    "editor",
+    "撤销与重做"
+  ],
+  "editor-saving-server-configuration": [
+    "editor",
+    "—"
+  ],
+  "editor-coding-agents-working-with-an-agent": [
+    "editor",
+    "—"
+  ],
+  "editor-coding-agents-prompting-tips": [
+    "editor",
+    "—"
+  ],
+  "editor-coding-agents-agents-md": [
+    "editor",
+    "—"
+  ],
+  "editor-settings": [
+    "editor",
+    "—"
+  ],
+  "editor-troubleshooting": [
+    "editor",
+    "—"
+  ]
+}

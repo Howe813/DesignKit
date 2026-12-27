@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Preserve the distributed styles and verbatim upstream notices.
+src/styles.css -text
+THIRD_PARTY.md -text
+# Empty final TSV fields require a trailing tab.
+catalog/*.tsv whitespace=-blank-at-eol

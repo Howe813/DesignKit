@@ -1,86 +1,70 @@
 # DesignKit
 
-中文交互手册和本地组件包。需要 Node 22.12+、npm 和现代浏览器，React 18.3 或 19。包采用 ESM，使用原生 dialog、inert、details 分组及容器查询。仅供本地安装，未发布到 npm。
+[下载离线手册（ZIP）](https://github.com/Howe813/DesignKit/releases/download/v1.4.0/DesignKit-1.4.0-offline.zip) · [下载 React 组件包（TGZ）](https://github.com/Howe813/DesignKit/releases/download/v1.4.0/howeg-designkit-1.4.0.tgz) · [SHA-256 校验清单](https://github.com/Howe813/DesignKit/releases/download/v1.4.0/DesignKit-1.4.0-SHA256.txt)
 
-## 从源码运行
+[English](README.en.md) · [v1.4.0 发行说明](https://github.com/Howe813/DesignKit/releases/tag/v1.4.0) · [组件与动效选型](guides/catalog.md) · [接入、升级与贡献](guides/integration.md)
 
-~~~powershell
-npm ci
-npm run build
-npm run preview
-~~~
+DesignKit 为 React + TypeScript 开发者提供可安装的界面组件和一套中文离线手册。设计师可以直接试交互、比较动效，开发者可以在同一页查看用法和实现。
 
-打开 http://127.0.0.1:4186/ 。开发模式用 npm run dev，地址 http://127.0.0.1:5186/ 。组件 API 页使用 tsc 输出的声明，修改导出后重新构建。启动预览需要端口空闲。
+需要自行构建手册时，请下载完整源码并按[构建说明](guides/integration.md)操作。ZIP 用于离线浏览，TGZ 用于安装到应用。
 
-- [交易记录](http://127.0.0.1:4186/?page=ledger) 用公式生成 104 条模拟成交，无真实报价、账户或订单。调整筛选，点表头排序，点币种看明细，导出当前筛选的 CSV。手机将价格、时间、数量收进详情。
-- [创建项目](http://127.0.0.1:4186/?page=projects) 将草稿和项目名写入当前源 localStorage，支持撤销。使用虚构名称，查询参数可出现在浏览历史。
-- Ctrl K 或 ⌘ K 搜索组件英文名或中文页名。查看 API 可复制用法和类型，示例中的状态和回调由调用者传入。文件和验证码示例不连接服务器。
-- [布局模式](http://127.0.0.1:4186/?page=patterns) 可切换六种布局。[接入指南](http://127.0.0.1:4186/?page=start) 提供安装、原生表单和规范下载。
+## 先试一个动效
 
-## 安装到已有项目
+下载并完整解压 `DesignKit-1.4.0-offline.zip`，用新版 Chrome 打开 `index.html`。无需安装或启动服务。
 
-在本仓库运行 npm pack。到消费项目使用以下命令，按本地位置替换路径。
+1. 点击「Anime.js 动效」，把目录筛选框里的 `anime-` 替换为 `morphTo`，打开「形状变形」。切换「曲线」和「多边形」，点击「重播」比较轮廓变化。开启系统减动时，先点「播放一次」。
+2. 向下查看用法和实现。想按原始 API 查找时，打开同目录的 `coverage.html`。
+3. 做业务页面时，按功能搜索「命令」或「文件」，也可直接查[场景表](guides/catalog.md)。
 
-~~~powershell
-npm install "../DesignKit/howeg-designkit-1.1.0.tgz"
-~~~
+## 在现有项目试用
 
-~~~tsx
-import { Button, Field } from '@howeg/designkit'
-import '@howeg/designkit/styles.css'
+从同一版本下载 **`howeg-designkit-1.4.0.tgz`**，放在应用的 `package.json` 旁。使用 Node.js 22.12+、npm、同版本的 React 与 React DOM（18.3 或 19）及匹配的类型包。应用需要支持 ESM 和 CSS 导入。包从本地文件安装，未发布到 npm，依赖需要网络或本地缓存。
 
-export function Search() {
-  return <form className="dk" role="search" method="get">
-    <Field label="项目名" name="q" required />
-    <Button variant="primary" type="submit">搜索</Button>
-  </form>
+```sh
+npm install ./howeg-designkit-1.4.0.tgz
+```
+
+如果项目尚未安装 React，使用下列 React 19 命令代替上一步，并确保项目已配置对应的 TypeScript 类型。
+
+```sh
+npm install react@19 react-dom@19 ./howeg-designkit-1.4.0.tgz
+```
+
+把下面的代码放进应用已挂载的 `App.tsx`。输入项目名后，Clear 按钮会启用，点击后清空输入框。
+
+```tsx
+import { useState } from "react"
+import { Button, Field } from "@howeg/designkit"
+import "@howeg/designkit/styles.css"
+
+export default function App() {
+  const [name, setName] = useState("")
+  return (
+    <div className="dk">
+      <Field label="Project" value={name}
+        onChange={event => setName(event.target.value)} />
+      <Button variant="primary" disabled={!name}
+        onClick={() => setName("")}>Clear</Button>
+    </div>
+  )
 }
-~~~
+```
 
-样式已引入令牌。根节点默认跟随系统，也可指定 data-theme="light" 或 "dark"。仅用变量时引入 @howeg/designkit/tokens.css，跨栈数据从 @howeg/designkit/tokens.json 读取。light 和 dark 中引用 base 的名字需先解析。无打包器可保持 src/styles.css 和 tokens/tokens.css 相对目录，通过 link 加载 src/styles.css，参考源码 native.html。CSS 不会给原生 HTML 添加 React 事件。
+`styles.css` 已包含令牌。只用设计变量、配置深色主题或排查样式问题，见[接入指南](guides/integration.md)。
 
-## API 约定
+## 1.4.0 更新
 
-- Button 默认 type="button"，busy 时禁用。Field 接收原生输入属性以及 label、hint、error。Dialog 和 CommandPalette 受控，onClose 需要更新 open。Navigation 传 label，控件作为 children。
-- Toast 设置 delay=0 可保留到手动关闭。Tooltip 由 Floating UI 定位，不能承载关键说明或可操作内容。OTP 为单个数字输入，交由业务验证。RollingNumber 仅格式化显示，不用于财务运算。
-- Carousel 接收 slides，移动端可滑动。Sortable 的 items 是唯一字符串，支持拖动、上下键和独立按钮。Calendar 使用本地 YYYY-MM-DD，空串代表未选。Dropzone 只回调 File，accept 是扩展名数组，limit 按字节计。生产上传需服务端独立验证。
-- DataTable 的 rowKey 和列 label 需分别唯一。get 返回排序原值，render 提供显示内容。适用于可一次载入的列表。Layout 的 kind 可取 z、f、grail、single、dashboard，Accordion 的 items 由唯一 title 和 body 组成。
+新增 [359 个 Anime.js 教学入口](catalog/variants.tsv) 和 [17 个独立效果](catalog/reference-effects.tsv)，保留 215 条旧手册入口。教学入口共含 556 个可定位状态，详见[计数说明](guides/catalog.md)。
 
-## 实时验收
+## 选择交付物
 
-用 npm run verify:handbook 构建并在临时隔离源实测手册。其他项目可用 npm run verify -- --url http://127.0.0.1:4297/ --ready main --expect 结算资料，替换为实际页面与就绪文字。[独立工具说明](skills/designkit/scripts/live/README.md) 包含可复制命令、参数与修复流程。npm run pack:review 单独打包。历史报告仅供回看。
+| 需求 | 入口 |
+| --- | --- |
+| 比较不同操作和参数 | 离线 ZIP 中的 `index.html`、`variants.tsv` |
+| 确认组件名、导入路径和属性 | [导出清单](catalog/exports.tsv) 和安装包内的 TypeScript 声明 |
+| 从旧版迁移、修改源码或提交问题 | [维护指南](guides/integration.md) |
+| 核对依赖和署名 | [权利说明](release-prep/RIGHTS.md)、[第三方声明](THIRD_PARTY.md) 和 ZIP 中的 `NOTICES.txt`、`SOURCES.md` |
 
-## 开发与验收
+手册中的上传、验证和请求示例使用演示数据。接入真实业务前，请自行配置服务端、权限和错误处理。
 
-源码内先读 DESIGN.md、skills/designkit/SKILL.md、tokens/tokens.json。四种工具的项目级安装见 adapters/README.md。源资料、技能、站点和验收记录不打入组件包。npm test 实际打包，创建独立 .consumer-* 目录并安装、类型检查、静态渲染和构建。
-
-## 1.1.0 新增任务审批
-
-[直接打开演示](http://127.0.0.1:4186/?page=ai)。在 1.0.0 基础上新增 TaskProgress、ToolCall、ActionApproval 和纯函数 reviewAction。演示不连接账户、模型或外部工具。展开核对步骤可看输入和结果，模拟超时后可重试。审批只针对当前版本，拒绝或完成后可重新提议，审批记录随页面卸载丢弃。
-
-~~~tsx
-import React from 'react'
-import { TaskProgress, ToolCall, ActionApproval, reviewAction, type ActionApprovalState } from '@howeg/designkit'
-import '@howeg/designkit/styles.css'
-
-const initial: ActionApprovalState = {
-  target:'汇总.csv', action:'写入成交汇总', summary:'仅在内存模拟',
-  phase:'pending', revision:1
-}
-
-export function Review() {
-  const [state, dispatch] = React.useReducer(reviewAction, initial)
-  return <div className="dk">
-    <TaskProgress label="月报" done={state.phase === 'completed' ? 2 : 1} total={2} status={state.phase} />
-    <ToolCall name="读取明细" status="已完成" parameters="本月" result="示例记录" />
-    <ActionApproval state={state} dispatch={dispatch} />
-  </div>
-}
-~~~
-
-目标、动作或摘要变化必须发送 edit 事件，包含 target，按需附 action 和 summary。每次变更新增版本号，改回旧内容同样需要重审。approve、reject、complete、restart 事件都带 revision，旧版本和非法顺序会被忽略。该状态机仅用于本地 UI 演示。真实审批须由受信服务端将主体、完整参数及版本绑定，并独立校验权限和幂等性。
-## 页面模板与设计参考库
-
-构建并启动预览，进入「接入指南」切换四种模板。源码入口 docs/workflows.tsx 导出 Workflow。侧栏或手机目录的「设计参考库」提供检索和归档试用。离线图帧生成见下方交付说明。
-
-[离线检索与验收](release-prep/README.md) · [贡献与迁移](release-prep/CONTRIBUTING.md) · [权利清单](release-prep/RIGHTS.md)
+公开可见不构成开源授权。自有源码未授予外部再分发许可，详见[权利与第三方材料](guides/integration.md)。
