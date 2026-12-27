@@ -1,0 +1,96 @@
+原始行	名称	URL	本地分类	历史对应	新增入口	导出	范围
+1	Drift Voice	https://mose.lol/#drift-voice	原创同类	reference-effects/composer	index.html#refx-conversation-beacons	ConversationBeacons	模拟状态与静音，未复刻流光
+2	Track Lab	https://mose.lol/#track-lab	已有同类	visuals/cover-flow		—	CoverFlow 已含拖甩、吸附和方向键
+3	Iris Lock	https://mose.lol/#iris-lock	原创同类	Field	index.html#refx-length-ribbon	LengthRibbon	只返回长度，不画原犬形
+4	Tide Slider	https://mose.lol/#tide-slider	已有同类	reference-effects/spring		—	SpringLetters 历史对应，未重验整页揭幕
+5	Flare Mesh	https://mose.lol/#flare-mesh	原创同类	reference-effects/signal	index.html#refx-relief-route	ReliefRoute	仅 SVG 投影，无真实地图和惯性
+6	Glass Star	https://mose.lol/#glass-star	原创同类	未找到直接对应	index.html#refx-parcel-seals	ParcelSeals	分段拆封，不模拟抛体
+7	Type Stretch	https://mose.lol/#type-stretch	原创同类	reference-effects/story	index.html#refx-pocket-reel	PocketReel	程序色片与时间轴，未导入音视频
+8	Emoji Globe	https://mose.lol/#recipe-scale	原创同类	未找到直接对应	index.html#refx-orbit-picker	OrbitPicker	环形选择，未做圆柱惯性
+9	Dusk Dunes	https://mose.lol/#dusk-dunes	原创同类	visuals/dropdown-menu	index.html#refx-nested-pill	NestedPill	补二级与 Esc，未逐个访问官方子页
+10	File Pocket	https://mose.lol/#file-pocket	原创同类	visuals/side-folder	index.html#refx-folder-fan	FolderFan	选择样例图案，无照片资源
+11	Sound Island	https://mose.lol/#sound-island	原创同类	未找到直接对应	index.html#refx-pocket-reel	PocketReel	折叠与播放共用，未播放第三方音乐
+12	Scene Lens	https://mose.lol/#scene-lens	原创同类	未找到直接对应	index.html#refx-focus-lens	FocusLens	局部放大示意，不模拟液态折射
+13	Market Candles	https://mose.lol/#market-candles	原创同类	reference-effects/trend	index.html#refx-candle-window	CandleWindow	合成 OHLC，无真实行情
+14	City Ride	https://mose.lol/#city-ride	原创同类	未找到直接对应	index.html#refx-route-board	RouteBoard	路线节点示意，非地图接入
+15	Task Card	https://mose.lol/#task-card	原创同类	reference-effects/audit	index.html#refx-task-sweep	TaskSweep	增加本地顺序完成
+16	Prism Curtain	https://mose.lol/#prism-curtain	原创同类	未找到直接对应	index.html#refx-stage-funnel	StageFunnel	几何漏斗，无原粒子
+17	Photo Deck	https://mose.lol/#photo-deck	已有同类	Carousel		—	Carousel / CoverFlow 已有，初图加载稍迟
+18	Halo Vinyl	https://mose.lol/#halo-vinyl	原创同类	未找到直接对应	index.html#refx-reflect-disc	ReflectDisc	程序刻纹近似，细微光差未量化
+19	Venue Map	https://mose.lol/#venue-map	原创同类	reference-effects/signal	index.html#refx-route-board	RouteBoard	抽象为站点选择，无立体建筑
+20	Studio Index	https://mose.lol/#studio-index	原创同类	Carousel	index.html#refx-folio-tabs	FolioTabs	共用页签选择，未做悬停预取
+21	Sky Forecast	https://mose.lol/#sky-forecast	原创同类	未找到直接对应	index.html#refx-weather-wardrobe	WeatherWardrobe	天气与衣着文字联动
+22	Split Bill	https://mose.lol/#split-bill	原创同类	visuals/number-input	index.html#refx-shared-cost	SharedCost	按分处理余数
+23	Drop Zone	https://mose.lol/#drop-zone	已有同类	Dropzone		—	Dropzone 与已有上传进度示例，未上传
+24	Grain Pass	https://mose.lol/#grain-pass	原创同类	未找到直接对应	index.html#refx-stub-check	StubCheck	本地自动恢复，官网仅测手动重置
+25	Cart Burst	https://mose.lol/#cart-burst	原创同类	未找到直接对应	index.html#refx-variant-basket	VariantBasket	分色与末件撤回
+26	Pixel Lens	https://mose.lol/#pixel-lens	原创同类	texture-sphere	index.html#refx-focus-lens	FocusLens	共用透镜，未做像素风格
+27	Season Split	https://mose.lol/#season-split	原创同类	visuals/resizable	index.html#refx-curtain-compare	CurtainCompare	同图色调对照，双击居中
+28	Card Mockup	https://mose.lol/#card-mockup	原创同类	未找到直接对应	index.html#refx-paper-reveal	PaperReveal	同组翻面，纸色未复用
+29	Spine Shelf	https://mose.lol/#spine-shelf	原创同类	未找到直接对应	index.html#refx-book-spines	BookSpines	折叠书脊，点击展开
+30	Pixel Garden	https://mose.lol/#pixel-garden	原创同类	texture-bloom	index.html#refx-petal-field	PetalField	单朵几何花，靠近和离开
+31	Blorbs	https://mose.lol/#file-fan	原创同类	未找到直接对应	index.html#refx-merge-orbs	MergeOrbs	色团融合与换色，无流体求解
+32	Shader Icons	https://mose.lol/#progress-card	原创同类	未找到直接对应	index.html#refx-reflect-disc	ReflectDisc	用刻纹模拟反射，无品牌图标
+33	Invoice Fold	https://mose.lol/#invoice-fold	原创同类	未找到直接对应	index.html#refx-tip-receipt	TipReceipt	新增本地比例重算
+34	Magnetic Point	https://mose.lol/#magnetic-point	原创同类	texture-magnet	index.html#refx-point-latch	PointLatch	拖放固定，释放按钮
+35	Gate Pass	https://mose.lol/#gate-pass	原创同类	未找到直接对应	index.html#refx-paper-reveal	PaperReveal	票根模式，图形不含真实票码
+36	Pulse Area	https://mose.lol/#pulse-area	已有同类	reference-effects/trend		—	TrendProbe 已有定位
+37	Issue Reader	https://mose.lol/#issue-reader	原创同类	Carousel	index.html#refx-folio-tabs	FolioTabs	共用翻页，未做对折纸张物理
+38	Poster Fold	https://mose.lol/#poster-fold	原创同类	未找到直接对应	index.html#refx-crumple-sheet	CrumpleSheet	裁切、旋转与缩放近似
+39	Toast Stack	https://mose.lol/#toast-stack	已有同类	visuals/notification-stack		—	NotificationStack 与 Sonner 已有，侧滑未测
+40	Ink Register	https://mose.lol/#ink-register	原创同类	visuals/cover-flow	index.html#refx-depth-deck	DepthDeck	纵深翻图与滚轮，未拟合镜头
+41	Vinyl Shelf	https://mose.lol/#vinyl-shelf	原创同类	未找到直接对应	index.html#refx-sleeve-pull	SleevePull	切换封套与抽出滑杆
+42	Radial Tools	https://mose.lol/#radial-tools	原创同类	visuals/dropdown-menu	index.html#refx-arc-actions	ArcActions	共用扇形菜单
+43	Aureole	https://mose.lol/#aureole	原创同类	未找到直接对应	index.html#refx-card-dock	CardDock	状态示意，不读真实卡
+44	Gel Switch	https://mose.lol/#gel-switch	已有同类	reference-effects/theme		—	ThemeIris / Switch 已有
+45	Film Tickets	https://mose.lol/#film-tickets	原创同类	未找到直接对应	index.html#refx-seat-matrix	SeatMatrix	A2 不可选，改测 A3
+46	Orbit Cards	https://mose.lol/#orbit-cards	原创同类	未找到直接对应	index.html#refx-orbit-picker	OrbitPicker	共用旋转选择，未复刻星形
+47	Spectrum Drop	https://mose.lol/#spectrum-drop	已有同类	visuals/color-picker		—	ColorPicker 已有
+48	Tide Silk	https://mose.lol/#tide-silk	原创同类	interactions/18	index.html#refx-trash-undo	TrashUndo	本地拖放与撤销
+49	Month Ribbon	https://mose.lol/#month-ribbon	已有同类	Calendar		—	Calendar / DatePicker 已有
+50	Status Badges	https://mose.lol/#status-badges	原创同类	visuals/segmented-control	index.html#refx-presence-cycle	PresenceCycle	共用状态选择，非全套业务枚举
+51	Lens Mosaic	https://mose.lol/#lens-mosaic	原创同类	texture-lift	index.html#refx-facet-light	FacetLight	网格折面近似
+52	Ribbon Vortex	https://mose.lol/#ribbon-vortex	原创同类	未找到直接对应	index.html#refx-paper-reveal	PaperReveal	揭角变形，背面用文字
+53	Ripple Clap	https://mose.lol/#ripple-clap	原创同类	RollingNumber	index.html#refx-reaction-ledger	ReactionLedger	与打卡、点赞共用计数
+54	Signal Orb	https://mose.lol/#signal-orb	原创同类	texture-watch	index.html#refx-blink-follower	BlinkFollower	追踪与眨眼
+55	Ask AI	https://mose.lol/#ai-button	原创同类	TaskProgress	index.html#refx-local-dispatch	LocalDispatch	模拟回执，不调用 AI
+56	Align Switch	https://mose.lol/#align-switch	原创同类	visuals/segmented-control	index.html#refx-type-bench	TypeBench	对齐与字体合并
+57	Like Counter	https://mose.lol/#like-counter	原创同类	RollingNumber	index.html#refx-reaction-ledger	ReactionLedger	可取消计数
+58	Filter Chip	https://mose.lol/#filter-chip	已有同类	visuals/filter-menu		—	FilterMenu 已有
+59	Avatar Chip	https://mose.lol/#avatar-chip	原创同类	visuals/tag-input	index.html#refx-member-restore	MemberRestore	成员原位恢复
+60	Live Status	https://mose.lol/#live-status	原创同类	未找到直接对应	index.html#refx-presence-cycle	PresenceCycle	循环和直接选择
+61	Search Field	https://mose.lol/#search-field	原创同类	Field	index.html#refx-search-cascade	SearchCascade	本地排字，无搜索服务
+62	Upload Button	https://mose.lol/#upload-button	已有同类	Dropzone		—	Dropzone 已有，未上传
+63	Arc Letter	https://mose.lol/#arc-letter	原创同类	未找到直接对应	index.html#refx-arc-actions	ArcActions	扇形选择，不打开外链或原小窗
+64	Font Lab	https://mose.lol/#font-lab	原创同类	未找到直接对应	index.html#refx-type-bench	TypeBench	字体字重与字距合并
+65	Glyph Wheel	https://mose.lol/#glyph-wheel	原创同类	RollingNumber	index.html#refx-reaction-ledger	ReactionLedger	本地七天上限
+66	Ink Stream	https://mose.lol/#ink-stream	原创同类	visuals/text-reveal	index.html#refx-word-cycle	WordCycle	手动开启循环，未计完整官网周期
+67	Line Shade	https://mose.lol/#line-shade	原创同类	TaskProgress	index.html#refx-release-steps	ReleaseSteps	共用步骤与回看
+68	Print Folio	https://mose.lol/#print-folio	原创同类	texture-bloom	index.html#refx-petal-field	PetalField	合并花瓣方向，未核精确角度
+69	Dither Sunset	https://mose.lol/#dither-sunset	原创同类	未找到直接对应	index.html#refx-press-vortex	PressVortex	整块扭转替代局部着色器
+70	Ink Pool	https://mose.lol/#ink-pool	原创同类	未找到直接对应	index.html#refx-conversation-beacons	ConversationBeacons	共用对话指示
+71	Ion Trails	https://mose.lol/#ion-trails	原创同类	未找到直接对应	index.html#refx-merge-orbs	MergeOrbs	两色团合拢与分开，未做持续公转
+72	Mineral Vein	https://mose.lol/#mineral-vein	原创同类	未找到直接对应	index.html#refx-depth-deck	DepthDeck	滚动与放大，自动相机影响归因
+73	Pattern Press	https://mose.lol/#pattern-press	原创同类	未找到直接对应	index.html#refx-folio-tabs	FolioTabs	侧签与倾斜翻页
+74	Print Raster	https://mose.lol/#print-raster	原创同类	Sortable	index.html#refx-split-order	SplitOrder	已有 Sortable，补分栏比例与交换
+75	Vapor Bloom	https://mose.lol/#vapor-bloom	原创同类	未找到直接对应	index.html#refx-storage-sweep	StorageSweep	模拟数字，无磁盘读写
+76	Code Boxes	https://mose.lol/#code-boxes	已有同类	OTP		—	OTP 已有，不做网络验证
+77	Color Pour	https://mose.lol/#color-pour	原创同类	未找到直接对应	index.html#refx-light-mixer	LightMixer	双滑杆，颜色示意非物理色温
+78	Comet Rating	https://mose.lol/#comet-rating	已有同类	visuals/rating		—	Rating 已有，环形仅视觉
+79	Neon Launch	https://mose.lol/#neon-launch	原创同类	Button	index.html#refx-local-dispatch	LocalDispatch	见 live/79-transient.json，未发送真实邀请
+80	Origin Picker	https://mose.lol/#origin-picker	原创同类	未找到直接对应	index.html#refx-pivot-grid	PivotGrid	九点变换锚
+81	Page Rail	https://mose.lol/#page-rail	原创同类	Calendar	index.html#refx-bill-rail	BillRail	本地日栏与明细
+82	Plan Meter	https://mose.lol/#plan-meter	原创同类	未找到直接对应	index.html#refx-seat-billing	SeatBilling	账期与席位联动
+83	Studio Booking	https://mose.lol/#studio-booking	已有同类	reference-effects/slots		—	SlotPicker 已有，未确认真实预约
+84	Crop Studio	https://mose.lol/#crop-studio	原创同类	未找到直接对应	index.html#refx-crop-window	CropWindow	仅预览，无图片导出
+85	Fold Notes	https://mose.lol/#fold-notes	已有同类	Accordion		—	Accordion 已有
+86	Issue Stack	https://mose.lol/#issue-stack	原创同类	interactions/18	index.html#refx-case-queue	CaseQueue	保留、归档与撤销
+87	Layer Canvas	https://mose.lol/#layer-canvas	原创同类	未找到直接对应	index.html#refx-layer-move	LayerMove	两层示意，拖动与显隐
+88	Mail Lanes	https://mose.lol/#mail-lanes	原创同类	未找到直接对应	index.html#refx-dock-inbox	DockInbox	布局与已读星标按钮，未实现滑动
+89	Photo Light	https://mose.lol/#photo-light	原创同类	visuals/reaction-bar	index.html#refx-arc-actions	ArcActions	共用收拢工具，未固定右下角
+90	Project Estimate	https://mose.lol/#project-estimate	原创同类	未找到直接对应	index.html#refx-effort-dial	EffortDial	天数复位，百分比 74 到 27 未还原
+91	Prompt Console	https://mose.lol/#prompt-console	原创同类	未找到直接对应	index.html#refx-style-composer	StyleComposer	多选拼接本地描述，未调用服务
+92	Release Track	https://mose.lol/#release-track	原创同类	visuals/progress-tracker	index.html#refx-release-steps	ReleaseSteps	共用步骤回看
+93	Scroll Map	https://mose.lol/#scroll-map	原创同类	未找到直接对应	index.html#refx-pulse-panel	PulsePanel	三级尺寸与本地滑杆
+94	Time Roller	https://mose.lol/#time-roller	原创同类	visuals/time-picker	index.html#refx-five-minute-clock	FiveMinuteClock	按住连续调时
+95	Week Planner	https://mose.lol/#week-planner	原创同类	Calendar	index.html#refx-week-strip	WeekStrip	跨月周条与逐日键控

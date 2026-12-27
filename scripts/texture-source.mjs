@@ -22,7 +22,7 @@ for (const key of ["lattice", "bands", "facets", "floral"]) {
     if (!row) throw Error(name);
     const output = [
       'import * as React from "react";',
-      "// " + name + " · DesignKit 1.4.0",
+      "// " + name + " · DesignKit 1.5.0",
       read("field.ts"),
       part.getText(),
       "const paint = { " + name + " };",

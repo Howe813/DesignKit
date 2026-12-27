@@ -10,5 +10,5 @@ for (const line of read("exports")) {
 }
 assert.equal(read("variants").length, 556);
 assert.equal(new Set(read("variants").map(l=>l.split("\t")[1])).size, 359);
-assert.equal(read("reference-effects").length,17);
+assert.equal(read("reference-effects").length,97);
 console.log(read("exports").length, "bindings verified across", imports.size, "imports");

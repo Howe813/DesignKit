@@ -4,6 +4,26 @@
 
 从任务选入口。需要处理提交、焦点或异常时，先看基础组件和交互模块。比较外观时查视觉款式。研究运动参数时打开离线手册的「Anime.js 动效」。
 
+## 实践示例
+
+[完整目录](../catalog/reference-effects.tsv)列出中文名、分类、操作、离线锚点、导出名和单项导入路径。在手册目录中搜索导出名即可定位。下表按 97 个实际入口分组，括号内是模块路径 `@howeg/designkit/reference-effects/` 后的名称。
+
+| 分类 | 数量 | 可以尝试的操作 |
+| --- | ---: | --- |
+| 操作与反馈 | 68 | `FileActions`（filemenu）用 Shift+F10 打开菜单、上下键选择、Esc 退出。用 `SharedCost`（shared-cost）调整分摊人数 |
+| 数据展示 | 10 | `UsageMeter`（quota）用方向键切换标签。用 `FlowDiagram`（mapflow）编辑分支并导出 SVG |
+| 输入与验证 | 6 | `RangeBand`（rangeband）调整双端预算，`MentionField`（mention）插入成员 |
+| 动效与区块 | 6 | `MotionWorkbench`（workbench）编辑关键帧，`VideoStory`（video-story）滚动切章 |
+| 导航与布局 | 5 | `WorkspaceRail`（workspace）切换工作区并搜索目录 |
+| 人工智能 | 2 | `LocalChat`（localchat）模拟分段输出与停止，未连接模型服务 |
+
+### 新增的 80 个示例从哪里来
+
+- 59 个原创同类示例对应 Mose 的 80 条参考记录，另 15 条仅关联已有行为。例如 `ConversationBeacons` 模拟状态和静音，省略原参考的流光。
+- 15 个原创同类示例涉及 BoardUI。114 条参考中，44 条在已有行为上补充，13 条新增关联，6 条仅复用，51 条受限项只列索引。关联数不等于组件数，单项行为不代表覆盖全部上游变体。
+- 4 个工具为活动月历与日程 `ActivityMonth`、离线演示稿 `DeckExport`、可编辑流程图 `FlowDiagram` 和文字对比度检查 `ContrastLab`。另有视频分镜漫游和动画轨道编辑器。
+- 源码的 `catalog/` 目录提供 [Mose](../catalog/mose-sources.tsv)、[BoardUI](../catalog/board-sources.tsv) 和[编辑器](../catalog/editor-sources.tsv)三份来源对照表。解压离线手册后，同名表格位于 `index.html` 所在目录。官方编辑器、付费 Kit 和托管服务没有随包提供。
+
 ## 基础组件
 
 从 `@howeg/designkit` 具名导入。完整签名见安装包的 `dist/index.d.ts`，在编辑器里对组件名跳转到定义即可查看。
@@ -63,6 +83,8 @@ export default function ShapeDemo() {
 解压后打开 `index.html#anime-svg-morphto~1` 可对照多边形预设。查交错网格可搜索 `stagger`，查其他独立效果可看[独立效果索引](../catalog/reference-effects.tsv)。带「全局」标记的操作可能影响同页其他 Anime.js 动画。
 
 ## 如何理解数量
+
+- 1.5.0 的实践目录由 17 个增至 97 个。下列教学入口和状态另计。
 
 - 1.3.0 保留的视觉目录有 75 类、128 款 AffectUI 实现，另有 29 个纹理效果。
 - 1.4.0 增加 17 个独立参考效果，以及 359 个 Anime.js 教学入口。其中 68 个入口提供 265 个选项，加上 291 个单态入口，共 556 个可定位状态。

@@ -1,3 +1,13 @@
+import { referenceEffects as boardRows } from './board.js'
+export { DispatchInbox, WorkspaceRail, RangeBand, MentionField, FileActions, PreferencesPanel, LocalAccess, LocalChat, LoadTrack, YearCompare, TypeProof, BatchRows, ScheduleFields, ControlSet, UsageMeter } from './board.js'
+import { moseEffects } from './mose.js'
+export * from './mose.js'
+import { referenceEffects as editorRows } from './editor.js'
+import { referenceEffects as visualRows } from './visual.js'
+import { videoStoryEffect } from './video.js'
+export { MotionWorkbench } from './editor.js'
+export { ActivityMonth, DeckExport, FlowDiagram, ContrastLab } from './visual.js'
+export * from './video.js'
 import type { ComponentType } from "react";
 import { SpringLetters } from "./spring.js";
 export { SpringLetters };
@@ -34,6 +44,7 @@ export { PatternCompare };
 import { SlideStage } from "./stage.js";
 export { SlideStage };
 export const referenceEffects = [
+ ...boardRows,...moseEffects,...editorRows,...visualRows,videoStoryEffect,
   {
     id: "refx-spring",
     title: "弹性字块与揭幕",

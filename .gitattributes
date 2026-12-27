@@ -2,6 +2,9 @@
 
 # Preserve the distributed styles and verbatim upstream notices.
 src/styles.css -text
+# Preserve source bytes embedded in the offline handbook.
+docs/studio.css -text
+src/reference-effects/video-story.tsx -text
 THIRD_PARTY.md -text
 # Empty final TSV fields require a trailing tab.
 catalog/*.tsv whitespace=-blank-at-eol

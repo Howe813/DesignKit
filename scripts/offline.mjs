@@ -1,8 +1,11 @@
 // Produce a double-clickable edition. The offline app has no module fetches.
 import { build } from "vite";
 import fs from "node:fs";
-const dir = "offline-1.4.0";
+import {createRequire} from "node:module";
+const nodePaths=createRequire(import.meta.url).resolve.paths("react");
+const dir = "offline-1.5.0";
 fs.mkdirSync(dir, { recursive: true });
+fs.cpSync("public/media",dir+"/media",{recursive:true});
 const dependencies = new Set();
 for (const input of ["index.html", "native.html"]) {
   const result = await build({
@@ -53,7 +56,7 @@ for (const input of ["index.html", "native.html"]) {
 
 let licenses = fs.readFileSync("THIRD_PARTY.md", "utf8");
 for (const name of [...dependencies].sort()) {
-  const base = "node_modules/" + name + "/";
+  const base = nodePaths.find(p=>fs.existsSync(p+"/"+name+"/package.json"))+"/"+name+"/";
   const pkg = JSON.parse(fs.readFileSync(base + "package.json"));
   const file = fs
     .readdirSync(base)

@@ -1,4 +1,4 @@
-// npm install react@19 react-dom@19 ./howeg-designkit-1.4.0.tgz
+// npm install react@19 react-dom@19 ./howeg-designkit-1.5.0.tgz
 import React, { useRef, useState } from "react";
 
 import { Tooltip } from "@howeg/designkit/visuals/tooltip";

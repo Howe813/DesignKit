@@ -1,0 +1,46 @@
+ID	分类	标题	URL	HTTP	原书签	范围及例外
+editor-getting-started	manual	Getting started	https://animejs.com/documentation/editor/getting-started	200		官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-interface	manual	Interface	https://animejs.com/documentation/editor/interface	200		界面目录，原创分组工具栏与预览
+editor-editing-values	manual	Editing values	https://animejs.com/documentation/editor/editing-values	200	index.html#anime-editor-studio~0	数值目录，原创轨道属性面板
+editor-timeline-editing	manual	Timeline editing	https://animejs.com/documentation/editor/timeline-editing	200	index.html#anime-editor-studio~0	时间线目录，原创轨道与播放头
+editor-saving	manual	Saving	https://animejs.com/documentation/editor/saving	200		官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-coding-agents	manual	AI coding agents	https://animejs.com/documentation/editor/coding-agents	200		代理目录，仅参考，不调用代理
+editor	manual	Editor docs	https://animejs.com/documentation/editor	200	index.html#anime-editor-studio~0	总目录，官方开发工具与原创工作台分离
+editor-getting-started-installation	manual	Installation	https://animejs.com/documentation/editor/getting-started/installation	200		官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-getting-started-workflow	manual	Workflow	https://animejs.com/documentation/editor/getting-started/workflow	200	index.html#anime-editor-studio~0	官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-getting-started-your-first-edit	manual	Your first edit	https://animejs.com/documentation/editor/getting-started/your-first-edit	200	index.html#anime-editor-studio~0	官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-getting-started-what-you-can-edit	manual	What you can edit	https://animejs.com/documentation/editor/getting-started/what-you-can-edit	200	index.html#anime-editor-studio~0	可编辑范围，原创支持显式轨道参数，未实现任意源码扫描
+editor-getting-started-threejs-scenes	manual	Three.js scenes	https://animejs.com/documentation/editor/getting-started/threejs-scenes	200	index.html#anime-adapters-threejs-adapter	Three.js 场景，仅参考，原 Three.js 演示保留，未接通三维编辑
+editor-getting-started-going-to-production	manual	Going to production	https://animejs.com/documentation/editor/getting-started/going-to-production	200		生产，工作台无官方插件，导出 JS 只需公开引擎
+editor-interface-menu-strip	manual	Menu strip	https://animejs.com/documentation/editor/interface/menu-strip	200		菜单，原创工具栏及版本选择，未做性能统计
+editor-interface-editor-window	manual	Editor window	https://animejs.com/documentation/editor/interface/editor-window	200		编辑窗口，原创轨道选择与属性调节
+editor-interface-timeline	manual	Timeline	https://animejs.com/documentation/editor/interface/timeline	200	index.html#anime-editor-studio~0	时间线，原创比例段与进度条，未做缩放
+editor-interface-transform-gizmo	kit	Transform gizmo Kit	https://animejs.com/documentation/editor/interface/transform-gizmo	200	index.html#anime-editor-studio~1	变换操控，原创二维终点拖动、旋转和缩放，不含三维控件
+editor-interface-docked-mode	manual	Docked mode	https://animejs.com/documentation/editor/interface/docked-mode	200		停靠，原创宽屏侧栏及上下布局，不嵌套用户站点
+editor-interface-keyboard-shortcuts	manual	Keyboard shortcuts	https://animejs.com/documentation/editor/interface/keyboard-shortcuts	200		快捷键，原创作用域内保存撤销重做暂停，未复刻全部键位
+editor-editing-values-numbers-and-units	manual	Numbers and units	https://animejs.com/documentation/editor/editing-values/numbers-and-units	200	index.html#anime-editor-studio~0	数值单位，百分比、px、度、毫秒滑块，未做相对表达式
+editor-editing-values-colors	manual	Colors	https://animejs.com/documentation/editor/editing-values/colors	200	index.html#anime-editor-studio~2	色彩，原生 HEX 选择器，未做全部 CSS 格式
+editor-editing-values-strings	manual	Strings	https://animejs.com/documentation/editor/editing-values/strings	200	index.html#anime-editor-studio~7	字符串，项目名与轨道标记，未做复合字符串解析
+editor-editing-values-function-values	manual	Function values	https://animejs.com/documentation/editor/editing-values/function-values	200	index.html#anime-editor-studio~6	函数值，交错与随机由内置函数展开，禁止执行导入脚本
+editor-editing-values-easings	manual	Easings	https://animejs.com/documentation/editor/editing-values/easings	200	index.html#anime-easings-built-in-eases~0	缓动，三个预设与弹簧，未做贝塞尔手柄
+editor-editing-values-spring	kit	Spring Kit	https://animejs.com/documentation/editor/editing-values/spring	200	index.html#anime-editor-studio~10	弹簧，公开 spring 生成曲线，时长与回弹可调
+editor-editing-values-onscroll	kit	onScroll Kit	https://animejs.com/documentation/editor/editing-values/onscroll	200	index.html#anime-events-onscroll	滚动，原创局部容器阈值映射 seek，未用 Kit 或官方 onScroll 编辑器
+editor-editing-values-stagger	kit	Stagger Kit	https://animejs.com/documentation/editor/editing-values/stagger	200	index.html#anime-editor-studio~11	交错，公开 stagger 展开逐轨延迟，未做二维网格
+editor-editing-values-random	kit	Random Kit	https://animejs.com/documentation/editor/editing-values/random	200	index.html#anime-editor-studio~12	随机，公开 utils.random 固定种子及更换种子，未做全分布
+editor-editing-values-properties	manual	Properties	https://animejs.com/documentation/editor/editing-values/properties	200	index.html#anime-animation-animatable-properties-css-properties	属性，旋转增删，未做任意属性
+editor-editing-values-default-values	manual	Default values	https://animejs.com/documentation/editor/editing-values/default-values	200	index.html#anime-editor-studio~5	默认值，默认时长可改
+editor-editing-values-inherited-values	manual	Inherited values	https://animejs.com/documentation/editor/editing-values/inherited-values	200	index.html#anime-editor-studio~5	继承值，子轨可覆盖时长并恢复继承
+editor-timeline-editing-time-positions	manual	Time positions	https://animejs.com/documentation/editor/timeline-editing/time-positions	200	index.html#anime-timeline-time-position~0	时间位置，延迟加交错，未做标签表达式
+editor-timeline-editing-moving-and-resizing	manual	Moving and resizing	https://animejs.com/documentation/editor/timeline-editing/moving-and-resizing	200	index.html#anime-editor-studio~9	移动缩放，延迟和独立时长滑块，未做多选拖段
+editor-timeline-editing-keyframes	manual	Keyframes	https://animejs.com/documentation/editor/timeline-editing/keyframes	200	index.html#anime-editor-studio~4	关键帧，等分 X 中间帧增删复制及调值，未做非均匀时间
+editor-timeline-editing-timeline-children	manual	Timeline children	https://animejs.com/documentation/editor/timeline-editing/timeline-children	200	index.html#anime-timeline-add-animations	子项，轨道增删，未做回调及同步子项
+editor-timeline-editing-playback	manual	Playback	https://animejs.com/documentation/editor/timeline-editing/playback	200	index.html#anime-editor-studio~0	播放，暂停继续反向定位循环倍速，未做区间裁切
+editor-saving-save-and-the-save-server	manual	Save and the save server	https://animejs.com/documentation/editor/saving/save-and-the-save-server	200		官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-saving-save-errors	manual	Save errors	https://animejs.com/documentation/editor/saving/save-errors	200		错误，坏文件拒绝、存储异常与手动复制回退，未模拟官方写回冲突
+editor-saving-versions-and-undo	manual	Versions and undo	https://animejs.com/documentation/editor/saving/versions-and-undo	200	index.html#demo-zundo	版本，原创本机多版本重开与会话撤销重做，撤销栈不跨刷新
+editor-saving-server-configuration	manual	Server configuration	https://animejs.com/documentation/editor/saving/server-configuration	200		官方开发工具仅供参考，未随包提供。工作台支持浏览器本机保存和 JSON 导入导出。
+editor-coding-agents-working-with-an-agent	manual	Working with an agent	https://animejs.com/documentation/editor/coding-agents/working-with-an-agent	200		代理协作，仅参考，交接可用导出代码及 JSON
+editor-coding-agents-prompting-tips	manual	Prompting tips	https://animejs.com/documentation/editor/coding-agents/prompting-tips	200		提示建议，仅参考，不发起代理任务
+editor-coding-agents-agents-md	manual	AGENTS.md	https://animejs.com/documentation/editor/coding-agents/agents-md	200		代理规则，仅参考，不修改主库指令
+editor-settings	manual	Settings	https://animejs.com/documentation/editor/settings	200		设置，原创布局及播放参数，会话设置不写入作品
+editor-troubleshooting	manual	Troubleshooting	https://animejs.com/documentation/editor/troubleshooting	200		排错，本机导入及保存故障可回退，不诊断付费激活

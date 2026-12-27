@@ -914,3 +914,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+VideoStory · public/media 与离线版 media 的日食示意为 DesignKit 程序绘制的原创静帧与无声视频，供本项目随例使用。未包含第三方视频或编辑器。
+
+
+BoardUI · Copyright (c) 2026 Mertcan Dundar Esmergul (BoardUI). MIT for applicable repository code. The 15 new components are independent implementations. No BoardUI source, Pro template or media is included. The upstream token-input also identifies Vercel Apache-2.0 material, which is excluded.
+
+Mose · MIT © 2026 Motion Kit contributors for applicable repository code only. No original site assets or repository implementation included.

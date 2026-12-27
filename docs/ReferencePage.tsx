@@ -32,7 +32,8 @@ export function ReferencePage({ id }: { id: string }) {
     " />\n}";
   return (
     <article data-example={id}>
-      <View />
+      {id==="refx-video-story" ? <div style={{minWidth:0,width:"100%"}}><View /></div> : <View />}
+      {id==="refx-video-story" && <p>请将安装包 public/media 目录复制到页面同级的 media，或传入 wide 与 portrait 的媒体地址。</p>}
       <Code file="Example.tsx" text={usage} />
       <Code file={row.sourceFile} text={row.source} />
     </article>

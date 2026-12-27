@@ -1,0 +1,115 @@
+原网址	名称	许可范围	本地分类	手册入口	导出	行为范围	验证边界	已有入口	关联示例
+https://www.boardui.com/zh-hans/components/accordion	手风琴	MIT（参考）	新增原创同类关联	index.html#refx-controlset	ControlSet	说明按钮与摘要共用开合状态，未枚举外观	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/account-settings	账户设置	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/activity-rings-card	活动圆环	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/agent-creator	智能体创建器	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/agent-limits-card	智能体额度	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/agent-progress	智能体任务进度	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/agent-thinking	智能体思考状态	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-localchat	LocalChat	本地流式状态与旧点阵，不接真实推理	三端组件级操作，未验证上游所有变体	index.html#refx-composer	
+https://www.boardui.com/zh-hans/components/ai-chat	AI 聊天	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/ai-image-generation	AI 图像生成	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/ai-profile	AI 个人资料	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/announcement	公告	MIT（参考）	新增原创同类关联	index.html#refx-dispatch	DispatchInbox	跳转提及或关闭，本页重载还原	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/area-chart-card	面积图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/auth-card	身份验证卡片	MIT（参考）	新增原创同类关联	index.html#refx-authflow	LocalAccess	注册登录恢复与重发，不采集密码	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/avatar	头像	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-dispatch	DispatchInbox	复用首字或原组件图片入口，不含头像库	三端组件级操作，未验证上游所有变体	index.html#affect-avatar-classic	
+https://www.boardui.com/zh-hans/components/bar-list-card	条形列表	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/billing-page	计费页面	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/breadcrumb	面包屑导航	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-workspace	WorkspaceRail	可点回工作区和上级	三端组件级操作，未验证上游所有变体	index.html#affect-breadcrumb-classic	
+https://www.boardui.com/zh-hans/components/button	按钮	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-controlset	ControlSet	复核禁用撤销，不计纯尺寸	三端组件级操作，未验证上游所有变体	index.html#affect-button-classic	
+https://www.boardui.com/zh-hans/components/button-group	按钮组	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-controlset	ControlSet	拼接组控制分隔线模式	三端组件级操作，未验证上游所有变体	index.html#affect-toggle-group-classic	
+https://www.boardui.com/zh-hans/components/calendar	日历	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/carousel	轮播	MIT（参考）	仅复用已有行为	index.html#demo-carousel	@howeg/designkit/interactions/carousel	复用原箭头滑动和循环，非上游CSS实现	已有示例专项操作，未验证上游所有变体	index.html#demo-carousel	
+https://www.boardui.com/zh-hans/components/chat-starter	聊天入门模板	MIT（参考）	新增原创同类关联	index.html#refx-localchat	LocalChat	固定分段回答与暂停续写，仅会话内历史，不含部署密钥语音	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/checkbox	复选框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-batchrows	BatchRows	部分选中与跨页保留	三端组件级操作，未验证上游所有变体	index.html#affect-checkbox-classic	
+https://www.boardui.com/zh-hans/components/chip	标签	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-quota	UsageMeter	阈值切换文本和填色	三端组件级操作，未验证上游所有变体	index.html#affect-badge-classic	
+https://www.boardui.com/zh-hans/components/close-button	关闭按钮	MIT（参考）	新增原创同类关联	index.html#refx-dispatch	DispatchInbox	隐藏公告	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/color	颜色	MIT（参考）	新增原创同类关联	index.html#refx-typeproof	TypeProof	主题强调色与透明度，使用项目令牌	三端组件级操作，未验证上游所有变体		contrast
+https://www.boardui.com/zh-hans/components/color-picker	颜色选择器	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-typeproof	TypeProof	旧饱和度与色相，新增透明度和主题预览	三端组件级操作，未验证上游所有变体	index.html#affect-color-picker-classic	contrast
+https://www.boardui.com/zh-hans/components/combo-chart-card	组合图表	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/combobox	组合框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-mention	MentionField	字符过滤和方向键多次添加	三端组件级操作，未验证上游所有变体	index.html#affect-select-classic	
+https://www.boardui.com/zh-hans/components/command-palette	命令面板	MIT（参考）	仅复用已有行为	index.html#demo-command	@howeg/designkit/interactions/command	复用原搜索、跳转及refx-access权限提示	已有示例专项操作，未验证上游所有变体	index.html#demo-command	
+https://www.boardui.com/zh-hans/components/company-settings	公司设置	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/composer	对话输入框	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/composer-attachments	输入框附件	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/composer-loader	输入框加载状态	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-localchat	LocalChat	原边缘流光加本地回复进度	三端组件级操作，未验证上游所有变体	index.html#refx-composer	
+https://www.boardui.com/zh-hans/components/composer-panel	对话输入面板	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/context-menu	右键菜单	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-filemenu	FileActions	指针与键盘定位，含触控按钮	三端组件级操作，未验证上游所有变体	index.html#affect-context-menu-classic	
+https://www.boardui.com/zh-hans/components/contributions-card	贡献记录	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/counter	计数器	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-dispatch	DispatchInbox	未读数联动	三端组件级操作，未验证上游所有变体	index.html#affect-badge-classic	
+https://www.boardui.com/zh-hans/components/data-grid	数据网格	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-batchrows	BatchRows	旧编辑和列宽加范围选行，未移植虚拟化或二维框选	三端组件级操作，未验证上游所有变体	index.html#refx-grid	
+https://www.boardui.com/zh-hans/components/data-table	数据表格	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-batchrows	BatchRows	旧排序过滤分页加跨页选择及汇总	三端组件级操作，未验证上游所有变体	index.html#demo-table	
+https://www.boardui.com/zh-hans/components/date-calendar	日期日历	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-clockfield	ScheduleFields	旧单日和范围，首轮month另有日程	三端组件级操作，未验证上游所有变体	index.html#demo-calendar	month
+https://www.boardui.com/zh-hans/components/date-picker	日期选择器	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-clockfield	ScheduleFields	浮层选择与原生日期字段	三端组件级操作，未验证上游所有变体	index.html#affect-date-picker-classic	month
+https://www.boardui.com/zh-hans/components/divider	分隔线	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-controlset	ControlSet	单线双线和底色	三端组件级操作，未验证上游所有变体	index.html#affect-separator-classic	
+https://www.boardui.com/zh-hans/components/drawer	抽屉	MIT（参考）	新增原创同类关联	index.html#refx-prefs	PreferencesPanel	四向打开和焦点返回	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/dropdown	下拉菜单	MIT（参考）	仅复用已有行为	index.html#affect-dropdown-menu-classic	@howeg/designkit/visuals/dropdown-menu	已有周期选项，未另做密度变化	已有示例专项操作，未验证上游所有变体	index.html#affect-dropdown-menu-classic	
+https://www.boardui.com/zh-hans/components/earnings-chart-card	收入图表	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/file-upload	文件上传	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-loadtrack	LoadTrack	原拖放校验加本地进度，不传输	三端组件级操作，未验证上游所有变体	index.html#demo-upload	
+https://www.boardui.com/zh-hans/components/finance-dashboard	财务仪表盘	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/funnel-chart-card	漏斗图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/heatmap-chart-card	热力图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/home-dashboard	主页仪表盘	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/hr-management	查看 人力资源管理	Pro 详情	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/input	输入框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-typeproof	TypeProof	字段预览联动，验证错误另见authflow	三端组件级操作，未验证上游所有变体	index.html#affect-text-field-classic	
+https://www.boardui.com/zh-hans/components/input-otp	验证码输入框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-authflow	LocalAccess	原分格与粘贴加本地重发错误恢复	三端组件级操作，未验证上游所有变体	index.html#demo-otp	
+https://www.boardui.com/zh-hans/components/integrations-page	集成页面	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/line-chart-card	折线图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/link-button	链接按钮	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-controlset	ControlSet	行内说明按钮，无外链	三端组件级操作，未验证上游所有变体	index.html#affect-button-classic	
+https://www.boardui.com/zh-hans/components/marketing-dashboard	营销仪表盘	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/medical-profile	医疗档案	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/meter	计量条	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-quota	UsageMeter	旧滚动尺加分段悬停阈值	三端组件级操作，未验证上游所有变体	index.html#refx-meter	
+https://www.boardui.com/zh-hans/components/modal	模态框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-prefs	PreferencesPanel	居中确认取消	三端组件级操作，未验证上游所有变体	index.html#affect-dialog-classic	
+https://www.boardui.com/zh-hans/components/most-active-days-card	最活跃的日期	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/multi-agent-chat	多智能体聊天	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/notification	通知	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-dispatch	DispatchInbox	分组逐项已读与操作	三端组件级操作，未验证上游所有变体	index.html#affect-notification-stack-classic	
+https://www.boardui.com/zh-hans/components/notification-center	通知中心	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-dispatch	DispatchInbox	日期分组过滤全部已读空状态	三端组件级操作，未验证上游所有变体	index.html#affect-notification-stack-classic	
+https://www.boardui.com/zh-hans/components/notification-settings	通知设置	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/number-field	数字输入框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-rangeband	RangeBand	键盘输入与加减，币种仅格式	三端组件级操作，未验证上游所有变体	index.html#affect-number-input-classic	
+https://www.boardui.com/zh-hans/components/orders-chart-card	订单图表	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-yearcompare	YearCompare	订单逐月两年并排	三端组件级操作，未验证上游所有变体	index.html#refx-trend	
+https://www.boardui.com/zh-hans/components/pagination	分页	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-batchrows	BatchRows	旧长表省略与新五页选择	三端组件级操作，未验证上游所有变体	index.html#affect-pagination-classic	
+https://www.boardui.com/zh-hans/components/places-map	Places Map	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/places-map-chat	Places Map 聊天	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/popover	弹出框	MIT（参考）	仅复用已有行为	index.html#affect-popover-classic	@howeg/designkit/visuals/popover	复用变更记录开合	已有示例专项操作，未验证上游所有变体	index.html#affect-popover-classic	
+https://www.boardui.com/zh-hans/components/progress	进度	MIT（参考）	新增原创同类关联	index.html#refx-loadtrack	LoadTrack	条形和圆环及暂停	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/project-board	项目看板	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/questionnaire	问卷	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/radar-chart-card	雷达图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/radial-chart-card	径向图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/radio	单选框	MIT（参考）	新增原创同类关联	index.html#refx-prefs	PreferencesPanel	密度切换与取消恢复	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/revenue-chart-card	营收图表	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-yearcompare	YearCompare	双年曲线同比和逐月比较	三端组件级操作，未验证上游所有变体	index.html#refx-trend	
+https://www.boardui.com/zh-hans/components/sankey-chart-card	桑基图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/scatter-chart-card	散点图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/search-field	搜索框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-workspace	WorkspaceRail	快速过滤与Esc重置	三端组件级操作，未验证上游所有变体	index.html#demo-command	
+https://www.boardui.com/zh-hans/components/segmented-control	分段控件	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-yearcompare	YearCompare	订单营收切换	三端组件级操作，未验证上游所有变体	index.html#affect-segmented-control-classic	
+https://www.boardui.com/zh-hans/components/select	选择框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-workspace	WorkspaceRail	切换工作空间，已有单选弹层	三端组件级操作，未验证上游所有变体	index.html#affect-select-classic	
+https://www.boardui.com/zh-hans/components/settings-modal	设置对话框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-prefs	PreferencesPanel	显示与消息两页，未复制十二个产品专用页或计费	三端组件级操作，未验证上游所有变体	index.html#affect-dialog-classic	
+https://www.boardui.com/zh-hans/components/sidebar	侧边栏	MIT（参考）	新增原创同类关联	index.html#refx-workspace	WorkspaceRail	空间分区目录搜索和面包屑，移动手势另见prefs	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/skeleton	骨架屏	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-loadtrack	LoadTrack	准备期占位与内容替换	三端组件级操作，未验证上游所有变体	index.html#affect-skeleton-classic	
+https://www.boardui.com/zh-hans/components/sleep-score-card	睡眠评分	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/slider	滑块	MIT（参考）	新增原创同类关联	index.html#refx-rangeband	RangeBand	单端和双端联动，两条独立轨道，未验证RTL	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/social-button	第三方登录按钮	MIT（参考）	新增原创同类关联	index.html#refx-authflow	LocalAccess	团队身份模拟同意和返回，不含厂标或OAuth	三端组件级操作，未验证上游所有变体		
+https://www.boardui.com/zh-hans/components/spinner	加载动画	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-loadtrack	LoadTrack	等待旋转与减动降级	三端组件级操作，未验证上游所有变体	index.html#affect-spinner-classic	
+https://www.boardui.com/zh-hans/components/stage-bars-card	阶段条形图	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/stat-cards	指标卡片	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-yearcompare	YearCompare	全年合计与涨跌，不含整套仪表盘	三端组件级操作，未验证上游所有变体	index.html#refx-trend	
+https://www.boardui.com/zh-hans/components/steps-card	步数图表	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/stocks	股票	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/stocks-chat	股票聊天	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/support-page	支持页面	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/switch	开关	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-prefs	PreferencesPanel	通知开关与保存	三端组件级操作，未验证上游所有变体	index.html#affect-switch-classic	
+https://www.boardui.com/zh-hans/components/table	表格	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-batchrows	BatchRows	语义表格与金额汇总	三端组件级操作，未验证上游所有变体	index.html#demo-table	
+https://www.boardui.com/zh-hans/components/tabs	选项卡	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-quota	UsageMeter	方向键切换及Home和End	三端组件级操作，未验证上游所有变体	index.html#affect-segmented-control-classic	
+https://www.boardui.com/zh-hans/components/tag-group	标签组	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-mention	MentionField	已选可删与撤销，不含完整拖排	三端组件级操作，未验证上游所有变体	index.html#affect-tag-input-classic	
+https://www.boardui.com/zh-hans/components/task-list	任务列表	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/team-members	团队成员	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/team-settings	团队设置	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/textarea	多行文本框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-mention	MentionField	自动增长和字数	三端组件级操作，未验证上游所有变体	index.html#affect-text-area-classic	
+https://www.boardui.com/zh-hans/components/time-field	时间输入框	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-clockfield	ScheduleFields	分段输入与12或24小时互转	三端组件级操作，未验证上游所有变体	index.html#affect-time-picker-classic	
+https://www.boardui.com/zh-hans/components/toast	轻提示	MIT（参考）	仅复用已有行为	index.html#demo-toast	@howeg/designkit/interactions/toast	复用原提示及撤销，不另引通知运行时	已有示例专项操作，未验证上游所有变体	index.html#demo-toast	
+https://www.boardui.com/zh-hans/components/token-input	Token 输入框	MIT + Vercel Apache-2.0 声明；未移植	已有行为覆盖并补充原创同类	index.html#refx-mention	MentionField	成员文件命令、整项删除与撤销，独立前置标签而非富文本	三端组件级操作，未验证上游所有变体	index.html#affect-tag-input-classic	
+https://www.boardui.com/zh-hans/components/tooltip	提示框	MIT（参考）	仅复用已有行为	index.html#demo-tooltip	@howeg/designkit/interactions/tooltip	复用浮动定位与说明	已有示例专项操作，未验证上游所有变体	index.html#demo-tooltip	
+https://www.boardui.com/zh-hans/components/tree-view	树形视图	MIT（参考）	已有行为覆盖并补充原创同类	index.html#refx-workspace	WorkspaceRail	已有树键盘路径，另有可检索两层目录	三端组件级操作，未验证上游所有变体	index.html#affect-tree-view-classic	
+https://www.boardui.com/zh-hans/components/typography	字体排版	MIT（参考）	新增原创同类关联	index.html#refx-typeproof	TypeProof	字号字重和深浅校样，不含上游字体	三端组件级操作，未验证上游所有变体		contrast
+https://www.boardui.com/zh-hans/components/weather	天气	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/weather-chat	天气聊天	Pro 目录	仅索引			受限，未移植	未验证付费功能		
+https://www.boardui.com/zh-hans/components/web-search	网页搜索	Pro 目录	仅索引			受限，未移植	未验证付费功能		

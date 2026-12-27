@@ -36,7 +36,7 @@ body {
   background: var(--dk-bg);
   color: var(--dk-text);
 }
-.bar,
+.dk-handbook-bar,
 .crumb,
 .heading,
 .brand,
@@ -48,7 +48,7 @@ body {
   display: flex;
   align-items: center;
 }
-:is(.bar, .crumb, .heading, .directory, .snippet) button {
+:is(.dk-handbook-bar, .crumb, .heading, .directory, .snippet) button {
   background: none;
   border: none;
   font: inherit;
@@ -62,16 +62,16 @@ body {
   border-radius: 9px;
   gap: 9px;
 }
-:is(.bar, .crumb, .heading, .directory, .snippet) button:hover:enabled,
+:is(.dk-handbook-bar, .crumb, .heading, .directory, .snippet) button:hover:enabled,
 .directory a:hover {
   color: var(--dk-text);
   background: var(--dk-subtle);
 }
-:is(.bar, .crumb, .heading, .directory, .snippet) button:disabled {
+:is(.dk-handbook-bar, .crumb, .heading, .directory, .snippet) button:disabled {
   opacity: 0.4;
   cursor: default;
 }
-.bar {
+.dk-handbook-bar {
   position: sticky;
   top: 0;
   z-index: 20;
@@ -81,7 +81,7 @@ body {
   border-bottom: 1px solid var(--dk-border);
   background: var(--dk-bg);
 }
-.bar .phone {
+.dk-handbook-bar .phone {
   display: none;
 }
 .brand {
@@ -108,11 +108,11 @@ body {
 .release,
 .crumb,
 .snippet > div,
-.bar button.finder {
+.dk-handbook-bar button.finder {
   font: 14px var(--dk-mono);
   color: var(--dk-text-secondary);
 }
-.bar button.finder {
+.dk-handbook-bar button.finder {
   margin-left: auto;
   width: 228px;
   padding-inline: 14px;
@@ -378,7 +378,7 @@ body {
   }
 }
 @media (max-width: 767px) {
-  .bar .phone {
+  .dk-handbook-bar .phone {
     display: flex;
   }
   .studio {
@@ -390,7 +390,7 @@ body {
   .studio main {
     padding: 20px 5vw 80px;
   }
-  .bar {
+  .dk-handbook-bar {
     padding-inline: 14px;
     gap: 9px;
   }
@@ -400,16 +400,16 @@ body {
 }
 @media (max-width: 599px) {
   .release,
-  .bar .finder span,
+  .dk-handbook-bar .finder span,
   .finder kbd {
     display: none;
   }
-  .bar button.finder {
+  .dk-handbook-bar button.finder {
     width: 44px;
     padding: 0;
     border: 0;
   }
-  .bar {
+  .dk-handbook-bar {
     height: 62px;
     gap: 4px;
     padding-inline: 8px;
@@ -457,7 +457,7 @@ body {
     padding: 10px;
   }
 }
-.bar a.brand {
+.dk-handbook-bar a.brand {
   min-height: 44px;
 }
 .directory nav a {
@@ -503,7 +503,7 @@ body {
   z-index: 21;
   border: none;
 }
-#root > .dk-nav > .bar {
+#root > .dk-nav > .dk-handbook-bar {
   position: relative;
   background: transparent;
   z-index: auto;
@@ -525,11 +525,11 @@ body {
     white-space: pre-wrap;
     overflow-wrap: anywhere;
   }
-  .bar .brand {
+  .dk-handbook-bar .brand {
     margin-left: 6px;
   }
 }
-#root > .dk-nav > .bar {
+#root > .dk-nav > .dk-handbook-bar {
   width: 100%;
   min-width: 0;
 }
@@ -537,10 +537,10 @@ body {
   padding-bottom: 44px;
 }
 @media (max-width: 359px) {
-  .bar .brand {
+  .dk-handbook-bar .brand {
     font-size: 17px;
   }
-  .bar {
+  .dk-handbook-bar {
     padding-inline: 4px;
   }
   .wave button {

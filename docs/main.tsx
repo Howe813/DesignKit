@@ -470,7 +470,7 @@ function App() {
     } catch {}
   }, [dark]);
   useEffect(() => {
-    const back = () => go(current(), false),
+    const back = () => { reset((n) => n + 1); go(current(), false) },
       shortcut = (e: KeyboardEvent) => {
         if (
           !e.defaultPrevented &&
@@ -524,7 +524,7 @@ function App() {
   return (
     <>
       <Navigation label="主导航">
-        <div className="bar">
+        <div className="dk-handbook-bar">
           <button
             className="phone mobile"
             aria-label="目录"
@@ -543,7 +543,7 @@ function App() {
             <i aria-hidden="true" />
             DesignKit
           </a>
-          <span className="release">1.4.0</span>
+          <span className="release">1.5.0</span>
           <button
             className="finder"
             aria-label="搜索手册"
